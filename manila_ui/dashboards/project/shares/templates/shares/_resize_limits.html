@@ -18,9 +18,9 @@
 <div id="quota_size"
      data-progress-indicator-for="id_new_size"
      data-quota-limit="{{ usages.maxTotalShareGigabytes }}"
-     data-quota-used="{{ usages.totalShareGigabytesUsed }}"
+     data-quota-used="{{ other_gigabytes_used }}"
      class="quota_bar">
-  {% widthratio usages.totalShareGigabytesUsed usages.maxTotalShareGigabytes 100 as gigabytes_percent %}
+  {% widthratio other_gigabytes_used usages.maxTotalShareGigabytes 100 as gigabytes_percent %}
   {% bs_progress_bar gigabytes_percent 0 %}
 </div>
 

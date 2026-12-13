@@ -452,6 +452,9 @@ class ShareViewTests(test.APITestCase):
 
         self.assertEqual(200, response.status_code)
         self.assertTemplateUsed(response, 'project/shares/resize.html')
+        # The text counts this share too, the progress bar adds it itself.
+        self.assertContains(response, '500 of 1,000 GiB Used')
+        self.assertContains(response, 'data-quota-used="495"')
         api_manila.share_get.assert_called_once_with(mock.ANY, self.share.id)
         self.assertFalse(api_manila.share_resize.called)
         api_manila.tenant_absolute_limits.assert_called_once_with(mock.ANY)

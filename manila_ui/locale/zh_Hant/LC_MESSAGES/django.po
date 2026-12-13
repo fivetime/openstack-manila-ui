@@ -2131,16 +2131,16 @@ msgid "key=value pairs per line can be set"
 msgstr "每行可設定一個「鍵=值」對"
 
 msgid "Replica gigabytes"
-msgstr "副本容量（GB）"
+msgstr "副本容量（GiB）"
 
 msgid "Gigabytes per share"
-msgstr "單一共享的容量（GB）"
+msgstr "單一共享的容量（GiB）"
 
 msgid "Share Backups"
 msgstr "共享備份"
 
 msgid "Share Backup gigabytes"
-msgstr "共享備份容量（GB）"
+msgstr "共享備份容量（GiB）"
 
 msgid "Yes"
 msgstr "是"

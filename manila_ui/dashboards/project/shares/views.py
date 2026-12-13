@@ -353,9 +353,12 @@ class ResizeView(forms.ModalFormView):
         args = (self.get_object().id,)
         context['submit_url'] = reverse(self.submit_url, args=args)
         try:
-            context['usages'] = manila.tenant_absolute_limits(self.request)
-            context['usages']['totalShareGigabytesUsed'] -= int(
-                self.get_object().size)
+            usages = manila.tenant_absolute_limits(self.request)
+            context['usages'] = usages
+            # The progress bar adds the new size to what the others use.
+            context['other_gigabytes_used'] = max(
+                usages['totalShareGigabytesUsed'] -
+                int(self.get_object().size), 0)
         except Exception:
             exceptions.handle(self.request)
 
