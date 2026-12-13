@@ -27,6 +27,7 @@ from manila_ui.dashboards.project.shares import forms
 from manila_ui.dashboards import utils
 from manila_ui.tests.dashboards.project import test_data
 from manila_ui.tests import helpers as test
+from manilaclient.common.apiclient import exceptions as m_exceptions
 
 INDEX_URL = reverse('horizon:project:shares:index')
 
@@ -254,7 +255,7 @@ class ShareViewTests(test.APITestCase):
         self.assertContains(
             res, "<div><b>Access Level: </b>rw</div>", len(rules), 200)
         self.assertContains(
-            res, "<div><b>Status: </b>active</div>", len(rules), 200)
+            res, "<div><b>Status: </b>Active</div>", len(rules), 200)
         self.assertNoMessages()
         api_manila.share_rules_list.assert_called_once_with(
             mock.ANY, self.share.id)
@@ -303,6 +304,39 @@ class ShareViewTests(test.APITestCase):
         self.assertTemplateUsed(res, 'project/shares/manage_rules.html')
         api_manila.share_rules_list.assert_called_once_with(
             mock.ANY, self.share.id)
+
+    @ddt.data(('cephfs', 'cephx'), ('NFS', 'ip'), ('CIFS', 'user'),
+              (None, 'ip'))
+    @ddt.unpack
+    def test_default_access_type(self, proto, expected):
+        self.assertEqual(expected, utils.default_access_type(proto))
+
+    def test_create_rule_post_bad_address(self):
+        self.mock_object(api_manila, "share_allow")
+        url = reverse('horizon:project:shares:rule_add', args=[self.share.id])
+
+        res = self.client.post(url, {
+            'access_type': 'ip', 'access_level': 'rw', 'metadata': '',
+            'method': 'CreateForm', 'access_to': 'not-an-ip'})
+
+        self.assertEqual(200, res.status_code)
+        self.assertContains(res, 'value="not-an-ip"')
+        self.assertContains(res, 'Enter a valid IPv4 or IPv6 address')
+        self.assertFalse(api_manila.share_allow.called)
+
+    def test_create_rule_post_refused_by_api(self):
+        self.mock_object(
+            api_manila, "share_allow",
+            mock.Mock(side_effect=m_exceptions.BadRequest('no such user')))
+        url = reverse('horizon:project:shares:rule_add', args=[self.share.id])
+
+        res = self.client.post(url, {
+            'access_type': 'user', 'access_level': 'rw', 'metadata': '',
+            'method': 'CreateForm', 'access_to': 'someuser'})
+
+        self.assertEqual(200, res.status_code)
+        self.assertContains(res, 'value="someuser"')
+        self.assertContains(res, 'no such user')
 
     def test_create_rule_get(self):
         url = reverse('horizon:project:shares:rule_add', args=[self.share.id])

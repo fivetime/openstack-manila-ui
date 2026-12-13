@@ -79,6 +79,7 @@ class ShareSnapshotsTable(tables.DataTable):
         ("in-use", True),
         ("available", True),
         ("creating", None),
+        ("deleting", None),
         ("error", False),
     )
     STATUS_DISPLAY_CHOICES = (
@@ -86,6 +87,7 @@ class ShareSnapshotsTable(tables.DataTable):
         ("available",
          pgettext_lazy("Current status of snapshot", "Available")),
         ("creating", pgettext_lazy("Current status of snapshot", "Creating")),
+        ("deleting", pgettext_lazy("Current status of snapshot", "Deleting")),
         ("error", pgettext_lazy("Current status of snapshot", "Error")),
     )
     name = tables.WrappingColumn(

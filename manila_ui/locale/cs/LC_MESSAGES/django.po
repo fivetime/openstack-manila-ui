@@ -81,9 +81,6 @@ msgstr "Aktivní"
 msgid "Add"
 msgstr "Přidat"
 
-msgid "Add Rule"
-msgstr "Přidat pravidlo"
-
 msgid "Add Security Service"
 msgstr "Přidat bezpečnostní službu"
 
@@ -2334,3 +2331,34 @@ msgstr "Chyba"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "Chyba při mazání"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "Aktivní"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "Čeká na použití"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "Čeká na odebrání"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "Používá se"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "Odebírá se"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "Mazání"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "Zadejte platnou adresu nebo síť (CIDR) IPv4 nebo IPv6."

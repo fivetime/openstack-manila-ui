@@ -36,6 +36,13 @@ class UpdateShareSnapshotRow(tables.Row):
         snapshot = manila.share_snapshot_get(request, snapshot_id)
         if not snapshot.name:
             snapshot.name = snapshot_id
+        # The API gives only the ID of the share. The list view looks the name
+        # up, so without this the refreshed row would lose its source.
+        try:
+            share = manila.share_get(request, snapshot.share_id)
+            snapshot.share = share.name or share.id
+        except Exception:
+            snapshot.share = snapshot.share_id
         return snapshot
 
 
@@ -230,10 +237,12 @@ class UpdateShareSnapshotRuleRow(tables.Row):
 class ShareSnapshotRulesTable(tables.DataTable):
     access_type = tables.Column("access_type", verbose_name=_("Access Type"))
     access_to = tables.Column("access_to", verbose_name=_("Access to"))
-    status = tables.Column("state", verbose_name=_("Status"))
+    status = tables.Column(
+        "state", verbose_name=_("Status"),
+        display_choices=project_utils.RULE_STATE_DISPLAY_CHOICES)
 
     def get_object_display(self, obj):
-        return obj.id
+        return "%s %s" % (obj.access_type, obj.access_to)
 
     class Meta(object):
         name = "rules"
@@ -272,6 +281,7 @@ class ShareSnapshotsTable(tables.DataTable):
         ("in-use", True),
         ("available", True),
         ("creating", None),
+        ("deleting", None),
         ("error", False),
     )
     STATUS_DISPLAY_CHOICES = (
@@ -279,6 +289,7 @@ class ShareSnapshotsTable(tables.DataTable):
         ("available",
          pgettext_lazy("Current status of snapshot", "Available")),
         ("creating", pgettext_lazy("Current status of snapshot", "Creating")),
+        ("deleting", pgettext_lazy("Current status of snapshot", "Deleting")),
         ("error", pgettext_lazy("Current status of snapshot", "Error")),
     )
     name = tables.Column(

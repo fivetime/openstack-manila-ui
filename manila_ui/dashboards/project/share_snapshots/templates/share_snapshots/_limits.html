@@ -14,16 +14,16 @@
 <h3>{% trans "Share Limits" %}</h3>
 
 <div class="quota_title clearfix">
-  <strong>{% trans "Total Gibibytes" %} <span>({{ usages.totalShareGigabytesUsed|intcomma }} {% trans "GiB" %})</span></strong>
-  <p>{{ usages.maxTotalShareGigabytes|quota:_("GiB")|intcomma }}</p>
+  <strong>{% trans "Share Snapshot gigabytes" %}</strong>
+  <p>{% blocktrans with used=usages.totalSnapshotGigabytesUsed|intcomma quota=usages.maxTotalSnapshotGigabytes|intcomma|quotainf %}{{ used }} of {{ quota }} GiB Used{% endblocktrans %}</p>
 </div>
 
-<div id="quota_size" data-progress-indicator-for="id_size" data-quota-limit="{{ usages.maxTotalShareGigabytes }}" data-quota-used="{{ usages.totalShareGigabytesUsed }}" class="quota_bar">
+<div id="quota_size" data-progress-indicator-for="id_size" data-quota-limit="{{ usages.maxTotalSnapshotGigabytes }}" data-quota-used="{{ usages.totalSnapshotGigabytesUsed }}" class="quota_bar">
 </div>
 
 <div class="quota_title clearfix">
-  <strong>{% trans "Number of Share Snapshots" %} <span>({{ usages.totalShareSnapshotsUsed|intcomma }})</span></strong>
-  <p>{{ usages.maxTotalShareSnapshots|quota|intcomma }}</p>
+  <strong>{% trans "Number of Share Snapshots" %}</strong>
+  <p>{% blocktrans with used=usages.totalShareSnapshotsUsed|intcomma quota=usages.maxTotalShareSnapshots|intcomma|quotainf %}{{ used }} of {{ quota }} Used{% endblocktrans %}</p>
 </div>
 
 <div id="quota_snapshots" data-progress-indicator-step-by="1" data-quota-limit="{{ usages.maxTotalShareSnapshots}}" data-quota-used="{{ usages.totalShareSnapshotsUsed }}" class="quota_bar">

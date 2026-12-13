@@ -81,9 +81,6 @@ msgstr "Aktiva"
 msgid "Add"
 msgstr "Aldoni"
 
-msgid "Add Rule"
-msgstr "Aldoni Regulon"
-
 msgid "Add Security Service"
 msgstr "Aldoni sekurecan servon"
 
@@ -2329,3 +2326,34 @@ msgstr "Eraro"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "Eraro dum forigo"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "Aktiva"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "Atendas aplikon"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "Atendas forigon"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "Aplikata"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "Forigata"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "Forigata"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "Enigu validan IPv4- aŭ IPv6-adreson aŭ reton (CIDR)."

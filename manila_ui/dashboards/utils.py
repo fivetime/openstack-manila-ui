@@ -13,11 +13,49 @@
 #    under the License.
 import base64
 import binascii
+import ipaddress
 import re
 
 from django.forms import ValidationError
 from django.utils.safestring import mark_safe
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import pgettext_lazy
+
+
+RULE_STATE_DISPLAY_CHOICES = (
+    ("active", pgettext_lazy("Current status of access rule", "Active")),
+    ("error", pgettext_lazy("Current status of access rule", "Error")),
+    ("queued_to_apply", pgettext_lazy("Current status of access rule",
+                                      "Waiting to be applied")),
+    ("queued_to_deny", pgettext_lazy("Current status of access rule",
+                                     "Waiting to be removed")),
+    ("applying", pgettext_lazy("Current status of access rule", "Applying")),
+    ("denying", pgettext_lazy("Current status of access rule", "Removing")),
+)
+
+# The access type that the drivers of a protocol usually expect.
+DEFAULT_ACCESS_TYPES = {
+    "CEPHFS": "cephx",
+    "CIFS": "user",
+    "GLUSTERFS": "cert",
+    "HDFS": "user",
+    "MAPRFS": "user",
+}
+
+
+def default_access_type(share_proto):
+    return DEFAULT_ACCESS_TYPES.get((share_proto or "").upper(), "ip")
+
+
+def validate_rule_target(access_type, access_to):
+    """Refuse what the API would, while the user can still correct it."""
+    if access_type != "ip":
+        return
+    try:
+        ipaddress.ip_network(access_to)
+    except ValueError:
+        raise ValidationError(
+            _("Enter a valid IPv4 or IPv6 address or network (CIDR)."))
 
 
 html_escape_table = {

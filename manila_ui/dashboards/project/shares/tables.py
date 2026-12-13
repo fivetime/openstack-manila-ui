@@ -12,7 +12,9 @@
 #    License for the specific language governing permissions and limitations
 #    under the License.
 
+from django.template.defaultfilters import capfirst
 from django.template.defaultfilters import title
+from django.template.defaultfilters import yesno
 from django.urls import reverse
 from django.utils.text import format_lazy
 from django.utils.translation import gettext_lazy as _
@@ -380,7 +382,9 @@ class RulesTable(tables.DataTable):
         "access_level", verbose_name=_("Access Level"))
     metadata = tables.Column(
         "metadata", verbose_name=_("Metadata"))
-    status = tables.Column("state", verbose_name=_("Status"))
+    status = tables.Column(
+        "state", verbose_name=_("Status"),
+        display_choices=utils.RULE_STATE_DISPLAY_CHOICES)
     access_key = tables.Column("access_key", verbose_name=_("Access Key"))
     created_at = tables.Column("created_at", verbose_name=_("Created At"),
                                filters=(filters.parse_isotime,))
@@ -388,7 +392,7 @@ class RulesTable(tables.DataTable):
                                filters=(filters.parse_isotime,))
 
     def get_object_display(self, obj):
-        return obj.id
+        return "%s %s" % (obj.access_type, obj.access_to)
 
     class Meta(object):
         name = "rules"
@@ -476,8 +480,11 @@ class ExportLocationFilterAction(tables.FilterAction):
 
 class ExportLocationsTable(tables.DataTable):
     path = tables.Column("path", verbose_name=_("Path"))
-    preferred = tables.Column("preferred", verbose_name=_("Preferred"))
-    is_admin = tables.Column("is_admin_only", verbose_name=_("Is admin only"))
+    preferred = tables.Column(
+        "preferred", verbose_name=_("Preferred"), filters=(yesno, capfirst))
+    is_admin = tables.Column(
+        "is_admin_only", verbose_name=_("Is admin only"),
+        filters=(yesno, capfirst))
     replica_id = tables.Column("share_instance_id",
                                verbose_name=_("Share Replica ID"))
     metadata = tables.Column(get_metadata, verbose_name=_("Metadata"))

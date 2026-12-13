@@ -61,3 +61,8 @@ class FakeEntity(object):
     def __init__(self, id, name):
         self.id = id
         self.name = name
+
+
+def yes_no(value):
+    """How the pages show a boolean, in English."""
+    return 'Yes' if value else 'No'

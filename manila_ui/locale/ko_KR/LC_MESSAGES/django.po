@@ -87,9 +87,6 @@ msgstr "활성화됨"
 msgid "Add"
 msgstr "추가"
 
-msgid "Add Rule"
-msgstr "규칙 추가"
-
 msgid "Add Security Service"
 msgstr "보안 서비스 추가"
 
@@ -2247,3 +2244,34 @@ msgstr "에러"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "삭제 중 에러"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "활성"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "에러"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "적용 대기 중"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "제거 대기 중"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "적용 중"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "제거 중"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "삭제 중"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "올바른 IPv4 또는 IPv6 주소나 네트워크(CIDR)를 입력하십시오."

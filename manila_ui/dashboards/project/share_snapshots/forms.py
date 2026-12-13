@@ -26,6 +26,7 @@ from horizon import messages
 
 from manila_ui.api import manila
 from manila_ui.dashboards import utils
+from manilaclient.common.apiclient import exceptions as m_exceptions
 
 
 class CreateShareSnapshotForm(forms.SelfHandlingForm):
@@ -97,6 +98,16 @@ class AddShareSnapshotRule(forms.SelfHandlingForm):
     access_to = forms.CharField(
         label=_("Access To"), max_length="255", required=True)
 
+    def clean(self):
+        data = super().clean()
+        if data.get('access_type') and data.get('access_to'):
+            try:
+                utils.validate_rule_target(
+                    data['access_type'], data['access_to'])
+            except ValidationError as e:
+                self.add_error('access_to', e)
+        return data
+
     def handle(self, request, data):
         snapshot_id = self.initial['snapshot_id']
         try:
@@ -107,6 +118,11 @@ class AddShareSnapshotRule(forms.SelfHandlingForm):
             message = _('Creating snapshot rule for "%s"') % data['access_to']
             messages.success(request, message)
             return True
+        except m_exceptions.BadRequest as e:
+            # Keep the form open: the user can correct what the API refused.
+            self.api_error(_('Unable to add snapshot rule.'))
+            self.api_error(str(e))
+            return False
         except Exception:
             redirect = reverse(
                 "horizon:project:share_snapshots:share_snapshot_manage_rules",

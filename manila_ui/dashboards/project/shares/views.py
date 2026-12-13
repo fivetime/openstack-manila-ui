@@ -207,12 +207,12 @@ class AddRuleView(forms.ModalFormView):
     form_class = share_form.AddRule
     form_id = "rule_add"
     template_name = 'project/shares/rule_add.html'
-    modal_header = _("Add Rule")
+    modal_header = _("Add rule")
     modal_id = "rule_add_modal"
     submit_label = _("Add")
     submit_url = "horizon:project:shares:rule_add"
     success_url = reverse_lazy("horizon:project:shares:index")
-    page_title = _('Add Rule')
+    page_title = _('Add rule')
 
     def get_object(self):
         if not hasattr(self, "_object"):
@@ -235,7 +235,9 @@ class AddRuleView(forms.ModalFormView):
         share = self.get_object()
         return {'share_id': self.kwargs["share_id"],
                 'name': share.name,
-                'description': share.description}
+                'description': share.description,
+                'access_type': ui_utils.default_access_type(
+                    getattr(share, 'share_proto', None))}
 
     def get_success_url(self):
         return reverse("horizon:project:shares:manage_rules",

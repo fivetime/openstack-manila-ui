@@ -95,7 +95,8 @@ class SnapshotsTests(test.BaseAdminViewTests):
         for el in export_locations:
             self.assertContains(res, "value=\"%s\"" % el.path, 1, 200)
             self.assertContains(
-                res, "<div><b>Is admin only:</b> %s</div>" % el.is_admin_only,
+                res, "<div><b>Is admin only:</b> %s</div>" %
+                test.yes_no(el.is_admin_only),
                 1, 200)
             self.assertContains(
                 res, ("<div><b>Snapshot Replica ID:</b> %s</div>" %
@@ -106,7 +107,7 @@ class SnapshotsTests(test.BaseAdminViewTests):
                 res, "<div><b>Access to: </b>%s</div>" % rule.access_to,
                 1, 200)
         self.assertContains(
-            res, "<div><b>Status: </b>active</div>", len(rules), 200)
+            res, "<div><b>Status: </b>Active</div>", len(rules), 200)
         self.assertNoMessages()
         api_manila.share_get.assert_called_once_with(mock.ANY, share.id)
         api_manila.share_snapshot_get.assert_called_once_with(

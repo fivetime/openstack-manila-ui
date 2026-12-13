@@ -19,6 +19,8 @@ import manila_ui.local.enabled
 import openstack_dashboard.enabled
 from openstack_dashboard.utils import settings
 
+# The template tags of the plugin are found only in a registered application.
+INSTALLED_APPS = list(INSTALLED_APPS) + ['manila_ui']
 MANILA_UI_APPS = list(INSTALLED_APPS) + ['manila_ui.dashboards']
 settings.update_dashboards(
     [

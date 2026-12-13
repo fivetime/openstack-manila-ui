@@ -94,9 +94,6 @@ msgstr "Активный"
 msgid "Add"
 msgstr "Добавить"
 
-msgid "Add Rule"
-msgstr "Добавить правило"
-
 msgid "Add Security Service"
 msgstr "Добавить службу безопасности"
 
@@ -2395,3 +2392,34 @@ msgstr "Ошибка"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "Ошибка удаления"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "Активно"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "Ошибка"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "Ожидает применения"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "Ожидает удаления"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "Применяется"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "Удаляется"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "Удаление"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "Введите корректный адрес или сеть (CIDR) IPv4 или IPv6."

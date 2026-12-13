@@ -336,6 +336,16 @@ class AddRule(forms.SelfHandlingForm):
         label=_("Metadata"), required=False,
         widget=forms.Textarea(attrs={'rows': 4}))
 
+    def clean(self):
+        data = super().clean()
+        if data.get('access_type') and data.get('access_to'):
+            try:
+                utils.validate_rule_target(
+                    data['access_type'], data['access_to'])
+            except ValidationError as e:
+                self.add_error('access_to', e)
+        return data
+
     def handle(self, request, data):
         share_id = self.initial['share_id']
         metadata = {}
@@ -358,6 +368,11 @@ class AddRule(forms.SelfHandlingForm):
             message = _('Creating rule for "%s"') % data['access_to']
             messages.success(request, message)
             return True
+        except m_exceptions.BadRequest as e:
+            # Keep the form open: the user can correct what the API refused.
+            self.api_error(_('Unable to add rule.'))
+            self.api_error(str(e))
+            return False
         except Exception:
             redirect = reverse("horizon:project:shares:manage_rules",
                                args=[self.initial['share_id']])

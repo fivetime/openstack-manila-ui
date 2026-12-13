@@ -80,9 +80,6 @@ msgstr "稼働中"
 msgid "Add"
 msgstr "追加"
 
-msgid "Add Rule"
-msgstr "ルールの追加"
-
 msgid "Add Security Service"
 msgstr "セキュリティーサービスの追加"
 
@@ -2215,3 +2212,34 @@ msgstr "エラー"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "削除エラー"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "有効"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "適用待ち"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "削除待ち"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "適用中"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "削除中"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "削除中"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "有効な IPv4 または IPv6 のアドレスかネットワーク (CIDR) を入力してください。"

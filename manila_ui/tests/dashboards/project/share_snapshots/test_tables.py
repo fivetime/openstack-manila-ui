@@ -77,3 +77,26 @@ class CreateSnapshotTests(base.APITestCase):
         self.assertIn('disabled', self.create_snapshot.classes)
 
         self.assertTrue(result)
+
+
+@ddt.ddt
+class UpdateShareSnapshotRowTests(base.APITestCase):
+
+    @ddt.data(('my-share', None, 'my-share'), (None, None, 'share-id'),
+              (None, Exception('fake'), 'share-id'))
+    @ddt.unpack
+    def test_refreshed_row_keeps_the_source(self, name, exc, expected):
+        snapshot = mock.Mock(share_id='share-id', spec=['share_id', 'name'])
+        share = mock.Mock(id='share-id')
+        share.name = name
+        self.mock_object(
+            api_manila, "share_snapshot_get",
+            mock.Mock(return_value=snapshot))
+        self.mock_object(
+            api_manila, "share_get",
+            mock.Mock(return_value=share, side_effect=exc))
+
+        row = tables.UpdateShareSnapshotRow(mock.MagicMock())
+        result = row.get_data(mock.Mock(), 'snapshot-id')
+
+        self.assertEqual(expected, result.share)

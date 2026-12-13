@@ -80,9 +80,6 @@ msgstr "作用中"
 msgid "Add"
 msgstr "加入"
 
-msgid "Add Rule"
-msgstr "加入規則"
-
 msgid "Add Security Service"
 msgstr "新增安全服務"
 
@@ -2210,3 +2207,34 @@ msgstr "錯誤"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "刪除時發生錯誤"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "已生效"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "錯誤"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "等待套用"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "等待移除"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "套用中"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "移除中"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "刪除中"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "請輸入有效的 IPv4 或 IPv6 位址或網路（CIDR）。"

@@ -80,9 +80,6 @@ msgstr "活动"
 msgid "Add"
 msgstr "添加"
 
-msgid "Add Rule"
-msgstr "添加规则"
-
 msgid "Add Security Service"
 msgstr "添加安全服务"
 
@@ -2209,3 +2206,34 @@ msgstr "错误"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "删除出错"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "已生效"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "等待应用"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "等待移除"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "应用中"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "移除中"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "删除中"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "请输入有效的 IPv4 或 IPv6 地址或网络（CIDR）。"

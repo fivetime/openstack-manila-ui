@@ -63,9 +63,11 @@ class ReplicasTests(test.BaseAdminViewTests):
         for el in export_locations:
             self.assertContains(res, "value=\"%s\"" % el.path, 1, 200)
             self.assertContains(
-                res, "<div><b>Preferred:</b> %s</div>" % el.preferred, 1, 200)
+                res, "<div><b>Preferred:</b> %s</div>" %
+                test.yes_no(el.preferred), 1, 200)
             self.assertContains(
-                res, "<div><b>Is admin only:</b> %s</div>" % el.is_admin_only,
+                res, "<div><b>Is admin only:</b> %s</div>" %
+                test.yes_no(el.is_admin_only),
                 1, 200)
         self.assertNoMessages()
         api_manila.share_replica_get.assert_called_once_with(

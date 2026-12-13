@@ -1,4 +1,4 @@
-{% load i18n sizeformat parse_date %}
+{% load i18n sizeformat parse_date manila_status %}
 
 <h3>{% trans "Share Replica Overview" %}</h3>
 <div class="detail">
@@ -10,7 +10,7 @@
     {% url 'horizon:project:shares:detail' replica.share_id as share_url%}
     <dd><a href="{{ share_url }}">{{ replica.share_id }}</a></dd>
     <dt>{% trans "Status" %}</dt>
-    <dd>{{ replica.status|capfirst }}</dd>
+    <dd>{{ replica.status|status_label:"replica" }}</dd>
     <dt>{% trans "Replica state" %}</dt>
     <dd>{{ replica.replica_state|capfirst }}</dd>
     {% if replica.export_locations %}
@@ -22,9 +22,9 @@
                        value="{{ el.path }}" size="{{ replica.el_size }}"
                        onClick="this.setSelectionRange(0, this.value.length)">
             </div>
-            <div><b>{% trans "Preferred:" %}</b> {{ el.preferred }}</div>
+            <div><b>{% trans "Preferred:" %}</b> {{ el.preferred|yesno|capfirst }}</div>
             {% if el.is_admin_only == True or el.is_admin_only == False %}
-            <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only }}</div>
+            <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only|yesno|capfirst }}</div>
             {% endif %}
           </p></dd>
         {% endfor %}

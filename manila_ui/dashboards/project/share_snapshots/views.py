@@ -167,12 +167,12 @@ class AddShareSnapshotRuleView(forms.ModalFormView):
     form_class = ss_forms.AddShareSnapshotRule
     form_id = "rule_add_snap"
     template_name = 'project/share_snapshots/rule_add.html'
-    modal_header = _("Add Rule")
+    modal_header = _("Add rule")
     modal_id = "rule_add_share_snapshot_modal"
     submit_label = _("Add")
     submit_url = "horizon:project:share_snapshots:share_snapshot_rule_add"
     success_url = reverse_lazy("horizon:project:share_snapshots:index")
-    page_title = _('Add Rule')
+    page_title = _('Add rule')
 
     def get_object(self):
         if not hasattr(self, "_object"):
@@ -196,7 +196,9 @@ class AddShareSnapshotRuleView(forms.ModalFormView):
         snapshot = self.get_object()
         return {'snapshot_id': self.kwargs["snapshot_id"],
                 'name': snapshot.name,
-                'description': snapshot.description}
+                'description': snapshot.description,
+                'access_type': ui_utils.default_access_type(
+                    getattr(snapshot, 'share_proto', None))}
 
     def get_success_url(self):
         return reverse(

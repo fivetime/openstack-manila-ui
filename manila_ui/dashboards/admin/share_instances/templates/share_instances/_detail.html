@@ -1,4 +1,4 @@
-{% load i18n sizeformat parse_date %}
+{% load i18n sizeformat parse_date manila_status %}
 
 <h3>{% trans "Share Instance Overview" %}</h3>
 <div class="detail">
@@ -7,7 +7,7 @@
     <dt>{% trans "ID" %}</dt>
     <dd>{{ share_instance.id }}</dd>
     <dt>{% trans "Status" %}</dt>
-    <dd>{{ share_instance.status|capfirst }}</dd>
+    <dd>{{ share_instance.status|status_label:"share_instance" }}</dd>
     <dt>{% trans "Export locations" %}</dt>
     {% if share_instance.export_locations %}
     {% for el in share_instance.export_locations %}
@@ -17,9 +17,9 @@
                    value="{{ el.path }}" size="{{ share_instance.el_size }}"
                    onClick="this.setSelectionRange(0, this.value.length)">
         </div>
-        <div><b>{% trans "Preferred:" %}</b> {{ el.preferred }}</div>
+        <div><b>{% trans "Preferred:" %}</b> {{ el.preferred|yesno|capfirst }}</div>
         {% if el.is_admin_only == True or el.is_admin_only == False %}
-        <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only }}</div>
+        <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only|yesno|capfirst }}</div>
         {% endif %}
       </p></dd>
     {% endfor %}

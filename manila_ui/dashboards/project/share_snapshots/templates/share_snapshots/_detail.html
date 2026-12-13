@@ -1,4 +1,4 @@
-{% load i18n sizeformat parse_date %}
+{% load i18n sizeformat parse_date manila_status %}
 
 <h3>{% trans "Snapshot Overview" %}</h3>
 <div class="detail">
@@ -16,7 +16,7 @@
     <dd>{{ snapshot.description }}</dd>
     {% endif %}
     <dt>{% trans "Status" %}</dt>
-    <dd>{{ snapshot.status|capfirst }}</dd>
+    <dd>{{ snapshot.status|status_label:"snapshot" }}</dd>
     {% if snapshot.export_locations %}
     <dt>{% trans "Export locations" %}</dt>
     {% for el in snapshot.export_locations %}
@@ -27,7 +27,7 @@
                    onClick="this.setSelectionRange(0, this.value.length)">
         </div>
         {% if el.is_admin_only != None %}
-        <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only }}</div>
+        <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only|yesno|capfirst }}</div>
         {% endif %}
         {% if el.share_snapshot_instance_id %}
         <div><b>{% trans "Snapshot Replica ID:" %}</b> {{ el.share_snapshot_instance_id }}</div>
@@ -47,7 +47,7 @@
     <dt>{{ rule.access_type }}</dt>
     <dd><p>
       <div><b>{% trans "Access to:" %} </b>{{ rule.access_to }}</div>
-      <div><b>{% trans "Status:" %} </b>{{ rule.state }}</div>
+      <div><b>{% trans "Status:" %} </b>{{ rule.state|status_label:"rule" }}</div>
     </p></dd>
   {% endfor %}
   </dl>

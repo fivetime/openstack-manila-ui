@@ -1,4 +1,4 @@
-{% load i18n sizeformat parse_date %}
+{% load i18n sizeformat parse_date manila_status %}
 
 <h3>{% trans "Share Group Overview" %}</h3>
 <div class="detail">
@@ -11,7 +11,7 @@
     <dt>{% trans "Description" %}</dt>
     <dd>{{ share_group.description }}</dd>
     <dt>{% trans "Status" %}</dt>
-    <dd>{{ share_group.status|capfirst }}</dd>
+    <dd>{{ share_group.status|status_label:"share_group" }}</dd>
     <dt>{% trans "Created" %}</dt>
     <dd>{{ share_group.created_at|parse_date }}</dd>
     <dt>{% trans "Host" %}</dt>

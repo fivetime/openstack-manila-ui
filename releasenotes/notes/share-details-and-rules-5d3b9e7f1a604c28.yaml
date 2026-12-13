@@ -1,0 +1,22 @@
+---
+features:
+  - |
+    The dialog that adds an access rule preselects the access type that suits
+    the protocol of the share, such as ``cephx`` for CephFS.
+fixes:
+  - |
+    The detail pages of shares, snapshots, replicas, share groups, share
+    instances and share servers translate states, visibility and yes/no
+    values. The states of access rules are translated too.
+  - |
+    An invalid address in a new access rule, or a rule that the API refuses,
+    is now reported in the dialog, which stays open with the values entered.
+  - |
+    Deleting an access rule names the rule by its type and target instead of
+    its ID.
+  - |
+    The dialogs that resize a share and create a snapshot show the used and
+    total quota. They labeled the total as available, and the dialog for
+    snapshots showed the quota of shares instead of that of snapshots.
+  - |
+    A snapshot keeps its source when its row is refreshed.

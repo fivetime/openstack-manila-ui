@@ -83,9 +83,6 @@ msgstr "Etkin"
 msgid "Add"
 msgstr "Ekle"
 
-msgid "Add Rule"
-msgstr "Kural Ekle"
-
 msgid "Add Security Service"
 msgstr "Güvenlik Servisi Ekle"
 
@@ -2322,3 +2319,34 @@ msgstr "Hata"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "Silme hatası"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "Etkin"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "Hata"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "Uygulanmayı bekliyor"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "Kaldırılmayı bekliyor"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "Uygulanıyor"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "Kaldırılıyor"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "Siliniyor"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "Geçerli bir IPv4 veya IPv6 adresi ya da ağı (CIDR) girin."

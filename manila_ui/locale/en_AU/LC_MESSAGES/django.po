@@ -81,9 +81,6 @@ msgstr "Active"
 msgid "Add"
 msgstr "Add"
 
-msgid "Add Rule"
-msgstr "Add Rule"
-
 msgid "Add Security Service"
 msgstr "Add Security Service"
 
@@ -2298,3 +2295,34 @@ msgstr "Error"
 msgctxt "Current status of share instance"
 msgid "Error deleting"
 msgstr "Error deleting"
+
+msgctxt "Current status of access rule"
+msgid "Active"
+msgstr "Active"
+
+msgctxt "Current status of access rule"
+msgid "Error"
+msgstr "Error"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be applied"
+msgstr "Waiting to be applied"
+
+msgctxt "Current status of access rule"
+msgid "Waiting to be removed"
+msgstr "Waiting to be removed"
+
+msgctxt "Current status of access rule"
+msgid "Applying"
+msgstr "Applying"
+
+msgctxt "Current status of access rule"
+msgid "Removing"
+msgstr "Removing"
+
+msgctxt "Current status of snapshot"
+msgid "Deleting"
+msgstr "Deleting"
+
+msgid "Enter a valid IPv4 or IPv6 address or network (CIDR)."
+msgstr "Enter a valid IPv4 or IPv6 address or network (CIDR)."

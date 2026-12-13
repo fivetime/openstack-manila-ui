@@ -152,7 +152,7 @@ class SnapshotSnapshotViewTests(test.TestCase):
                 res, "<div><b>Access to: </b>%s</div>" % rule.access_to,
                 1, 200)
         self.assertContains(
-            res, "<div><b>Status: </b>active</div>", len(rules), 200)
+            res, "<div><b>Status: </b>Active</div>", len(rules), 200)
         self.assertNoMessages()
         api_manila.share_get.assert_called_once_with(mock.ANY, share.id)
         api_manila.share_snapshot_get.assert_called_once_with(
