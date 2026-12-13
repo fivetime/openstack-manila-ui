@@ -22,9 +22,9 @@
     <dt>{% trans "Capabilities" %}</dt>
     <dd>
         {% if share_group.consistent_snapshot_support %}
-            Consistent snapshots are supported
+            {% trans "Consistent snapshots are supported" %}
         {% else %}
-            None
+            {% trans "None" %}
         {% endif %}
     </dd>
     {% if share_group.availability_zone %}
@@ -63,7 +63,7 @@
         </div>
         <div>
             {% trans "Share Type Visibility:" %}
-            {% if st.is_public %}Public{% else %}Private{% endif %}
+            {% if st.is_public %}{% trans "Public" %}{% else %}{% trans "Private" %}{% endif %}
         </div>
         <div>
             {% trans "Network handling enabled:" %}

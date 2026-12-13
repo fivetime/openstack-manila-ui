@@ -1,0 +1,2134 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Chinese (Traditional)\n"
+"Language: zh-Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"「管理」Manila 主機上的現有共享，使該共享在 OpenStack 中可見。<br> <br> 等同於 <tt>'openstack share "
+"adopt'</tt> 命令。"
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "已使用 %(used)s GiB，共 %(quota)s GiB"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "已使用 %(used)s，共 %(quota)s"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "（超過配額）"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "存取金鑰"
+
+msgid "Access Key:"
+msgstr "存取金鑰："
+
+msgid "Access Level"
+msgstr "存取級別"
+
+msgid "Access Level:"
+msgstr "存取級別："
+
+msgid "Access Rules"
+msgstr "存取規則"
+
+msgid "Access To"
+msgstr "存取對象"
+
+msgid "Access Type"
+msgstr "存取類型"
+
+msgid "Access to"
+msgstr "存取對象"
+
+msgid "Access to:"
+msgstr "存取對象："
+
+msgid "Action"
+msgstr "行為"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "作用中"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "作用中"
+
+msgid "Add"
+msgstr "加入"
+
+msgid "Add Rule"
+msgstr "加入規則"
+
+msgid "Add Security Service"
+msgstr "新增安全服務"
+
+msgid "Add Share Snapshot Rule"
+msgstr "新增共享即時存檔規則"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"向共享新增政策規則：「ip」規則表示 IPv4 或 IPv6 位址，「user」規則表示使用者名稱或使用者群組，「cephx」規則表示 Ceph 驗證 "
+"ID。"
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"向即時存檔新增政策規則：「ip」規則表示 IP 位址，「user」規則表示使用者名稱或使用者群組，「cephx」規則表示 Ceph 驗證 "
+"ID，「cert」規則表示憑證。"
+
+msgid "Add rule"
+msgstr "加入規則"
+
+msgid "Add security services to share network."
+msgstr "向共享網路新增安全服務。"
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr "輸入欄位中的所有「key=value」對都將被設定為詮釋資料。"
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr "所有鍵和值的長度必須在 1 到 255 之間。"
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr "左側欄位中的所有鍵值對都已為此詮釋資料設定。"
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr "左側欄位中的所有鍵值對都已為此共享群組類型設定。"
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr "左側欄位中的所有鍵值對都已為此共享類型設定。"
+
+msgid "Allow project access to share group type."
+msgstr "允許專案存取共享群組類型。"
+
+msgid "Allow project access to share type."
+msgstr "允許專案存取共享類型。"
+
+msgid "At least one security service must be specified."
+msgstr "必須至少指定一個安全服務。"
+
+msgid "At least one share type must be specified."
+msgstr "必須至少指定一個共享類型。"
+
+msgid "Availability Zone"
+msgstr "可用區域"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "可用"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "可用"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "可用"
+
+msgid "Available networks"
+msgstr "可用網路"
+
+msgid "Available projects"
+msgstr "可用專案"
+
+msgid "Available security services"
+msgstr "可用的安全服務"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cancel Migration"
+msgstr "取消遷移"
+
+msgid "Cancel migration"
+msgstr "取消遷移"
+
+msgid "Cancel migration of a Share"
+msgstr "取消共享的遷移"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"取消正在遷移的共享的遷移。<br> <br> 等同於 <tt>'openstack share migration cancel'</tt> 命令。"
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr "無法調整到 %(new)i GiB。僅有 %(avail)i GiB 可用。"
+
+msgid "Capabilities"
+msgstr "能力"
+
+msgid "Choose a snapshot"
+msgstr "選擇即時存檔"
+
+msgid "Complete Migration"
+msgstr "完成遷移"
+
+msgid "Complete migration"
+msgstr "完成遷移"
+
+msgid "Complete migration of a Share"
+msgstr "完成共享的遷移"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"完成正在遷移的共享到另一台 Manila 主機的遷移。此操作預計會造成中斷。<br> <br> 等同於 <tt>'openstack share "
+"migration complete'</tt> 命令。"
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "確認取消共享遷移"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "確認完成共享遷移"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr "確認取得共享的遷移進度"
+
+msgid "Confirm Password"
+msgstr "確認密碼"
+
+msgid "Confirm Unmanage Share"
+msgstr "確認取消管理共享"
+
+msgid "Consistent snapshots are supported"
+msgstr "支援一致性即時存檔"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr "在儲存的 <b>%(level)s</b> 層級支援一致性即時存檔"
+
+msgid "Create"
+msgstr "建立"
+
+msgid "Create Group Share Type"
+msgstr "建立共享群組類型"
+
+msgid "Create Replica"
+msgstr "建立副本"
+
+msgid "Create Security Service"
+msgstr "建立安全服務"
+
+msgid "Create Share"
+msgstr "建立共享"
+
+msgid "Create Share Group"
+msgstr "建立共享群組"
+
+msgid "Create Share Group Snapshot"
+msgstr "建立共享群組即時存檔"
+
+msgid "Create Share Group Type"
+msgstr "建立共享群組類型"
+
+msgid "Create Share Network"
+msgstr "建立共享網路"
+
+msgid "Create Share Network Subnet"
+msgstr "建立共享網路子網路"
+
+msgid "Create Share Replica"
+msgstr "建立共享副本"
+
+msgid "Create Share Snapshot"
+msgstr "建立共享即時存檔"
+
+msgid "Create Share Type"
+msgstr "建立共享類型"
+
+msgid "Create Subnet"
+msgstr "建立子網路"
+
+msgid "Create a Share"
+msgstr "建立共享"
+
+msgid "Create share replica in specific availability zone."
+msgstr "在指定的可用區域中建立共享副本。"
+
+msgid "Created"
+msgstr "已建立"
+
+msgid "Created At"
+msgstr "建立時間"
+
+msgid "Created At:"
+msgstr "建立時間："
+
+msgid "Created at"
+msgstr "建立時間"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "已建立共享網路「%s」。"
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "建立中"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "建立中"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "建立中"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "建立中"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "正在為共享「%s」建立副本。"
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "正在為「%s」建立規則"
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "正在建立共享「%s」"
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "正在建立共享群組「%s」"
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "正在建立共享群組即時存檔「%s」。"
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "正在建立共享即時存檔「%s」。"
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "正在為「%s」建立即時存檔規則"
+
+msgid "Current Size (GiB)"
+msgstr "目前容量 (GiB)"
+
+msgid "DNS IP"
+msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "刪除鎖"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "刪除副本"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "刪除規則"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "刪除安全服務"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "刪除共享"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "刪除共享群組"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "刪除共享群組即時存檔"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "刪除共享群組類型"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "刪除共享網路"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "刪除共享伺服器"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "刪除共享即時存檔"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "刪除共享即時存檔規則"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "刪除共享類型"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "刪除即時存檔"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "刪除使用者訊息"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "已刪除鎖"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "已刪除副本"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "已刪除規則"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "已刪除安全服務"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "已刪除共享"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "已刪除共享群組"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "已刪除共享群組即時存檔"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "已刪除共享群組類型"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "已刪除共享網路"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "已刪除共享伺服器"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "已刪除共享即時存檔"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "已刪除共享即時存檔規則"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "已刪除共享類型"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "已刪除即時存檔"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "已刪除使用者訊息"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "刪除中"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "刪除中"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Description:"
+msgstr "描述："
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "共享將要遷移到的目標主機和儲存池。"
+
+msgid "Domain"
+msgstr "網域"
+
+msgid "Driver handles share servers"
+msgstr "由驅動程式處理共享伺服器"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr "驅動程式選項（例如 Generic 驅動程式的「volume_id」等）"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "鍵「%s」重複。"
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "Edit Export Location Metadata"
+msgstr "編輯匯出位置詮釋資料"
+
+msgid "Edit Lock"
+msgstr "編輯鎖"
+
+msgid "Edit Lock Reason"
+msgstr "編輯鎖定原因"
+
+msgid "Edit Metadata"
+msgstr "編輯詮釋資料"
+
+msgid "Edit Rule Metadata"
+msgstr "編輯規則詮釋資料"
+
+msgid "Edit Security Service"
+msgstr "編輯安全服務"
+
+msgid "Edit Share"
+msgstr "編輯共享"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "編輯共享匯出位置詮釋資料"
+
+msgid "Edit Share Metadata"
+msgstr "編輯共享詮釋資料"
+
+msgid "Edit Share Network"
+msgstr "編輯共享網路"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "編輯共享網路子網路詮釋資料"
+
+msgid "Edit Share Snapshot"
+msgstr "編輯共享即時存檔"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "編輯共享即時存檔詮釋資料"
+
+msgid "Edit Share network"
+msgstr "編輯共享網路"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr "強制要求將共享的即時存檔一併遷移到目標位置。如果設定為 True，將不會嘗試主機輔助遷移。"
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr "強制要求遷移過程不中斷服務。如果設定為 True，將不會嘗試主機輔助遷移。"
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr "強制要求在移動內容時共享保持可寫。如果設定為 True，將不會嘗試主機輔助遷移。"
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr "強制要求在移動內容時保留所有檔案詮釋資料。如果設定為 True，將不會嘗試主機輔助遷移。"
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr "強制使用主機輔助遷移方式，該方式會繞過驅動程式的最佳化。"
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "錯誤"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "錯誤"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "錯誤"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "錯誤"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "錯誤"
+
+msgid "Expected only pairs of key=value."
+msgstr "只能使用「鍵=值」形式的鍵值對。"
+
+msgid "Expires at"
+msgstr "過期時間"
+
+msgid "Export Locations"
+msgstr "匯出位置"
+
+msgid "Export location"
+msgstr "匯出位置"
+
+msgid "Export location metadata updated."
+msgstr "已更新匯出位置詮釋資料。"
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr "共享的匯出位置。NFS 範例：1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "匯出位置"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "擴充出錯"
+
+msgid "Extra Spec"
+msgstr "額外規格"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr "額外規格「driver_handles_share_servers」為必要項目，且值必須為布林值。"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr "額外規格「driver_handles_share_servers」為必要項目，且值必須為布林值。"
+
+msgid "Extra specs"
+msgstr "額外規格"
+
+msgid "Force Host Assisted Migration"
+msgstr "強制使用主機輔助遷移"
+
+msgid "From here you can modify name and description of a security service."
+msgstr "您可以在此修改安全服務的名稱和描述。"
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr "您可以在此修改共享群組即時存檔的名稱和描述。"
+
+msgid "From here you can modify name and description of a share network."
+msgstr "您可以在此修改共享網路的名稱和描述。"
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr "您可以在此修改即時存檔的名稱和描述。"
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr "您可以在此修改共享群組的名稱、描述和可見性。"
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr "您可以在此修改共享的名稱、描述和可見性。"
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr "您可以在此修改共享類型的名稱、描述、額外規格和可見性。"
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "您可以在此將共享還原到其最新即時存檔。"
+
+msgid "From here you can update share network info. "
+msgstr "您可以在此更新共享網路資訊。"
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr "您可以在此更新預設共享配額（最大限制）。"
+
+msgid "Get Migration Progress"
+msgstr "取得遷移進度"
+
+msgid "Get migration progress"
+msgstr "取得遷移進度"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr "欄位「driver_options」的值不正確。只能使用「鍵=值」形式的鍵值對。"
+
+msgid "Group specs"
+msgstr "群組規格"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "您可以在此修改共享類型的額外規格。"
+
+msgid "Here can be modified group specs for share group type."
+msgstr "您可以在此修改共享群組類型的群組規格。"
+
+msgid "Host"
+msgstr "主機"
+
+msgid "Host of share"
+msgstr "共享所在主機"
+
+msgid "Host to migrate share"
+msgstr "共享的遷移目標主機"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr "共享所在的主機，例如：some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID："
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr "必要的額外規格「spec_driver_handles_share_servers」的值不正確。允許的值為 %s，不區分大小寫。"
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "使用中"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "使用中"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "未啟用"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr "格式無效：每行必須包含一個「key=value」對。如果要刪除某個鍵，請確保該鍵存在。"
+
+msgid "Is admin only"
+msgstr "僅管理員可見"
+
+msgid "Is admin only:"
+msgstr "僅管理員可見："
+
+msgid "Is default"
+msgstr "是否預設"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "鍵「%s」的長度不正確。"
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "鍵不能包含空格。請檢查字串「%s」。"
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "鍵不能包含空格。「%s」有錯誤。"
+
+msgid "Limit"
+msgstr "限制"
+
+msgid "Lock Reason"
+msgstr "鎖定原因"
+
+msgid "Lock reason updated successfully."
+msgstr "成功更新鎖定原因。"
+
+msgid "Locked Access Rules"
+msgstr "已鎖定的存取規則"
+
+msgid "Locked Shares"
+msgstr "已鎖定的共享"
+
+msgid "Make visible to users from all projects"
+msgstr "對所有專案的使用者可見"
+
+msgid "Manage"
+msgstr "管理"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "管理出錯"
+
+msgid "Manage Replicas"
+msgstr "管理副本"
+
+msgid "Manage Rules"
+msgstr "管理規則"
+
+msgid "Manage Share"
+msgstr "管理共享"
+
+msgid "Manage Share Group Type Access"
+msgstr "管理共享群組類型的存取權限"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "管理共享即時存檔規則"
+
+msgid "Manage Share Type Access"
+msgstr "管理共享類型的存取權限"
+
+msgid "Message"
+msgstr "訊息"
+
+msgid "Message Level"
+msgstr "訊息級別"
+
+msgid "Metadata"
+msgstr "詮釋資料"
+
+msgid "Migrate Share"
+msgstr "遷移共享"
+
+msgid "Migrate a Share"
+msgstr "遷移共享"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"將現有共享遷移到另一台 Manila 主機。這會把共享的所有資料從一台主機移動到另一台主機。<br> <br> 等同於 <tt>'openstack "
+"share migration start'</tt> 命令。"
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "遷移中"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "正在遷入"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr "共享 %(name)s 的遷移進度為百分之 %(progress)s。"
+
+msgid "Mount snapshot support"
+msgstr "支援掛載即時存檔"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "Name:"
+msgstr "名稱："
+
+msgid "Network handling enabled:"
+msgstr "啟用網路處理："
+
+msgid "Networks"
+msgstr "網路"
+
+msgid "Neutron Network"
+msgstr "Neutron 網路"
+
+msgid "Neutron Subnet"
+msgstr "Neutron 子網路"
+
+msgid "New Size (GiB)"
+msgstr "新容量 (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "為遷移後的共享設定新的共享網路"
+
+msgid "New share type to be set in migrating share"
+msgstr "為遷移的共享設定新的共享類型"
+
+msgid "New size must be different from the existing size"
+msgstr "新大小必須與現有大小不同"
+
+msgid "No projects found."
+msgstr "找不到任何專案。"
+
+msgid "No projects selected."
+msgstr "未選擇專案。"
+
+msgid "No security services found."
+msgstr "找不到安全服務。"
+
+msgid "No security services selected."
+msgstr "未選擇安全服務。"
+
+msgid "No source, empty share"
+msgstr "無來源，空共享"
+
+msgid "No source, empty share group"
+msgstr "無來源，空共享群組"
+
+msgid "Nondisruptive"
+msgstr "不中斷服務"
+
+msgid "None"
+msgstr "無"
+
+msgid "Number of Share Snapshots"
+msgstr "共享即時存檔數量"
+
+msgid "Number of Shares"
+msgstr "共享數量"
+
+msgid "Obtain Migration Progress"
+msgstr "取得遷移進度"
+
+msgid "Obtain migration progress of a Share"
+msgstr "取得共享的遷移進度"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"取得正在遷移的共享的遷移進度。<br> <br> 等同於 <tt>'openstack share migration show'</tt> 命令。"
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "每行一個操作，空行將被忽略。"
+
+msgid "Organizational Unit"
+msgstr "組織單位"
+
+msgid "Overview"
+msgstr "概觀"
+
+msgid "Parent Share"
+msgstr "父共享"
+
+msgid "Password"
+msgstr "密碼"
+
+msgid "Passwords do not match."
+msgstr "密碼沒有相配。"
+
+msgid "Path"
+msgstr "路徑"
+
+msgid "Path:"
+msgstr "路徑："
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr "共享群組類型存取權限管理表單的說明。"
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "共享類型存取權限管理表單的說明。"
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr "請為新的共享群組即時存檔指定名稱，該即時存檔將從共享群組 <b>'%(name)s'</b> 建立。"
+
+msgid "Preferred"
+msgstr "偏好"
+
+msgid "Preferred:"
+msgstr "偏好："
+
+msgid "Preserve Metadata"
+msgstr "保留詮釋資料"
+
+msgid "Preserve Snapshots"
+msgstr "保留即時存檔"
+
+msgid "Private"
+msgstr "私有"
+
+msgid "Project"
+msgstr "專案"
+
+msgid "Project ID"
+msgstr "專案 ID"
+
+msgid "Projects with access to share group type"
+msgstr "有權存取該共享群組類型的專案"
+
+msgid "Projects with access to share type"
+msgstr "有權存取該共享類型的專案"
+
+msgid "Protocol"
+msgstr "協定"
+
+msgid "Public"
+msgstr "公開"
+
+msgid "Quota Name"
+msgstr "配額名稱"
+
+msgid "Replica Details"
+msgstr "副本詳情"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "副本詳情：%(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "副本狀態"
+
+msgid "Replica state"
+msgstr "副本狀態"
+
+msgid "Replicas"
+msgstr "副本"
+
+msgid "Request ID"
+msgstr "請求 ID"
+
+msgid "Reset Replica State"
+msgstr "重設副本狀態"
+
+msgid "Reset Replica Status"
+msgstr "重設副本狀況"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr "重設共享群組即時存檔狀態"
+
+msgid "Reset Share Group Status"
+msgstr "重設共享群組狀態"
+
+msgid "Reset Status"
+msgstr "重設狀態"
+
+msgid "Reset replica state"
+msgstr "重設副本狀態"
+
+msgid "Reset replica status"
+msgstr "重設副本狀況"
+
+msgid "Reset share replica's state with ID"
+msgstr "重設共享副本的副本狀態，ID 為"
+
+msgid "Reset share replica's status with ID"
+msgstr "重設共享副本的狀況，ID 為"
+
+msgid "Reset state"
+msgstr "重設狀態"
+
+msgid "Reset status"
+msgstr "重設狀態"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "重設共享群組即時存檔 <b>'%(name)s'</b> 的狀態。"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "重設共享群組 <b>'%(name)s'</b> 的狀態。"
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr "正在將副本（「%(id)s」）的副本狀態從「%(from)s」重設為「%(to)s」。"
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "正在將副本（「%(id)s」）的狀況從「%(from)s」重設為「%(to)s」。"
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "正在將共享群組（「%(id)s」）的狀態從「%(from)s」重設為「%(to)s」。"
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "正在將共享群組即時存檔（「%(id)s」）的狀態從「%(from)s」重設為「%(to)s」。"
+
+msgid "Resize"
+msgstr "調整容量"
+
+msgid "Resize Share"
+msgstr "調整共享大小"
+
+msgid "Resize the size of a share."
+msgstr "調整共享的大小。"
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "已調整共享「%s」的大小"
+
+msgid "Resource Action"
+msgstr "資源操作"
+
+msgid "Resource ID"
+msgstr "資源 ID"
+
+msgid "Resource Locks"
+msgstr "資源鎖"
+
+msgid "Resource Type"
+msgstr "資源類型"
+
+msgid "Resync"
+msgstr "重新同步"
+
+msgid "Resync Replica"
+msgstr "重新同步副本"
+
+msgid "Resync replica"
+msgstr "重新同步副本"
+
+msgid "Resync share replica with ID"
+msgstr "重新同步共享副本，ID 為"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "正在重新同步副本「%s」"
+
+msgid "Revert Share"
+msgstr "還原共享"
+
+msgid "Revert Share to a Snapshot"
+msgstr "將共享還原到即時存檔"
+
+msgid "Revert share to a snapshot"
+msgstr "將共享還原到即時存檔"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "還原出錯"
+
+msgid "Rules"
+msgstr "規則"
+
+msgid "Save Changes"
+msgstr "儲存變更"
+
+msgid "Security Service Details"
+msgstr "安全服務詳情"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "安全服務詳情：%(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "安全服務概觀"
+
+msgid "Security Services"
+msgstr "安全服務"
+
+msgid "Security services within share network"
+msgstr "共享網路中的安全服務"
+
+msgid "Select parameters of share group you want to create."
+msgstr "選擇要建立的共享群組的參數。"
+
+msgid "Select parameters of share you want to create."
+msgstr "選擇要建立的共享的參數。"
+
+msgid "Selected Networks"
+msgstr "已選網路"
+
+msgid "Selected Projects"
+msgstr "已選擇的專案"
+
+msgid "Selected projects"
+msgstr "已選擇的專案"
+
+msgid "Selected security services"
+msgstr "已選的安全服務"
+
+msgid "Server"
+msgstr "伺服器"
+
+msgid "Set Replica as Active"
+msgstr "將副本設定為作用中"
+
+msgid "Set as Active"
+msgstr "設定為作用中"
+
+msgid "Set maximum quotas for the project."
+msgstr "為專案設定最大配額。"
+
+msgid "Set share replica with ID"
+msgstr "將 ID 為"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "正在將副本「%s」設定為作用中..."
+
+msgid "Share"
+msgstr "共享"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr "共享「%(s)s」已成功還原到即時存檔「%(ss)s」"
+
+msgid "Share Details"
+msgstr "共享詳情"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "共享詳情：%(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "共享詳情：%(share_name)s"
+
+msgid "Share Group"
+msgstr "共享群組"
+
+msgid "Share Group Details"
+msgstr "共享群組詳情"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "共享群組詳情：%s"
+
+msgid "Share Group Name"
+msgstr "共享群組名稱"
+
+msgid "Share Group Overview"
+msgstr "共享群組概觀"
+
+msgid "Share Group Snapshot"
+msgstr "共享群組即時存檔"
+
+msgid "Share Group Snapshot Details"
+msgstr "共享群組即時存檔詳情"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr "共享群組即時存檔詳情：%(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "共享群組即時存檔概觀"
+
+msgid "Share Group Snapshots"
+msgstr "共享群組即時存檔"
+
+msgid "Share Group Type"
+msgstr "共享群組類型"
+
+msgid "Share Group Type ID:"
+msgstr "共享群組類型 ID："
+
+msgid "Share Group Type Name:"
+msgstr "共享群組類型名稱："
+
+msgid "Share Group Type Specs:"
+msgstr "共享群組類型規格："
+
+msgid "Share Group Types"
+msgstr "共享群組類型"
+
+msgid "Share Groups"
+msgstr "共享群組"
+
+msgid "Share ID"
+msgstr "共享 ID"
+
+msgid "Share Instance Details"
+msgstr "共享實例詳情"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "共享實例詳情：%s"
+
+msgid "Share Instance Overview"
+msgstr "共享實例概觀"
+
+msgid "Share Instances"
+msgstr "共享實例"
+
+msgid "Share Limits"
+msgstr "共享限制"
+
+msgid "Share Name"
+msgstr "共享名稱"
+
+msgid "Share Network"
+msgstr "共享網路"
+
+msgid "Share Network Details"
+msgstr "共享網路詳情"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "共享網路詳情：%(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "共享網路 ID"
+
+msgid "Share Network Info"
+msgstr "共享網路資訊"
+
+msgid "Share Network Overview"
+msgstr "共享網路概觀"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "已更新共享網路子網路詮釋資料。"
+
+msgid "Share Networks"
+msgstr "共享網路"
+
+msgid "Share Overview"
+msgstr "共享概觀"
+
+msgid "Share Protocol"
+msgstr "共享協定"
+
+msgid "Share Quotas"
+msgstr "共享配額"
+
+msgid "Share Replica ID"
+msgstr "共享副本 ID"
+
+msgid "Share Replica ID:"
+msgstr "共享副本 ID："
+
+msgid "Share Replica Overview"
+msgstr "共享副本概觀"
+
+msgid "Share Replicas"
+msgstr "共享副本"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "共享副本：%(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "共享規則"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "共享規則：%(share_display_name)s"
+
+msgid "Share Server"
+msgstr "共享伺服器"
+
+msgid "Share Server Details"
+msgstr "共享伺服器詳情"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "共享伺服器詳情：%(server_name)s"
+
+msgid "Share Server ID"
+msgstr "共享伺服器 ID"
+
+msgid "Share Server Overview"
+msgstr "共享伺服器概觀"
+
+msgid "Share Servers"
+msgstr "共享伺服器"
+
+msgid "Share Snapshot Details"
+msgstr "共享即時存檔詳情"
+
+msgid "Share Snapshot Name"
+msgstr "共享即時存檔名稱"
+
+msgid "Share Snapshot Overview"
+msgstr "共享即時存檔概觀"
+
+msgid "Share Snapshot Rules"
+msgstr "共享即時存檔規則"
+
+msgid "Share Snapshot gigabytes"
+msgstr "共享即時存檔容量（GiB）"
+
+msgid "Share Snapshots"
+msgstr "共享即時存檔"
+
+msgid "Share Snapshots Storage"
+msgstr "共享即時存檔儲存"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr "共享即時存檔用於儲存共享的變更以及建立共享。"
+
+msgid "Share Source"
+msgstr "共享來源"
+
+msgid "Share Storage"
+msgstr "共享儲存"
+
+msgid "Share Type"
+msgstr "共享類型"
+
+msgid "Share Type Name:"
+msgstr "共享類型名稱："
+
+msgid "Share Type Visibility:"
+msgstr "共享類型可見性："
+
+msgid "Share Types"
+msgstr "共享類型"
+
+msgid "Share Types (multiple available)"
+msgstr "共享類型（有多個可用）"
+
+msgid "Share Types (one available)"
+msgstr "共享類型（有一個可用）"
+
+msgid "Share gigabytes"
+msgstr "共享容量（GiB）"
+
+msgid "Share name to be assigned"
+msgstr "要分配的共享名稱"
+
+msgid "Share network"
+msgstr "共享網路"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr "共享網路包含網路資料，用於建立承載共享的服務實例。"
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "共享副本 %s 已刪除。"
+
+msgid "Share server"
+msgstr "共享伺服器"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr "共享大小必須大於或等於即時存檔大小（%sGiB）"
+
+msgid "Share snapshot gigabytes"
+msgstr "共享即時存檔容量（GiB）"
+
+msgid "Share snapshots"
+msgstr "共享即時存檔"
+
+msgid "Share type"
+msgstr "共享類型"
+
+msgid "Share types"
+msgstr "共享類型"
+
+msgid "Shares"
+msgstr "共享"
+
+msgid "Shares on this server"
+msgstr "此伺服器上的共享"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "縮減出錯"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "容量"
+
+msgid "Size (GiB)"
+msgstr "容量 (GiB)"
+
+msgid "Snapshot"
+msgstr "即時存檔"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "即時存檔詳情：%(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "即時存檔 ID"
+
+msgid "Snapshot Overview"
+msgstr "即時存檔概觀"
+
+msgid "Snapshot Replica ID:"
+msgstr "即時存檔副本 ID："
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "即時存檔規則：%(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "已更新即時存檔詮釋資料。"
+
+msgid "Source"
+msgstr "來源"
+
+msgid "Source Share Group"
+msgstr "來源共享群組"
+
+msgid "Source Share Group Snapshot"
+msgstr "來源共享群組即時存檔"
+
+msgid "Source Type"
+msgstr "來源類型"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"指定可用區域或現有子網路。如果未指定任何資訊，將自動建立一個可用區域為空的預設子網路。<br><br><b>詮釋資料：</b>可選的詮釋資料鍵和值，以「=」分隔，每行一個。例如：key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr "為共享指定新的共享網路。如果要讓遷移的共享保留在目前共享網路中，請不要指定此參數。"
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr "為共享指定新的共享類型。如果要讓遷移的共享保留目前共享類型，請不要指定此參數。"
+
+msgid "Specs"
+msgstr "規格"
+
+msgid "Start migration"
+msgstr "開始遷移"
+
+msgid "Status"
+msgstr "狀態"
+
+msgid "Status:"
+msgstr "狀態："
+
+msgid "Submit"
+msgstr "提交"
+
+msgid "Subnet"
+msgstr "子網路"
+
+msgid "Subnets"
+msgstr "子網路"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "成功建立安全服務：%s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "成功建立共享群組類型：%s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "成功為以下共享網路建立子網路：%s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "成功建立共享網路：%s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "成功建立共享類型：%s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "成功送出取消共享遷移的請求：%s。"
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "成功送出完成共享遷移的請求：%s。"
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr "成功送出管理共享的請求：%s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr "成功送出遷移共享的請求：%s。"
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr "成功送出取消管理共享的請求：%s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr "成功更新共享群組類型「%s」的群組規格。"
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "成功更新安全服務「%s」"
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "成功更新共享類型「%s」。"
+
+msgid "Task state"
+msgstr "任務狀態"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "調整大小操作逾時。請重試。"
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr "後端驅動程式可以使用安全服務來設定客戶端，以便更安全地使用共享。"
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr "共享群組類型定義共享群組後端的特性。"
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr "共享大小不能小於即時存檔大小（%sGiB）"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "共享類型定義共享後端的特性。"
+
+msgid "To add extra specs use:"
+msgstr "新增額外規格請使用："
+
+msgid "To add extra-specs use:"
+msgstr "新增額外規格請使用："
+
+msgid "To add group specs use:"
+msgstr "新增群組規格請使用："
+
+msgid "To add group-specs use:"
+msgstr "新增群組規格請使用："
+
+msgid "To add metadata use:"
+msgstr "新增詮釋資料請使用："
+
+msgid "To unset extra specs use:"
+msgstr "取消額外規格請使用："
+
+msgid "To unset group specs use:"
+msgstr "取消群組規格請使用："
+
+msgid "To unset metadata use:"
+msgstr "取消詮釋資料請使用："
+
+msgid "Total Gibibytes"
+msgstr "總容量（GiB）"
+
+msgid "Type"
+msgstr "類型"
+
+msgid "Unable to add rule."
+msgstr "無法新增規則。"
+
+msgid "Unable to add snapshot rule."
+msgstr "無法新增即時存檔規則。"
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr "目前無法取消共享 %s 的遷移。"
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "無法完成共享 %s 的遷移。"
+
+msgid "Unable to create security service."
+msgstr "無法建立安全服務。"
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "無法建立共享 %s。"
+
+msgid "Unable to create share group snapshot."
+msgstr "無法建立共享群組即時存檔。"
+
+msgid "Unable to create share group type."
+msgstr "無法建立共享群組類型。"
+
+msgid "Unable to create share group."
+msgstr "無法建立共享群組。"
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "無法建立共享網路「%s」。"
+
+msgid "Unable to create share network subnet."
+msgstr "無法建立共享網路子網路。"
+
+msgid "Unable to create share network."
+msgstr "無法建立共享網路。"
+
+msgid "Unable to create share replica."
+msgstr "無法建立共享副本。"
+
+msgid "Unable to create share snapshot."
+msgstr "無法建立共享即時存檔。"
+
+msgid "Unable to create share type."
+msgstr "無法建立共享類型。"
+
+msgid "Unable to create share."
+msgstr "無法建立共享。"
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "無法刪除訊息「%s」"
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "無法刪除副本「%s」。"
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "無法刪除規則「%s」。"
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "無法刪除共享「%s」。"
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr "無法刪除共享群組即時存檔「%s」。有一個或多個共享群組依賴於它。"
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr "無法刪除即時存檔「%s」。有一個或多個共享依賴於它。"
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "無法刪除即時存檔規則「%s」。"
+
+msgid "Unable to get information about share group type access."
+msgstr "無法取得共享群組類型的存取權限資訊。"
+
+msgid "Unable to get information about share type access."
+msgstr "無法取得共享類型的存取權限資訊。"
+
+msgid "Unable to get list of projects."
+msgstr "無法取得專案清單。"
+
+msgid "Unable to get manila default quota."
+msgstr "無法取得 Manila 預設配額。"
+
+msgid "Unable to get the security services hosts"
+msgstr "無法取得安全服務主機"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr "無法取得用於建立即時存檔的指定共享群組「%s」。"
+
+msgid "Unable to initialize neutron networks."
+msgstr "無法初始化 Neutron 網路。"
+
+msgid "Unable to initialize neutron subnets."
+msgstr "無法初始化 Neutron 子網路。"
+
+msgid "Unable to load the specified share group snapshot."
+msgstr "無法載入指定的共享群組即時存檔。"
+
+msgid "Unable to load the specified snapshot."
+msgstr "無法讀取指定的即時存檔。"
+
+msgid "Unable to manage share"
+msgstr "無法管理共享"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "無法遷移共享 %s。"
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr "目前無法取得共享 %s 的遷移進度。"
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr "無法重設副本「%s」的副本狀態。"
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "無法重設副本「%s」的狀況。"
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr "無法重設共享群組「%s」的狀態。"
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr "無法重設共享群組即時存檔「%s」的狀態。"
+
+msgid "Unable to resize share."
+msgstr "無法調整共享大小。"
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "無法重新同步副本「%s」。"
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "無法取得 %s 鎖。"
+
+msgid "Unable to retrieve default share quotas."
+msgstr "無法取得預設共享配額。"
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "無法取得副本 %s 的詳情"
+
+msgid "Unable to retrieve export locations."
+msgstr "無法取得匯出位置清單。"
+
+msgid "Unable to retrieve list of projects."
+msgstr "無法取得專案清單。"
+
+msgid "Unable to retrieve lock details."
+msgstr "無法取得鎖詳情。"
+
+msgid "Unable to retrieve messages list."
+msgstr "無法取得訊息清單。"
+
+msgid "Unable to retrieve quotas."
+msgstr "無法取得配額。"
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "無法取得副本「%s」。"
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr "無法取得安全服務「%s」的詳情。"
+
+msgid "Unable to retrieve security service."
+msgstr "無法取得安全服務。"
+
+msgid "Unable to retrieve security services"
+msgstr "無法取得安全服務"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "無法取得共享 %s。"
+
+msgid "Unable to retrieve share access rule."
+msgstr "無法取得共享存取規則。"
+
+msgid "Unable to retrieve share details."
+msgstr "無法取得共享詳情。"
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "無法取得共享群組「%s」。"
+
+msgid "Unable to retrieve share group details."
+msgstr "無法取得共享群組詳情。"
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr "無法取得共享群組即時存檔「%s」。"
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr "無法取得共享群組即時存檔詳情。"
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr "無法取得共享群組即時存檔清單。"
+
+msgid "Unable to retrieve share group snapshot."
+msgstr "無法取得共享群組即時存檔。"
+
+msgid "Unable to retrieve share group snapshots."
+msgstr "無法取得共享群組即時存檔清單。"
+
+msgid "Unable to retrieve share group type."
+msgstr "無法取得共享群組類型。"
+
+msgid "Unable to retrieve share group types."
+msgstr "無法取得共享群組類型清單。"
+
+msgid "Unable to retrieve share group."
+msgstr "無法取得共享群組。"
+
+msgid "Unable to retrieve share groups."
+msgstr "無法取得共享群組清單。"
+
+msgid "Unable to retrieve share instance details."
+msgstr "無法取得共享實例詳情。"
+
+msgid "Unable to retrieve share instances."
+msgstr "無法取得共享實例清單。"
+
+msgid "Unable to retrieve share limit information."
+msgstr "無法取得共享限制資訊。"
+
+msgid "Unable to retrieve share list."
+msgstr "無法取得共享清單。"
+
+msgid "Unable to retrieve share network details."
+msgstr "無法取得共享網路詳情。"
+
+msgid "Unable to retrieve share network subnets."
+msgstr "無法取得共享網路子網路清單。"
+
+msgid "Unable to retrieve share network."
+msgstr "無法取得共享網路。"
+
+msgid "Unable to retrieve share networks"
+msgstr "無法取得共享網路清單"
+
+msgid "Unable to retrieve share quotas."
+msgstr "無法取得共享配額。"
+
+msgid "Unable to retrieve share replicas."
+msgstr "無法取得共享副本清單。"
+
+msgid "Unable to retrieve share rules."
+msgstr "無法取得共享規則清單。"
+
+msgid "Unable to retrieve share server details."
+msgstr "無法取得共享伺服器詳情。"
+
+msgid "Unable to retrieve share servers"
+msgstr "無法取得共享伺服器清單"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr "無法取得共享即時存檔規則清單。"
+
+msgid "Unable to retrieve share snapshot."
+msgstr "無法取得共享即時存檔。"
+
+msgid "Unable to retrieve share snapshots list."
+msgstr "無法取得共享即時存檔清單。"
+
+msgid "Unable to retrieve share snapshots."
+msgstr "無法取得共享即時存檔清單。"
+
+msgid "Unable to retrieve share type."
+msgstr "無法取得共享類型。"
+
+msgid "Unable to retrieve share types."
+msgstr "無法取得共享類型清單。"
+
+msgid "Unable to retrieve share."
+msgstr "無法取得共享。"
+
+msgid "Unable to retrieve snapshot details."
+msgstr "無法獲得即時存檔詳細資訊。"
+
+msgid "Unable to retrieve snapshot."
+msgstr "無法取得即時存檔。"
+
+msgid "Unable to retrieve the export location."
+msgstr "無法取得匯出位置。"
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "無法取得共享網路子網路。"
+
+msgid "Unable to retrieve user message detail."
+msgstr "無法取得使用者訊息詳情。"
+
+msgid "Unable to retrieve volume details."
+msgstr "無法獲得雲硬碟詳細資訊。"
+
+msgid "Unable to revert share to the snapshot."
+msgstr "無法將共享還原到即時存檔。"
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "無法將副本「%s」設定為作用中。"
+
+msgid "Unable to unmanage share."
+msgstr "無法取消管理共享。"
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr "無法更新共享群組類型「%s」的存取權限。"
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr "無法更新共享類型「%s」的存取權限。"
+
+msgid "Unable to update default quotas."
+msgstr "無法更新預設的配額。"
+
+msgid "Unable to update export location metadata."
+msgstr "無法更新匯出位置詮釋資料。"
+
+msgid "Unable to update group specs for share group type."
+msgstr "無法更新共享群組類型的群組規格。"
+
+msgid "Unable to update lock reason."
+msgstr "無法更新鎖定原因。"
+
+msgid "Unable to update network subnet metadata."
+msgstr "無法更新網路子網路詮釋資料。"
+
+msgid "Unable to update rule metadata."
+msgstr "無法更新規則詮釋資料。"
+
+msgid "Unable to update security service."
+msgstr "無法更新安全服務。"
+
+msgid "Unable to update share group snapshot."
+msgstr "無法更新共享群組即時存檔。"
+
+msgid "Unable to update share group type."
+msgstr "無法更新共享群組類型。"
+
+msgid "Unable to update share group."
+msgstr "無法更新共享群組。"
+
+msgid "Unable to update share metadata."
+msgstr "無法更新共享詮釋資料。"
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "無法更新共享網路「%s」。"
+
+msgid "Unable to update share network."
+msgstr "無法更新共享網路。"
+
+msgid "Unable to update share snapshot."
+msgstr "無法更新共享即時存檔。"
+
+msgid "Unable to update share type."
+msgstr "無法更新共享類型。"
+
+msgid "Unable to update share."
+msgstr "無法更新共享。"
+
+msgid "Unable to update snapshot metadata."
+msgstr "無法更新即時存檔詮釋資料。"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Unknown Share"
+msgstr "未知共享"
+
+msgid "Unmanage"
+msgstr "取消管理"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "取消管理出錯"
+
+msgid "Unmanage Share"
+msgstr "取消管理共享"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Update Share Group"
+msgstr "更新共享群組"
+
+msgid "Update Share Group Snapshot"
+msgstr "更新共享群組即時存檔"
+
+msgid "Update Share Group Type"
+msgstr "更新共享群組類型"
+
+msgid "Update Share Network"
+msgstr "更新共享網路"
+
+msgid "Update Share Snapshot"
+msgstr "更新共享即時存檔"
+
+msgid "Update Share Type"
+msgstr "更新共享類型"
+
+msgid "Update share network"
+msgstr "更新共享網路"
+
+msgid "Update the reason why this resource is locked."
+msgstr "更新此資源被鎖定的原因。"
+
+msgid "Updated"
+msgstr "已更新"
+
+msgid "Updated At"
+msgstr "更新時間"
+
+msgid "Updated At:"
+msgstr "更新時間："
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "已更新共享群組類型「%s」的存取權限。"
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "已更新共享類型「%s」的存取權限。"
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "已更新共享網路「%s」。"
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "正在更新共享「%s」"
+
+msgid "Updating share access rule metadata"
+msgstr "正在更新共享存取規則詮釋資料"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "正在更新共享群組「%s」"
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "正在更新共享群組即時存檔「%s」"
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "正在更新共享詮釋資料「%s」"
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "正在更新共享網路「%s」"
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "正在更新共享即時存檔「%s」"
+
+msgid "Use share group snapshot as a source"
+msgstr "使用共享群組即時存檔作為來源"
+
+msgid "Use snapshot as a source"
+msgstr "以即時存檔為來源"
+
+msgid "User"
+msgstr "用戶"
+
+msgid "User Message"
+msgstr "使用者訊息"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "使用者訊息詳情：%(message_id)s"
+
+msgid "User Messages"
+msgstr "使用者訊息"
+
+msgid "User Messages Detail"
+msgstr "使用者訊息詳情"
+
+msgid "User Messages Details"
+msgstr "使用者訊息詳情"
+
+msgid "User Messages Overview"
+msgstr "使用者訊息概觀"
+
+msgid "Visibility"
+msgstr "可見性"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"共享被「取消管理」後，在 OpenStack 中將不再可見。請注意，共享不會被刪除。<br> <br> 等同於 <tt>'openstack share "
+"abandon'</tt> 命令。"
+
+msgid "Writable"
+msgstr "可寫"
+
+msgid "You can update the reason for this resource lock."
+msgstr "您可以更新此資源鎖的原因。"
+
+msgid "as Active?"
+msgstr "的共享副本設定為作用中？"
+
+msgid "key=value pairs per line can be set"
+msgstr "每行可設定一個「鍵=值」對"

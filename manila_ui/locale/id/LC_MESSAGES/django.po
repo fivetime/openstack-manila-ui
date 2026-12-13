@@ -18,6 +18,15 @@ msgstr ""
 "X-Generator: Zanata 4.3.3\n"
 "Plural-Forms: nplurals=1; plural=0\n"
 
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"\"Mengelola\" share yang ada dari host Manila. Ini akan membuat share "
+"terlihat di OpenStack. <br> <br> Ini setara dengan perintah <tt>'openstack "
+"share adopt'</tt>."
+
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
 msgstr "%(used)s of %(quota)s GiB Used"
@@ -33,11 +42,20 @@ msgstr "%sGiB"
 msgid "(Quota exceeded)"
 msgstr "(Kuota terlampaui)"
 
+msgid "-"
+msgstr "-"
+
 msgid "Access Key"
 msgstr "Access Key (kunci akses)"
 
+msgid "Access Key:"
+msgstr "Access Key (kunci akses):"
+
 msgid "Access Level"
 msgstr "Access Level (tingkat akses)"
+
+msgid "Access Level:"
+msgstr "Access Level (tingkat akses):"
 
 msgid "Access Rules"
 msgstr "Access Rules"
@@ -50,6 +68,12 @@ msgstr "Access Type (tipe akses)"
 
 msgid "Access to"
 msgstr "Access to (akses ke)"
+
+msgid "Access to:"
+msgstr "Access To (akses ke):"
+
+msgid "Action"
+msgstr "Action (aksi)"
 
 msgctxt "Current status of share network"
 msgid "Active"
@@ -72,6 +96,14 @@ msgid "Add Share Snapshot Rule"
 msgstr "Menambahkan Share Snapshot Rule"
 
 msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Tambahkan aturan kebijakan ke share: aturan 'ip' mewakili alamat IPv4 atau "
+"IPv6, aturan 'user' mewakili nama pengguna atau grup pengguna, aturan 'cephx'"
+" mewakili ID autentikasi ceph."
+
+msgid ""
 "Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
 "represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
 "'cert' rule represents certificate."
@@ -85,6 +117,11 @@ msgstr "Tambah aturan"
 
 msgid "Add security services to share network."
 msgstr "Menambahkan layanan keamanan untuk jaringan berbagi."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Semua pasangan key=value dalam bidang masukan akan ditetapkan sebagai "
+"metadata."
 
 msgid "All keys and values must be in range from 1 to 255."
 msgstr "Semua key dan nilai-nilai harus dalam kisaran 1 sampai 255."
@@ -146,6 +183,22 @@ msgstr "Membatalkan migrasi"
 msgid "Cancel migration of a Share"
 msgstr "Pembatalan migrasi share "
 
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Membatalkan migrasi share yang sedang bermigrasi. <br> <br> Ini setara dengan"
+" perintah <tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"Tidak dapat mengubah ukuran menjadi %(new)i GiB. Hanya %(avail)i GiB yang "
+"tersedia."
+
+msgid "Capabilities"
+msgstr "Kapabilitas"
+
 msgid "Choose a snapshot"
 msgstr "Pilih snapshot"
 
@@ -157,6 +210,15 @@ msgstr "Migrasi lengkap"
 
 msgid "Complete migration of a Share"
 msgstr "Menyelesaikan migrasi share"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Menyelesaikan migrasi share yang sedang bermigrasi ke host Manila lain. "
+"Operasi ini diperkirakan akan menimbulkan gangguan. <br> <br> Ini setara "
+"dengan perintah <tt>'openstack share migration complete'</tt>."
 
 msgid "Confirm Migration Cancelling of Share"
 msgstr ""
@@ -176,6 +238,14 @@ msgstr "Confirm Password (konfirmasi sandi)"
 
 msgid "Confirm Unmanage Share"
 msgstr "Confirm Unmanage Share (Konfirmasi share yang tidak dikelola)"
+
+msgid "Consistent snapshots are supported"
+msgstr "Snapshot yang konsisten didukung"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Snapshot yang konsisten didukung pada tingkat penyimpanan <b>%(level)s</b>"
 
 msgid "Create"
 msgstr "Create (buat)"
@@ -204,6 +274,9 @@ msgstr "Membuat Share Group Type"
 msgid "Create Share Network"
 msgstr "Create Share Network (Buat jaringan berbagi)"
 
+msgid "Create Share Network Subnet"
+msgstr "Buat Subnet Jaringan Berbagi"
+
 msgid "Create Share Replica"
 msgstr "Create Share Replica"
 
@@ -212,6 +285,9 @@ msgstr "Create Share Snapshot (buat snapshot berbagi)"
 
 msgid "Create Share Type"
 msgstr "Create Share Type (membuat tipe share)"
+
+msgid "Create Subnet"
+msgstr "Membuat Subnet"
 
 msgid "Create a Share"
 msgstr "Create a Share (Buat share)"
@@ -225,8 +301,15 @@ msgstr "Created"
 msgid "Created At"
 msgstr "Created At"
 
+msgid "Created At:"
+msgstr "Dibuat di:"
+
 msgid "Created at"
 msgstr "Dibuat di"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Jaringan berbagi \"%s\" dibuat."
 
 msgctxt "Current status of replica"
 msgid "Creating"
@@ -277,6 +360,10 @@ msgstr "Current Size (ukuran saat ini) (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Hapus Kunci"
 
 msgid "Delete Replica"
 msgid_plural "Delete Replicas"
@@ -330,6 +417,14 @@ msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
 msgstr[0] "Delete Snapshot"
 
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Hapus Pesan Pengguna"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Kunci Dihapus"
+
 msgid "Deleted Replica"
 msgid_plural "Deleted Replicas"
 msgstr[0] "Deleted Replica"
@@ -382,6 +477,10 @@ msgid "Deleted Snapshot"
 msgid_plural "Deleted Snapshots"
 msgstr[0] "Deleted Snapshot"
 
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Pesan Pengguna Dihapus"
+
 msgctxt "Current status of replica"
 msgid "Deleting"
 msgstr "Deleting"
@@ -415,11 +514,29 @@ msgstr "Key duplikat '%s'."
 msgid "Edit"
 msgstr "Edit (perbaharui)"
 
+msgid "Edit Export Location Metadata"
+msgstr "Edit Metadata Lokasi Ekspor"
+
+msgid "Edit Lock"
+msgstr "Edit Kunci"
+
+msgid "Edit Lock Reason"
+msgstr "Edit Alasan Penguncian"
+
+msgid "Edit Metadata"
+msgstr "Edit Metadata"
+
+msgid "Edit Rule Metadata"
+msgstr "Edit Metadata Aturan"
+
 msgid "Edit Security Service"
 msgstr "Edit Security Service (perbaharui layanan keamanan)"
 
 msgid "Edit Share"
 msgstr "Edit Share (perbaharui share)"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Edit Metadata Lokasi Ekspor Share"
 
 msgid "Edit Share Metadata"
 msgstr "Edit Share Metadata (mengedit metadata berbagi)"
@@ -427,8 +544,14 @@ msgstr "Edit Share Metadata (mengedit metadata berbagi)"
 msgid "Edit Share Network"
 msgstr "Edit Share Network (mengedit jaringan berbagi)"
 
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Edit Metadata Subnet Jaringan Berbagi"
+
 msgid "Edit Share Snapshot"
 msgstr "Edit Share Snapshot"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Edit Metadata Snapshot Share"
 
 msgid "Edit Share network"
 msgstr "Edit jaringan berbagi"
@@ -493,8 +616,17 @@ msgstr "Error (kesalahan)"
 msgid "Expected only pairs of key=value."
 msgstr "Diharapkan hanya pasang key=value."
 
+msgid "Expires at"
+msgstr "Kedaluwarsa pada"
+
+msgid "Export Locations"
+msgstr "Lokasi ekspor"
+
 msgid "Export location"
 msgstr "Lokasi ekspor"
+
+msgid "Export location metadata updated."
+msgstr "Metadata lokasi ekspor diperbarui."
 
 msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
 msgstr "Lokasi ekspor share. misalnya untuk NFS: 1.2.3.4:/path/to/share"
@@ -505,6 +637,9 @@ msgstr "Lokasi ekspor"
 msgctxt "Current status of share"
 msgid "Extending Error"
 msgstr "Extending Error (kesalahan meluas)"
+
+msgid "Extra Spec"
+msgstr "Spesifikasi Tambahan"
 
 msgid ""
 "Extra spec 'driver_handles_share_servers'  is required and should have "
@@ -551,6 +686,13 @@ msgid "From here you can modify name, description and visibility of a share."
 msgstr ""
 "Dari sini Anda dapat mengubah nama, deskripsi dan visibilitas suatu share."
 
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Dari sini Anda dapat mengubah nama, deskripsi, spesifikasi tambahan, dan "
+"visibilitas tipe share."
+
 msgid "From here you can revert the share to its latest snapshot."
 msgstr "Dari sini Anda dapat mengembalikan share ke snapshot terbarunya."
 
@@ -579,6 +721,12 @@ msgstr ""
 msgid "Group specs"
 msgstr "Group specs"
 
+msgid "Here can be modified extra specs for share type."
+msgstr "Di sini Anda dapat mengubah spesifikasi tambahan untuk tipe share."
+
+msgid "Here can be modified group specs for share group type."
+msgstr "Di sini Anda dapat mengubah spesifikasi grup untuk tipe grup share."
+
 msgid "Host"
 msgstr "Host"
 
@@ -593,6 +741,9 @@ msgstr "Host dimana share berada, misalnya: some.host@driver[#pool]"
 
 msgid "ID"
 msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
 
 msgid "Id"
 msgstr "Id"
@@ -618,6 +769,22 @@ msgctxt "Current status of share network"
 msgid "Inactive"
 msgstr "Inactive (tidak aktif)"
 
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Format tidak valid: Setiap baris harus berisi pasangan 'key=value'. Jika Anda"
+" bermaksud menghapus kunci, pastikan kunci tersebut ada."
+
+msgid "Is admin only"
+msgstr "Hanya admin"
+
+msgid "Is admin only:"
+msgstr "Hanya admin:"
+
+msgid "Is default"
+msgstr "Bawaan"
+
 #, python-format
 msgid "Key '%s' has improper length."
 msgstr "Key '%s' memiliki panjang yang tidak benar."
@@ -632,6 +799,21 @@ msgstr "Key harus tidak mengandung spasi. Kesalahan dalam '%s'."
 
 msgid "Limit"
 msgstr "Limit"
+
+msgid "Lock Reason"
+msgstr "Alasan Penguncian"
+
+msgid "Lock reason updated successfully."
+msgstr "Alasan penguncian berhasil diperbarui."
+
+msgid "Locked Access Rules"
+msgstr "Aturan Akses Terkunci"
+
+msgid "Locked Shares"
+msgstr "Share Terkunci"
+
+msgid "Make visible to users from all projects"
+msgstr "Jadikan terlihat oleh pengguna dari semua proyek"
 
 msgid "Manage"
 msgstr "Manage (mengelola)"
@@ -658,6 +840,12 @@ msgstr "Mengelola Share Snapshot Rules"
 msgid "Manage Share Type Access"
 msgstr "Manage Share Type Access (mengelola akses tipe share)"
 
+msgid "Message"
+msgstr "Message"
+
+msgid "Message Level"
+msgstr "Message Level"
+
 msgid "Metadata"
 msgstr "Metadata"
 
@@ -666,6 +854,15 @@ msgstr "Migrate Share (migrasi share)"
 
 msgid "Migrate a Share"
 msgstr "Migrate a Share (memigrasi share)"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Memigrasikan share yang ada ke host Manila lain. Semua data share Anda akan "
+"dipindahkan dari satu host ke host lain. <br> <br> Ini setara dengan perintah"
+" <tt>'openstack share migration start'</tt>."
 
 msgctxt "Current status of share"
 msgid "Migrating"
@@ -685,8 +882,17 @@ msgstr "Dukungan mount snapshot"
 msgid "Name"
 msgstr "Name (nama)"
 
+msgid "Name:"
+msgstr "Name (nama):"
+
+msgid "Network handling enabled:"
+msgstr "Penanganan jaringan diaktifkan:"
+
 msgid "Networks"
 msgstr "Networks (jaringan)"
+
+msgid "Neutron Network"
+msgstr "Jaringan Neutron"
 
 msgid "Neutron Subnet"
 msgstr "Neutron Subnet (subnet Neutron)"
@@ -699,6 +905,9 @@ msgstr "Jaringan share baru yang akan ditetapkan di share bermigrasi"
 
 msgid "New share type to be set in migrating share"
 msgstr "Jenis share baru yang akan diatur dalam migrasi share"
+
+msgid "New size must be different from the existing size"
+msgstr "Ukuran baru harus berbeda dari ukuran yang ada"
 
 msgid "No projects found."
 msgstr "Tidak ada proyek yang ditemukan."
@@ -721,26 +930,51 @@ msgstr "Tidak ada sumber, kosong share group"
 msgid "Nondisruptive"
 msgstr "Nondisruptive"
 
+msgid "None"
+msgstr "Tidak ada"
+
 msgid "Number of Share Snapshots"
 msgstr "Number of Share Snapshots"
 
 msgid "Number of Shares"
 msgstr "Number of Shares"
 
+msgid "Obtain Migration Progress"
+msgstr "Dapatkan Kemajuan Migrasi"
+
 msgid "Obtain migration progress of a Share"
 msgstr "Mendapatkan kemajuan migrasi share"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Mendapatkan kemajuan migrasi share yang sedang bermigrasi. <br> <br> Ini "
+"setara dengan perintah <tt>'openstack share migration show'</tt>."
 
 msgid "One line - one action. Empty strings will be ignored."
 msgstr "One line - one action. String kosong akan diabaikan."
 
+msgid "Organizational Unit"
+msgstr "Unit Organisasi"
+
 msgid "Overview"
 msgstr "Overview (ikhtisar)"
+
+msgid "Parent Share"
+msgstr "Share Induk"
 
 msgid "Password"
 msgstr "Password (sandi)"
 
 msgid "Passwords do not match."
 msgstr "Sandi tidak cocok"
+
+msgid "Path"
+msgstr "Path"
+
+msgid "Path:"
+msgstr "Path:"
 
 msgid "Placeholder for description of share group type access managing form."
 msgstr ""
@@ -749,14 +983,34 @@ msgstr ""
 msgid "Placeholder for description of share type access managing form."
 msgstr "Placeholder untuk deskripsi bentuk pengelolaan akses tipe berbagi."
 
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Pilih nama untuk snapshot grup share baru yang akan dibuat dari grup share "
+"<b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Diutamakan"
+
+msgid "Preferred:"
+msgstr "Diutamakan:"
+
 msgid "Preserve Metadata"
 msgstr "Preserve Metadata (pertahankan metadata)"
 
 msgid "Preserve Snapshots"
 msgstr "Preserve Snapshots"
 
+msgid "Private"
+msgstr "Privat"
+
 msgid "Project"
 msgstr "Project (proyek)"
+
+msgid "Project ID"
+msgstr "ID Proyek"
 
 msgid "Projects with access to share group type"
 msgstr "Proyek dengan akses keshare group type"
@@ -788,6 +1042,9 @@ msgstr "Replica state"
 
 msgid "Replicas"
 msgstr "Replicas (replika)"
+
+msgid "Request ID"
+msgstr "Request ID"
 
 msgid "Reset Replica State"
 msgstr "Reset Replica State (mengatur ulang keadaan replika)"
@@ -823,6 +1080,14 @@ msgid "Reset status"
 msgstr "Mengatur ulang status"
 
 #, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "Atur ulang status snapshot grup share <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Atur ulang status grup share <b>'%(name)s'</b>."
+
+#, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
 msgstr "Atur ulang replika ('%(id)s') keadaan dari '%(from)s' ke '%(to)s'."
 
@@ -841,6 +1106,31 @@ msgid ""
 msgstr ""
 "Menyetel ulang status share group snapshot ('%(id)s') dari '%(from)s' ke "
 "'%(to)s'."
+
+msgid "Resize"
+msgstr "Resize (merubah ukuran)"
+
+msgid "Resize Share"
+msgstr "Ubah Ukuran Share"
+
+msgid "Resize the size of a share."
+msgstr "Mengubah ukuran share."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Ukuran share \"%s\" diubah"
+
+msgid "Resource Action"
+msgstr "Tindakan Sumber Daya"
+
+msgid "Resource ID"
+msgstr "ID Sumber Daya"
+
+msgid "Resource Locks"
+msgstr "Kunci Sumber Daya"
+
+msgid "Resource Type"
+msgstr "Tipe Sumber Daya"
 
 msgid "Resync"
 msgstr "Resync"
@@ -892,6 +1182,12 @@ msgstr "Security Services (layanan keamanan)"
 
 msgid "Security services within share network"
 msgstr "layanan keamanan dalam jaringan berbagi"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Pilih parameter grup share yang ingin Anda buat."
+
+msgid "Select parameters of share you want to create."
+msgstr "Pilih parameter share yang ingin Anda buat."
 
 msgid "Selected Networks"
 msgstr "Selected Networks"
@@ -977,6 +1273,15 @@ msgstr "Share Group Snapshots"
 msgid "Share Group Type"
 msgstr "Share Group Type"
 
+msgid "Share Group Type ID:"
+msgstr "ID Tipe Grup Share:"
+
+msgid "Share Group Type Name:"
+msgstr "Nama Tipe Grup Share:"
+
+msgid "Share Group Type Specs:"
+msgstr "Spesifikasi Tipe Grup Share:"
+
 msgid "Share Group Types"
 msgstr "Share Group Types"
 
@@ -1016,11 +1321,17 @@ msgid "Share Network Details: %(network_display_name)s"
 msgstr ""
 "Share Network Details (rincian jaringan berbagi): %(network_display_name)s"
 
+msgid "Share Network ID"
+msgstr "ID Jaringan Berbagi"
+
 msgid "Share Network Info"
 msgstr "Share Network Info (info jaringan berbagi)"
 
 msgid "Share Network Overview"
 msgstr "Share Network Overview"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadata Subnet Jaringan Berbagi diperbarui."
 
 msgid "Share Networks"
 msgstr "Share Networks (jaringan berbagi)"
@@ -1033,6 +1344,12 @@ msgstr "Share Protocol (protokol share)"
 
 msgid "Share Quotas"
 msgstr "Share Quotas"
+
+msgid "Share Replica ID"
+msgstr "ID Replika Share"
+
+msgid "Share Replica ID:"
+msgstr "ID Replika Share:"
 
 msgid "Share Replica Overview"
 msgstr "Share Replica Overview"
@@ -1061,6 +1378,9 @@ msgstr "Share Server Details"
 msgid "Share Server Details: %(server_name)s"
 msgstr "Share Server Details (rincian server berbagi): %(server_name)s"
 
+msgid "Share Server ID"
+msgstr "ID Server Share"
+
 msgid "Share Server Overview"
 msgstr "Share Server Overview"
 
@@ -1079,11 +1399,18 @@ msgstr "Share Snapshot Overview"
 msgid "Share Snapshot Rules"
 msgstr "Share Snapshot Rules"
 
+msgid "Share Snapshot gigabytes"
+msgstr "Berbagi snapshot gigabyte"
+
 msgid "Share Snapshots"
 msgstr "Share Snapshots (snapshots bersama)"
 
 msgid "Share Snapshots Storage"
 msgstr "Share Snapshots Storage (penyimpanan snapshot bersama)"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Snapshot share digunakan untuk menyimpan perubahan share dan membuat share."
 
 msgid "Share Source"
 msgstr "Share Source (berbagi sumber)"
@@ -1093,6 +1420,12 @@ msgstr "Share Storage (penyimpanan bersama)"
 
 msgid "Share Type"
 msgstr "Share Type (tipe share)"
+
+msgid "Share Type Name:"
+msgstr "Nama Tipe Share:"
+
+msgid "Share Type Visibility:"
+msgstr "Visibilitas Tipe Share:"
 
 msgid "Share Types"
 msgstr "Share Types (tipe share)"
@@ -1111,6 +1444,13 @@ msgstr "Nama share yang akan ditetapkan"
 
 msgid "Share network"
 msgstr "Bagikan jaringan"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Jaringan berbagi berisi data jaringan yang akan digunakan untuk membuat "
+"instance layanan tempat share di-host."
 
 #, python-format
 msgid "Share replica %s has been deleted."
@@ -1143,6 +1483,10 @@ msgstr "Shares"
 msgid "Shares on this server"
 msgstr "Berbagi di server ini"
 
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Kesalahan Penyusutan"
+
 msgid "Sid"
 msgstr "Sid"
 
@@ -1165,9 +1509,15 @@ msgstr "Snapshot ID"
 msgid "Snapshot Overview"
 msgstr "Snapshot Overview (ikhtisar snapshot)"
 
+msgid "Snapshot Replica ID:"
+msgstr "ID Replika Snapshot:"
+
 #, python-format
 msgid "Snapshot Rules: %(snapshot_display_name)s"
 msgstr "Snapshot Rules (aturan snapshot): %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadata snapshot diperbarui."
 
 msgid "Source"
 msgstr "Source (sumber)"
@@ -1180,6 +1530,17 @@ msgstr "Source Share Group Snapshot"
 
 msgid "Source Type"
 msgstr "Source Type"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Tentukan Zona Ketersediaan atau subnet yang ada. Jika tidak ada rincian yang "
+"ditentukan, subnet bawaan tanpa Zona Ketersediaan akan dibuat secara "
+"otomatis.<br><br><b>Metadata:</b> Kunci dan nilai metadata opsional yang "
+"dipisahkan dengan '=', masing-masing pada baris baru. Misalnya, key1=value1"
 
 msgid ""
 "Specify the new share network for the share. Do not specify this parameter "
@@ -1204,11 +1565,17 @@ msgstr "Start migration (memulai migrasi)"
 msgid "Status"
 msgstr "Status"
 
+msgid "Status:"
+msgstr "Status:"
+
 msgid "Submit"
 msgstr "Submit"
 
 msgid "Subnet"
 msgstr "Subnet"
+
+msgid "Subnets"
+msgstr "Subnets"
 
 #, python-format
 msgid "Successfully created security service: %s"
@@ -1219,12 +1586,24 @@ msgid "Successfully created share group type: %s"
 msgstr "Berhasil membuat share group type: %s"
 
 #, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Berhasil membuat subnet jaringan berbagi untuk: %s"
+
+#, python-format
 msgid "Successfully created share network: %s"
 msgstr "Berhasil menciptakan jaringan bersama (share) :%s"
 
 #, python-format
 msgid "Successfully created share type: %s"
 msgstr "Berhasil menciptakan tipe share: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "Berhasil mengirim permintaan untuk membatalkan migrasi share: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "Berhasil mengirim permintaan untuk menyelesaikan migrasi share: %s."
 
 #, python-format
 msgid "Successfully sent the request to manage share: %s"
@@ -1247,8 +1626,15 @@ msgstr "Spesifikasi grup yang berhasil diperbarui untuk share group type '%s'."
 msgid "Successfully updated security service \"%s\""
 msgstr "layanan keamanan berhasil diperbarui \"%s\""
 
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Berhasil memperbarui tipe share '%s'."
+
 msgid "Task state"
 msgstr "Status tugas"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "Waktu operasi habis saat mengubah ukuran. Silakan coba lagi."
 
 msgid ""
 "The security service can be used by backend drivers to configure clients, "
@@ -1269,14 +1655,26 @@ msgstr ""
 msgid "The share type defines the characteristics of a share backend."
 msgstr "Tipe share mendefinisikan karakteristik share backend."
 
+msgid "To add extra specs use:"
+msgstr "Untuk menambahkan penggunaan extra-specs:"
+
 msgid "To add extra-specs use:"
 msgstr "Untuk menambahkan penggunaan extra-specs:"
+
+msgid "To add group specs use:"
+msgstr "Untuk menambahkan penggunaan group-specs:"
 
 msgid "To add group-specs use:"
 msgstr "Untuk menambahkan penggunaan group-specs:"
 
 msgid "To add metadata use:"
 msgstr "Untuk menambahkan penggunaan metadata:"
+
+msgid "To unset extra specs use:"
+msgstr "Untuk menghapus spesifikasi tambahan, gunakan:"
+
+msgid "To unset group specs use:"
+msgstr "Untuk menghapus spesifikasi grup, gunakan:"
 
 msgid "To unset metadata use:"
 msgstr "Untuk tanpa mengatur penggunaan metadata:"
@@ -1304,6 +1702,10 @@ msgstr "Tidak dapat menyelesaikan migrasi share %s."
 msgid "Unable to create security service."
 msgstr "Tidak dapat membuat layanan keamanan."
 
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Tidak dapat membuat share %s."
+
 msgid "Unable to create share group snapshot."
 msgstr "Tidak dapat membuat share group snapshot."
 
@@ -1312,6 +1714,13 @@ msgstr "Tidak dapat membuat share group type."
 
 msgid "Unable to create share group."
 msgstr "Tidak dapat membuat share group."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Tidak dapat membuat jaringan berbagi \"%s\"."
+
+msgid "Unable to create share network subnet."
+msgstr "Tidak dapat membuat subnet jaringan berbagi."
 
 msgid "Unable to create share network."
 msgstr "Tidak dapat membuat jaringan berbagi (share)."
@@ -1329,12 +1738,20 @@ msgid "Unable to create share."
 msgstr "Tidak dapat membuat share."
 
 #, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Tidak dapat menghapus pesan \"%s\""
+
+#, python-format
 msgid "Unable to delete replica \"%s\"."
 msgstr "Tidak dapat menghapus replika \"%s\"."
 
 #, python-format
 msgid "Unable to delete rule \"%s\"."
 msgstr "Tidak dapat menghapus aturan \"%s\"."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Tidak dapat menghapus share \"%s\"."
 
 #, python-format
 msgid ""
@@ -1375,6 +1792,12 @@ msgstr ""
 "Tidak dapat memperoleh share group yang ditentukan '%s' untuk pembuatan "
 "snapshot."
 
+msgid "Unable to initialize neutron networks."
+msgstr "Tidak dapat menginisialisasi jaringan neutron."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Tidak dapat menginisialisasi subnet neutron."
+
 msgid "Unable to load the specified share group snapshot."
 msgstr "Tidak dapat memuat share group snapshot yang ditentukan."
 
@@ -1408,15 +1831,35 @@ msgstr "Tidak dapat mengatur ulang status share group '%s'."
 msgid "Unable to reset status of share group snapshot '%s'."
 msgstr "Tidak dapat mengatur ulang status share group snapshot '%s'."
 
+msgid "Unable to resize share."
+msgstr "Tidak dapat mengubah ukuran share."
+
 #, python-format
 msgid "Unable to resync replica '%s'."
 msgstr "Tidak dapat resync replika '%s'."
 
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Tidak dapat mengambil kunci %s."
+
 msgid "Unable to retrieve default share quotas."
 msgstr "Tidak dapat mengambil kuota share default."
 
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "Tidak dapat mengambil rincian replika %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "Tidak dapat mengambil lokasi ekspor."
+
 msgid "Unable to retrieve list of projects."
 msgstr "Tidak dapat mengambil daftar proyek."
+
+msgid "Unable to retrieve lock details."
+msgstr "Tidak dapat mengambil rincian kunci."
+
+msgid "Unable to retrieve messages list."
+msgstr "Tidak dapat mengambil daftar pesan."
 
 msgid "Unable to retrieve quotas."
 msgstr "Tidak dapat mengambil kuota."
@@ -1429,8 +1872,18 @@ msgstr "Tidak dapat mengambil replika '%s'."
 msgid "Unable to retrieve security service '%s' details."
 msgstr "Tidak dapat mengambil layanan keamanan '%s' rincian."
 
+msgid "Unable to retrieve security service."
+msgstr "Tidak dapat mengambil layanan keamanan."
+
 msgid "Unable to retrieve security services"
 msgstr "Tidak dapat mengambil layanan keamanan"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Tidak dapat mengambil share %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Tidak dapat mengambil aturan akses share."
 
 msgid "Unable to retrieve share details."
 msgstr "Tidak dapat mengambil rincian saham."
@@ -1458,6 +1911,9 @@ msgstr "Tidak dapat mengambil share group snapshot."
 msgid "Unable to retrieve share group snapshots."
 msgstr "Tidak dapat mengambil share group snapshots."
 
+msgid "Unable to retrieve share group type."
+msgstr "Tidak dapat mengambil tipe grup share."
+
 msgid "Unable to retrieve share group types."
 msgstr "Tidak dapat mengambil share group types."
 
@@ -1482,11 +1938,17 @@ msgstr "Tidak dapat mengambil daftar share."
 msgid "Unable to retrieve share network details."
 msgstr "Tidak dapat mengambil rincian jaringan berbagi."
 
+msgid "Unable to retrieve share network subnets."
+msgstr "Tidak dapat mengambil subnet jaringan berbagi."
+
 msgid "Unable to retrieve share network."
 msgstr "Tidak dapat mengambil jaringan berbagi."
 
 msgid "Unable to retrieve share networks"
 msgstr "Tidak dapat mengambil jaringan berbagi"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Tidak dapat mengambil kuota share."
 
 msgid "Unable to retrieve share replicas."
 msgstr "Tidak dapat mengambil replika berbagi."
@@ -1512,6 +1974,9 @@ msgstr "Tidak dapat mengambil daftar snapshot berbagi."
 msgid "Unable to retrieve share snapshots."
 msgstr "Tidak dapat mengambil snapshot berbagi."
 
+msgid "Unable to retrieve share type."
+msgstr "Tidak dapat mengambil tipe share."
+
 msgid "Unable to retrieve share types."
 msgstr "Tidak dapat mengambil share types."
 
@@ -1523,6 +1988,15 @@ msgstr "Tidak dapat mengambil rincian snapshot."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Tidak dapat mengambil snapshot."
+
+msgid "Unable to retrieve the export location."
+msgstr "Tidak dapat mengambil lokasi ekspor."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Tidak dapat mengambil subnet jaringan berbagi."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Tidak dapat mengambil rincian pesan pengguna."
 
 msgid "Unable to retrieve volume details."
 msgstr ""
@@ -1548,6 +2022,21 @@ msgstr "Tidak dapat memperbarui akses untuk tipe share \"%s\"."
 
 msgid "Unable to update default quotas."
 msgstr "Tidak dapat memperbarui kuota default."
+
+msgid "Unable to update export location metadata."
+msgstr "Tidak dapat memperbarui metadata lokasi ekspor."
+
+msgid "Unable to update group specs for share group type."
+msgstr "Tidak dapat memperbarui spesifikasi grup untuk tipe grup share."
+
+msgid "Unable to update lock reason."
+msgstr "Tidak dapat memperbarui alasan penguncian."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Tidak dapat memperbarui metadata subnet jaringan."
+
+msgid "Unable to update rule metadata."
+msgstr "Tidak dapat memperbarui metadata aturan."
 
 msgid "Unable to update security service."
 msgstr "Tidak dapat memperbarui layanan keamanan."
@@ -1580,8 +2069,14 @@ msgstr "Tidak dapat memperbarui tipe share."
 msgid "Unable to update share."
 msgstr "Tidak dapat memperbarui share."
 
+msgid "Unable to update snapshot metadata."
+msgstr "Tidak dapat memperbarui metadata snapshot."
+
 msgid "Unknown"
 msgstr "Unknown (tidak diketahui)"
+
+msgid "Unknown Share"
+msgstr "Share Tidak Dikenal"
 
 msgid "Unmanage"
 msgstr "Unmanage (tidak dikelola)"
@@ -1617,11 +2112,17 @@ msgstr "Update Share Type (Memperbarui tipe share)"
 msgid "Update share network"
 msgstr "Perbarui jaringan berbagi"
 
+msgid "Update the reason why this resource is locked."
+msgstr "Perbarui alasan sumber daya ini dikunci."
+
 msgid "Updated"
 msgstr "Diperbarui"
 
 msgid "Updated At"
 msgstr "Updated At"
+
+msgid "Updated At:"
+msgstr "Updated At:"
 
 #, python-format
 msgid "Updated access for share group type \"%s\"."
@@ -1638,6 +2139,9 @@ msgstr "Diperbarui jaringan berbagi \"%s\"."
 #, python-format
 msgid "Updating share \"%s\""
 msgstr "Perbaharui share \"%s\""
+
+msgid "Updating share access rule metadata"
+msgstr "Memperbarui metadata aturan akses share"
 
 #, python-format
 msgid "Updating share group \"%s\""
@@ -1668,11 +2172,42 @@ msgstr "Gunakan snapshot sebagai sumber"
 msgid "User"
 msgstr "User (pengguna)"
 
+msgid "User Message"
+msgstr "User Message"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Rincian Pesan Pengguna: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Pesan Pengguna"
+
+msgid "User Messages Detail"
+msgstr "Rincian Pesan Pengguna"
+
+msgid "User Messages Details"
+msgstr "Rincian Pesan Pengguna"
+
+msgid "User Messages Overview"
+msgstr "Ikhtisar Pesan Pengguna"
+
 msgid "Visibility"
 msgstr "Visibility (keterlihatan)"
 
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Ketika share tidak lagi dikelola, share tersebut tidak akan terlihat lagi di "
+"OpenStack. Perhatikan bahwa share tidak akan dihapus. <br> <br> Ini setara "
+"dengan perintah <tt>'openstack share abandon'</tt>."
+
 msgid "Writable"
 msgstr "Writable (dapat ditulis)"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Anda dapat memperbarui alasan penguncian sumber daya ini."
 
 msgid "as Active?"
 msgstr "as Active?"

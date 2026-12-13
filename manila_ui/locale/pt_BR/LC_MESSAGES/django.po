@@ -16,6 +16,15 @@ msgstr ""
 "X-Generator: Zanata 4.3.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
 
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"\"Gerencia\" um compartilhamento existente de um host Manila. Isso tornará o "
+"compartilhamento visível no OpenStack. <br> <br> Equivale ao comando "
+"<tt>'openstack share adopt'</tt>."
+
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
 msgstr "%(used)s de %(quota)s GiB Utilizado"
@@ -31,11 +40,20 @@ msgstr "%sGiB"
 msgid "(Quota exceeded)"
 msgstr "(Cota excedida)"
 
+msgid "-"
+msgstr "-"
+
 msgid "Access Key"
 msgstr "Chave de Acesso"
 
+msgid "Access Key:"
+msgstr "Chave de Acesso:"
+
 msgid "Access Level"
 msgstr "Nível de Acesso"
+
+msgid "Access Level:"
+msgstr "Nível de Acesso:"
 
 msgid "Access Rules"
 msgstr "Regras de Acesso"
@@ -48,6 +66,12 @@ msgstr "Tipo de Acesso"
 
 msgid "Access to"
 msgstr "Accesso para"
+
+msgid "Access to:"
+msgstr "Accesso Para:"
+
+msgid "Action"
+msgstr "Ação"
 
 msgctxt "Current status of share network"
 msgid "Active"
@@ -69,11 +93,33 @@ msgstr "Adicionar Serviço de segurança"
 msgid "Add Share Snapshot Rule"
 msgstr "Adicionar Regra de Snapshot de Compartilhamento"
 
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Adicione uma regra de política ao compartilhamento: a regra 'ip' representa "
+"um endereço IPv4 ou IPv6, a regra 'user' representa um nome de usuário ou "
+"grupo de usuários e a regra 'cephx' representa um ID de autenticação do ceph."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Adicione uma regra de política ao snapshot: a regra 'ip' representa um "
+"endereço IP, a regra 'user' representa um nome de usuário ou grupo de "
+"usuários, a regra 'cephx' representa um ID de autenticação do ceph e a regra "
+"'cert' representa um certificado."
+
 msgid "Add rule"
 msgstr "Adicionar regra"
 
 msgid "Add security services to share network."
 msgstr "Adicionar serviços de segurança à rede de compartilhamento."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Todos os pares key=value no campo de entrada serão definidos como metadados."
 
 msgid "All keys and values must be in range from 1 to 255."
 msgstr "Todas as chaves e valores devem estar no intervalo de 1 a 255"
@@ -141,6 +187,22 @@ msgstr "Cancelar Migração"
 msgid "Cancel migration of a Share"
 msgstr "Cancelar migração de um Compartilhamento"
 
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Cancela a migração de um compartilhamento em migração. <br> <br> Equivale ao "
+"comando <tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"Não é possível redimensionar para %(new)i GiB. Apenas %(avail)i GiB "
+"disponíveis."
+
+msgid "Capabilities"
+msgstr "Capacidades"
+
 msgid "Choose a snapshot"
 msgstr "Escolher um snapshot"
 
@@ -152,6 +214,15 @@ msgstr "Completar Migração"
 
 msgid "Complete migration of a Share"
 msgstr "Completar migração de um Compartilhamento"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Conclui a migração de um compartilhamento em migração para outro host Manila."
+" Espera-se que esta operação cause interrupção. <br> <br> Equivale ao comando"
+" <tt>'openstack share migration complete'</tt>."
 
 msgid "Confirm Migration Cancelling of Share"
 msgstr "Confirmar o Cancelamento da Migração do Compartilhamento"
@@ -167,6 +238,15 @@ msgstr "Confirmar Senha"
 
 msgid "Confirm Unmanage Share"
 msgstr "Confirmar Remoção de Gerenciamento de Compartilhamento"
+
+msgid "Consistent snapshots are supported"
+msgstr "Snapshots consistentes são suportados"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Snapshots consistentes são suportados no nível de armazenamento "
+"<b>%(level)s</b>"
 
 msgid "Create"
 msgstr "Criar"
@@ -195,6 +275,9 @@ msgstr "Criar Tipo de Grupo de Compartilhamento"
 msgid "Create Share Network"
 msgstr "Criar Rede de Compartilhamento"
 
+msgid "Create Share Network Subnet"
+msgstr "Criar Sub-rede da Rede de Compartilhamento"
+
 msgid "Create Share Replica"
 msgstr "Criar Réplica de Compartilhamento"
 
@@ -203,6 +286,9 @@ msgstr "Criar Snapshot do Compartilhamento"
 
 msgid "Create Share Type"
 msgstr "Criar Tipo de Compartilhamento"
+
+msgid "Create Subnet"
+msgstr "Criar sub-rede"
 
 msgid "Create a Share"
 msgstr "Criar um Compartilhamento"
@@ -217,8 +303,15 @@ msgstr "Criado"
 msgid "Created At"
 msgstr "Criado Em"
 
+msgid "Created At:"
+msgstr "Criado em:"
+
 msgid "Created at"
 msgstr "Criado em"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Rede de compartilhamento \"%s\" criada."
 
 msgctxt "Current status of replica"
 msgid "Creating"
@@ -269,6 +362,11 @@ msgstr "Tamanho Atual (GiB)"
 
 msgid "DNS IP"
 msgstr "IP DNS"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Excluir Bloqueio"
+msgstr[1] "Excluir Bloqueios"
 
 msgid "Delete Replica"
 msgid_plural "Delete Replicas"
@@ -335,6 +433,16 @@ msgid_plural "Delete Snapshots"
 msgstr[0] "Excluir Snapshot"
 msgstr[1] "Excluir Snapshots"
 
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Excluir Mensagem do Usuário"
+msgstr[1] "Excluir Mensagens do Usuário"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Bloqueio Excluído"
+msgstr[1] "Bloqueios Excluídos"
+
 msgid "Deleted Replica"
 msgid_plural "Deleted Replicas"
 msgstr[0] "Réplica Excluída"
@@ -400,6 +508,11 @@ msgid_plural "Deleted Snapshots"
 msgstr[0] "Snapshot Excluído"
 msgstr[1] "Snapshots Excluídos"
 
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Mensagem do Usuário Excluída"
+msgstr[1] "Mensagens do Usuário Excluídas"
+
 msgctxt "Current status of replica"
 msgid "Deleting"
 msgstr "Excluindo"
@@ -433,11 +546,29 @@ msgstr "Chaves duplicadas '%s'."
 msgid "Edit"
 msgstr "Editar"
 
+msgid "Edit Export Location Metadata"
+msgstr "Editar Metadados do Local de Exportação"
+
+msgid "Edit Lock"
+msgstr "Editar Bloqueio"
+
+msgid "Edit Lock Reason"
+msgstr "Editar Motivo do Bloqueio"
+
+msgid "Edit Metadata"
+msgstr "Editar Metadados"
+
+msgid "Edit Rule Metadata"
+msgstr "Editar Metadados da Regra"
+
 msgid "Edit Security Service"
 msgstr "Editar Serviço de segurança"
 
 msgid "Edit Share"
 msgstr "Editar Compartilhamento"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Editar Metadados do Local de Exportação do Compartilhamento"
 
 msgid "Edit Share Metadata"
 msgstr "Editar Metadados do Compartilhamento"
@@ -445,8 +576,14 @@ msgstr "Editar Metadados do Compartilhamento"
 msgid "Edit Share Network"
 msgstr "Editar Rede de Compartilhamento"
 
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Editar Metadados da Sub-rede da Rede de Compartilhamento"
+
 msgid "Edit Share Snapshot"
 msgstr "Editar Snapshot de Compartilhamento"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Editar Metadados do Snapshot de Compartilhamento"
 
 msgid "Edit Share network"
 msgstr "Editar Rede de Compartilhamento"
@@ -510,8 +647,17 @@ msgstr "Erro"
 msgid "Expected only pairs of key=value."
 msgstr "Esperados apenas pares de chave=valor."
 
+msgid "Expires at"
+msgstr "Expira em"
+
+msgid "Export Locations"
+msgstr "Exportar localizações"
+
 msgid "Export location"
 msgstr "Localização do Export"
+
+msgid "Export location metadata updated."
+msgstr "Metadados do local de exportação atualizados."
 
 msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
 msgstr ""
@@ -524,6 +670,9 @@ msgstr "Exportar localizações"
 msgctxt "Current status of share"
 msgid "Extending Error"
 msgstr "Erro estendendo"
+
+msgid "Extra Spec"
+msgstr "Especificação Extra"
 
 msgid ""
 "Extra spec 'driver_handles_share_servers'  is required and should have "
@@ -573,6 +722,13 @@ msgstr ""
 "Aqui você pode modificar o nome, a descrição e a visibilidade do "
 "compartilhamento."
 
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Aqui você pode modificar o nome, a descrição, as especificações extras e a "
+"visibilidade de um tipo de compartilhamento."
+
 msgid "From here you can revert the share to its latest snapshot."
 msgstr "Aqui você pode reverter o compartilhamento para o seu último snapshot."
 
@@ -603,6 +759,16 @@ msgstr ""
 msgid "Group specs"
 msgstr "Especificações do Grupo"
 
+msgid "Here can be modified extra specs for share type."
+msgstr ""
+"Aqui é possível modificar as especificações extras do tipo de "
+"compartilhamento."
+
+msgid "Here can be modified group specs for share group type."
+msgstr ""
+"Aqui é possível modificar as especificações de grupo do tipo de grupo de "
+"compartilhamento."
+
 msgid "Host"
 msgstr "Host"
 
@@ -619,6 +785,9 @@ msgstr ""
 
 msgid "ID"
 msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
 
 msgid "Id"
 msgstr "Id"
@@ -644,6 +813,22 @@ msgctxt "Current status of share network"
 msgid "Inactive"
 msgstr "Inativo"
 
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Formato inválido: cada linha deve conter um par 'key=value'. Se você "
+"pretendia excluir uma chave, verifique se ela existe."
+
+msgid "Is admin only"
+msgstr "Somente administrador"
+
+msgid "Is admin only:"
+msgstr "Somente administrador:"
+
+msgid "Is default"
+msgstr "É padrão"
+
 #, python-format
 msgid "Key '%s' has improper length."
 msgstr "Chave '%s' possui tamanho impróprio."
@@ -658,6 +843,21 @@ msgstr "Chaves não devem conter espaços. Erro em '%s'."
 
 msgid "Limit"
 msgstr "Limite"
+
+msgid "Lock Reason"
+msgstr "Motivo do Bloqueio"
+
+msgid "Lock reason updated successfully."
+msgstr "Motivo do bloqueio atualizado com sucesso."
+
+msgid "Locked Access Rules"
+msgstr "Regras de Acesso Bloqueadas"
+
+msgid "Locked Shares"
+msgstr "Compartilhamentos Bloqueados"
+
+msgid "Make visible to users from all projects"
+msgstr "Tornar visível para usuários de todos os projetos"
 
 msgid "Manage"
 msgstr "Gerenciar"
@@ -684,6 +884,12 @@ msgstr "Gerenciar Regras de Snapshot de Compartilhamento"
 msgid "Manage Share Type Access"
 msgstr "Gerenciar Acesso do Tipo de Compartilhamento"
 
+msgid "Message"
+msgstr "Mensagem"
+
+msgid "Message Level"
+msgstr "Nível da Mensagem"
+
 msgid "Metadata"
 msgstr "Metadado"
 
@@ -692,6 +898,15 @@ msgstr "Migrar Compartilhamento"
 
 msgid "Migrate a Share"
 msgstr "Migrar um Compartilhamento"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Migra um compartilhamento existente para outro host Manila. Todos os dados do"
+" compartilhamento serão movidos de um host para outro. <br> <br> Equivale ao "
+"comando <tt>'openstack share migration start'</tt>."
 
 msgctxt "Current status of share"
 msgid "Migrating"
@@ -711,8 +926,17 @@ msgstr "Suporte à montagem de snapshot"
 msgid "Name"
 msgstr "Nome"
 
+msgid "Name:"
+msgstr "Nome:"
+
+msgid "Network handling enabled:"
+msgstr "Gerenciamento de rede habilitado:"
+
 msgid "Networks"
 msgstr "Redes"
+
+msgid "Neutron Network"
+msgstr "Rede Neutron"
 
 msgid "Neutron Subnet"
 msgstr "Sub-rede Neutron."
@@ -728,6 +952,9 @@ msgid "New share type to be set in migrating share"
 msgstr ""
 "Novo tipo de compartilhamento a ser configurado no compartilhamento de "
 "migração."
+
+msgid "New size must be different from the existing size"
+msgstr "O novo tamanho deve ser diferente do tamanho existente"
 
 msgid "No projects found."
 msgstr "Nenhum projeto encontrado."
@@ -750,20 +977,39 @@ msgstr "Nenhuma origem, grupo de compartilhamento vazio"
 msgid "Nondisruptive"
 msgstr "Não disruptivo"
 
+msgid "None"
+msgstr "Nenhum"
+
 msgid "Number of Share Snapshots"
 msgstr "Número de Snapshots de Compartilhamento"
 
 msgid "Number of Shares"
 msgstr "Número de Compartilhamentos"
 
+msgid "Obtain Migration Progress"
+msgstr "Obter Progresso da Migração"
+
 msgid "Obtain migration progress of a Share"
 msgstr "Obter progresso da migração de um Compartilhamento"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Obtém o progresso da migração de um compartilhamento em migração. <br> <br> "
+"Equivale ao comando <tt>'openstack share migration show'</tt>."
 
 msgid "One line - one action. Empty strings will be ignored."
 msgstr "Uma linha - uma ação. Sequências vazias serão ignoradas."
 
+msgid "Organizational Unit"
+msgstr "Unidade Organizacional"
+
 msgid "Overview"
 msgstr "Visão Geral"
+
+msgid "Parent Share"
+msgstr "Compartilhamento Pai"
 
 msgid "Password"
 msgstr "Senha"
@@ -771,14 +1017,50 @@ msgstr "Senha"
 msgid "Passwords do not match."
 msgstr "As senhas não correspondem."
 
+msgid "Path"
+msgstr "Caminho"
+
+msgid "Path:"
+msgstr "Caminho:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr ""
+"Descrição do formulário de gerenciamento de acesso ao tipo de grupo de "
+"compartilhamento."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr ""
+"Descrição do formulário de gerenciamento de acesso ao tipo de "
+"compartilhamento."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Escolha um nome para o novo snapshot, que será criado a partir do grupo de "
+"compartilhamento <b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Preferencial"
+
+msgid "Preferred:"
+msgstr "Preferencial:"
+
 msgid "Preserve Metadata"
 msgstr "Preservar Metadados"
 
 msgid "Preserve Snapshots"
 msgstr "Preservar Snapshots"
 
+msgid "Private"
+msgstr "Privado"
+
 msgid "Project"
 msgstr "Projeto"
+
+msgid "Project ID"
+msgstr "ID do Projeto"
 
 msgid "Projects with access to share group type"
 msgstr "Projetos com acesso a tipo de grupo de compartilhamento"
@@ -810,6 +1092,9 @@ msgstr "Estado da Réplica"
 
 msgid "Replicas"
 msgstr "Réplicas"
+
+msgid "Request ID"
+msgstr "Request ID"
 
 msgid "Reset Replica State"
 msgstr "Resetar o Estado da Réplica"
@@ -845,6 +1130,16 @@ msgid "Reset status"
 msgstr "Redefinir status"
 
 #, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr ""
+"Redefinir o status do snapshot de grupo de compartilhamento "
+"<b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Redefinir o status do grupo de compartilhamento <b>'%(name)s'</b>."
+
+#, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
 msgstr "Resetando o estado da réplica ('%(id)s') de '%(from)s' para '%(to)s'. "
 
@@ -864,6 +1159,31 @@ msgid ""
 msgstr ""
 "Redefinindo o status do snapshot do grupo de compartilhamento ('%(id)s') de "
 "'%(from)s' para '%(to)s'."
+
+msgid "Resize"
+msgstr "Redimensionar"
+
+msgid "Resize Share"
+msgstr "Redimensionar Compartilhamento"
+
+msgid "Resize the size of a share."
+msgstr "Altera o tamanho de um compartilhamento."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Compartilhamento \"%s\" redimensionado"
+
+msgid "Resource Action"
+msgstr "Ação do Recurso"
+
+msgid "Resource ID"
+msgstr "ID do Recurso"
+
+msgid "Resource Locks"
+msgstr "Bloqueios de Recursos"
+
+msgid "Resource Type"
+msgstr "Tipo de Recurso"
 
 msgid "Resync"
 msgstr "Resincronizar"
@@ -915,6 +1235,12 @@ msgstr "Serviços de segurança"
 
 msgid "Security services within share network"
 msgstr "Serviços de segurança dentro da rede de compartilhamento"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Selecione os parâmetros do grupo de compartilhamento que deseja criar."
+
+msgid "Select parameters of share you want to create."
+msgstr "Selecione os parâmetros do compartilhamento que deseja criar."
 
 msgid "Selected Networks"
 msgstr "Redes Selecionadas"
@@ -1003,6 +1329,15 @@ msgstr "Snapshots de Grupo de Compartilhamento"
 msgid "Share Group Type"
 msgstr "Tipo do Grupo de Compartilhamento"
 
+msgid "Share Group Type ID:"
+msgstr "ID do Tipo de Grupo de Compartilhamento:"
+
+msgid "Share Group Type Name:"
+msgstr "Nome do Tipo de Grupo de Compartilhamento:"
+
+msgid "Share Group Type Specs:"
+msgstr "Especificações do Tipo de Grupo de Compartilhamento:"
+
 msgid "Share Group Types"
 msgstr "Tipos de Grupo de Compartilhamento"
 
@@ -1041,11 +1376,17 @@ msgstr "Detalhes da Rede de Compartilhamento"
 msgid "Share Network Details: %(network_display_name)s"
 msgstr "Detalhes da Rede de Compartilhamento: %(network_display_name)s"
 
+msgid "Share Network ID"
+msgstr "ID da Rede de Compartilhamento"
+
 msgid "Share Network Info"
 msgstr "Informação da Rede de Compartilhamento"
 
 msgid "Share Network Overview"
 msgstr "Visão Geral da Rede de Compartilhamento"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadados da Sub-rede da Rede de Compartilhamento atualizados."
 
 msgid "Share Networks"
 msgstr "Redes de Compartilhamento"
@@ -1058,6 +1399,12 @@ msgstr "Protocolo de Compartilhamento"
 
 msgid "Share Quotas"
 msgstr "Quotas de Compartilhamento"
+
+msgid "Share Replica ID"
+msgstr "ID da Réplica do Compartilhamento"
+
+msgid "Share Replica ID:"
+msgstr "ID da Réplica do Compartilhamento:"
 
 msgid "Share Replica Overview"
 msgstr "Visão Geral de Réplica de Compartilhamento"
@@ -1086,6 +1433,9 @@ msgstr "Detalhes do Servidor de Compartilhamento"
 msgid "Share Server Details: %(server_name)s"
 msgstr "Detalhes do Servidor de Compartilhamento: %(server_name)s"
 
+msgid "Share Server ID"
+msgstr "ID do Servidor de Compartilhamento"
+
 msgid "Share Server Overview"
 msgstr "Visão Geral de Servidor de Compartilhamento"
 
@@ -1104,11 +1454,19 @@ msgstr "Visão Geral de Snapshot de Compartilhamento"
 msgid "Share Snapshot Rules"
 msgstr "Regras de Snapshot de Compartilhamento"
 
+msgid "Share Snapshot gigabytes"
+msgstr "Gigabytes de snapshot de compartilhamento"
+
 msgid "Share Snapshots"
 msgstr "Snapshots do Compartilhamento"
 
 msgid "Share Snapshots Storage"
 msgstr "Armazenamento de Snapshots do Compartilhamento"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Os snapshots de compartilhamento são usados para armazenar alterações e criar"
+" compartilhamentos."
 
 msgid "Share Source"
 msgstr "Origem do Compartilhamento"
@@ -1118,6 +1476,12 @@ msgstr "Armazenamento do Compartilhamento"
 
 msgid "Share Type"
 msgstr "Tipo de Compartilhamento"
+
+msgid "Share Type Name:"
+msgstr "Nome do Tipo de Compartilhamento:"
+
+msgid "Share Type Visibility:"
+msgstr "Visibilidade do Tipo de Compartilhamento:"
 
 msgid "Share Types"
 msgstr "Tipos de Compartilhamento"
@@ -1136,6 +1500,13 @@ msgstr "Nome do compartilhamento a ser atribuído"
 
 msgid "Share network"
 msgstr "Rede de compartilhamento"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"As redes de compartilhamento contêm dados de rede que serão usados para criar"
+" a instância de serviço que hospedará os compartilhamentos."
 
 #, python-format
 msgid "Share replica %s has been deleted."
@@ -1168,6 +1539,10 @@ msgstr "Compartilhamentos"
 msgid "Shares on this server"
 msgstr "Compartilhamentos neste servidor"
 
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Erro ao Reduzir"
+
 msgid "Sid"
 msgstr "Sid"
 
@@ -1190,9 +1565,15 @@ msgstr "ID do SnapShot"
 msgid "Snapshot Overview"
 msgstr "Visão Geral de Snapshot"
 
+msgid "Snapshot Replica ID:"
+msgstr "ID da Réplica do Snapshot:"
+
 #, python-format
 msgid "Snapshot Rules: %(snapshot_display_name)s"
 msgstr "Regras de Snapshot: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadados do snapshot atualizados."
 
 msgid "Source"
 msgstr "Origem"
@@ -1205,6 +1586,17 @@ msgstr "Snapshot de Origem do Grupo de Compartilhamento"
 
 msgid "Source Type"
 msgstr "Tipo de Origem"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Especifique uma Zona de Disponibilidade ou uma sub-rede existente. Se nenhum "
+"detalhe for especificado, uma sub-rede padrão sem Zona de Disponibilidade "
+"será criada automaticamente.<br><br><b>Metadados:</b> chaves e valores de "
+"metadados opcionais separados por '=', um por linha. Por exemplo, key1=value1"
 
 msgid ""
 "Specify the new share network for the share. Do not specify this parameter "
@@ -1231,11 +1623,17 @@ msgstr "Iniciar migração"
 msgid "Status"
 msgstr "Status"
 
+msgid "Status:"
+msgstr "Status:"
+
 msgid "Submit"
 msgstr "Enviar"
 
 msgid "Subnet"
 msgstr "Sub-rede"
+
+msgid "Subnets"
+msgstr "Sub-Redes"
 
 #, python-format
 msgid "Successfully created security service: %s"
@@ -1246,12 +1644,28 @@ msgid "Successfully created share group type: %s"
 msgstr "Tipo de grupo de compartilhamento criado com sucesso: %s"
 
 #, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Sub-rede da rede de compartilhamento criada com sucesso para: %s"
+
+#, python-format
 msgid "Successfully created share network: %s"
 msgstr "Rede de compartilhamento criada com sucesso: %s"
 
 #, python-format
 msgid "Successfully created share type: %s"
 msgstr "Tipo de compartilhamento criado com sucesso: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr ""
+"Solicitação para cancelar a migração do compartilhamento enviada com sucesso:"
+" %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr ""
+"Solicitação para concluir a migração do compartilhamento enviada com sucesso:"
+" %s."
 
 #, python-format
 msgid "Successfully sent the request to manage share: %s"
@@ -1277,8 +1691,22 @@ msgstr ""
 msgid "Successfully updated security service \"%s\""
 msgstr "Serviço de segurança \"%s\" atualizado com sucesso "
 
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Tipo de compartilhamento '%s' atualizado com sucesso."
+
 msgid "Task state"
 msgstr "Estado da tarefa"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "A operação expirou durante o redimensionamento. Tente novamente."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"O serviço de segurança pode ser usado por drivers de backend para configurar "
+"clientes, para um uso mais seguro do compartilhamento."
 
 msgid ""
 "The share group type defines the characteristics of a share group backend."
@@ -1297,14 +1725,26 @@ msgstr ""
 "O tipo de compartilhamento define as características de um backend de "
 "compartilhamento."
 
+msgid "To add extra specs use:"
+msgstr "Para adicionar extra-specs utilize:"
+
 msgid "To add extra-specs use:"
 msgstr "Para adicionar extra-specs utilize:"
+
+msgid "To add group specs use:"
+msgstr "Para adicionar group-specs utilize:"
 
 msgid "To add group-specs use:"
 msgstr "Para adicionar group-specs utilize:"
 
 msgid "To add metadata use:"
 msgstr "Para adicionar metadados utilize:"
+
+msgid "To unset extra specs use:"
+msgstr "Para remover especificações extras, use:"
+
+msgid "To unset group specs use:"
+msgstr "Para remover especificações de grupo, use:"
 
 msgid "To unset metadata use:"
 msgstr "Para desconfigurar os metadados utilize:"
@@ -1331,7 +1771,11 @@ msgid "Unable to complete migration of share %s."
 msgstr "Não é possível completar a migração do compartilhamento %s."
 
 msgid "Unable to create security service."
-msgstr "Não foi possível criar o serviço de segurança: %s"
+msgstr "Não foi possível criar o serviço de segurança."
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Não foi possível criar o compartilhamento %s."
 
 msgid "Unable to create share group snapshot."
 msgstr "Não é possível criar snapshot de grupo de compartilhamento."
@@ -1341,6 +1785,13 @@ msgstr "Não é possível criar o tipo de grupo de compartilhamento."
 
 msgid "Unable to create share group."
 msgstr "Não é possível criar o grupo de compartilhamento."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Não foi possível criar a rede de compartilhamento \"%s\"."
+
+msgid "Unable to create share network subnet."
+msgstr "Não foi possível criar a sub-rede da rede de compartilhamento."
 
 msgid "Unable to create share network."
 msgstr "Não é possível criar a rede de compartilhamento."
@@ -1358,12 +1809,20 @@ msgid "Unable to create share."
 msgstr "Não foi possível criar o compartilhamento."
 
 #, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Não foi possível excluir a mensagem \"%s\""
+
+#, python-format
 msgid "Unable to delete replica \"%s\"."
 msgstr "Não é possível excluir a réplica \"%s\"."
 
 #, python-format
 msgid "Unable to delete rule \"%s\"."
 msgstr "Não foi possível excluir regra \"%s\"."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Não foi possível excluir o compartilhamento \"%s\"."
 
 #, python-format
 msgid ""
@@ -1407,6 +1866,12 @@ msgstr ""
 "Não é possível obter o grupo de compartilhamento especificado '%s' para a "
 "criação do snapshot."
 
+msgid "Unable to initialize neutron networks."
+msgstr "Não foi possível inicializar as redes do neutron."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Não foi possível inicializar as sub-redes do neutron."
+
 msgid "Unable to load the specified share group snapshot."
 msgstr ""
 "Não é possível carregar o snapshot de grupo de compartilhamento especificado."
@@ -1445,15 +1910,35 @@ msgstr ""
 "Não é possível redefinir o status do snapshot do grupo de compartilhamento "
 "'%s'."
 
+msgid "Unable to resize share."
+msgstr "Não foi possível redimensionar o compartilhamento."
+
 #, python-format
 msgid "Unable to resync replica '%s'."
 msgstr "Não é possível ressincronizar réplica '%s'."
 
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Não foi possível recuperar os bloqueios de %s."
+
 msgid "Unable to retrieve default share quotas."
 msgstr "Não é possível obter a quota de compartilhamento padrão."
 
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "Não foi possível recuperar os detalhes da réplica %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "Não foi possível recuperar os locais de exportação."
+
 msgid "Unable to retrieve list of projects."
 msgstr "Não é possível recuperar lista de projetos."
+
+msgid "Unable to retrieve lock details."
+msgstr "Não foi possível recuperar os detalhes do bloqueio."
+
+msgid "Unable to retrieve messages list."
+msgstr "Não foi possível recuperar a lista de mensagens."
 
 msgid "Unable to retrieve quotas."
 msgstr "Não foi possível recuperar cotas."
@@ -1466,8 +1951,18 @@ msgstr "Não foi possível recuperar a réplica '%s'."
 msgid "Unable to retrieve security service '%s' details."
 msgstr "Não é possível obter os detalhes do serviço de segurança '%s'."
 
+msgid "Unable to retrieve security service."
+msgstr "Não foi possível recuperar o serviço de segurança."
+
 msgid "Unable to retrieve security services"
 msgstr "Não é possível recuperar serviços de segurança"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Não foi possível recuperar o compartilhamento %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Não foi possível recuperar a regra de acesso do compartilhamento."
 
 msgid "Unable to retrieve share details."
 msgstr "Não é possível obter os detalhes do compartilhamento."
@@ -1496,6 +1991,9 @@ msgstr "Não é possível obter o snapshot do grupo de compartilhamento."
 msgid "Unable to retrieve share group snapshots."
 msgstr "Não é possível obter os snapshots de grupo de compartilhamento."
 
+msgid "Unable to retrieve share group type."
+msgstr "Não foi possível recuperar o tipo de grupo de compartilhamento."
+
 msgid "Unable to retrieve share group types."
 msgstr "Não é possível obter os tipos de grupos de compartilhamento."
 
@@ -1520,11 +2018,17 @@ msgstr "Não é possível recuperar a lista de compartilhamento."
 msgid "Unable to retrieve share network details."
 msgstr "Não foi possível obter os detalhes da rede de compartilhamento."
 
+msgid "Unable to retrieve share network subnets."
+msgstr "Não foi possível recuperar as sub-redes da rede de compartilhamento."
+
 msgid "Unable to retrieve share network."
 msgstr "Não foi possível recuperar rede de compartilhamento."
 
 msgid "Unable to retrieve share networks"
 msgstr "Não foi possível recuperar redes de compartilhamento"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Não foi possível recuperar as cotas de compartilhamento."
 
 msgid "Unable to retrieve share replicas."
 msgstr "Não foi possível recuperar réplicas de compartilhamento."
@@ -1550,6 +2054,9 @@ msgstr "Não foi possível recuperar a lista de snapshots."
 msgid "Unable to retrieve share snapshots."
 msgstr "Não é possível obter snapshots de compartilhamento."
 
+msgid "Unable to retrieve share type."
+msgstr "Não foi possível recuperar o tipo de compartilhamento."
+
 msgid "Unable to retrieve share types."
 msgstr "Não é possível obter tipos de compartilhamento."
 
@@ -1561,6 +2068,15 @@ msgstr "Não é possível recuperar detalhes do snapshot."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Não foi possível recuperar o snapshot."
+
+msgid "Unable to retrieve the export location."
+msgstr "Não foi possível recuperar o local de exportação."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Não foi possível recuperar a sub-rede da rede de compartilhamento."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Não foi possível recuperar os detalhes da mensagem do usuário."
 
 msgid "Unable to retrieve volume details."
 msgstr "Não foi possível recuperar detalhes do volume."
@@ -1588,6 +2104,23 @@ msgstr ""
 
 msgid "Unable to update default quotas."
 msgstr "Não é possível atualizar cotas padrão."
+
+msgid "Unable to update export location metadata."
+msgstr "Não foi possível atualizar os metadados do local de exportação."
+
+msgid "Unable to update group specs for share group type."
+msgstr ""
+"Não foi possível atualizar as especificações de grupo do tipo de grupo de "
+"compartilhamento."
+
+msgid "Unable to update lock reason."
+msgstr "Não foi possível atualizar o motivo do bloqueio."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Não foi possível atualizar os metadados da sub-rede."
+
+msgid "Unable to update rule metadata."
+msgstr "Não foi possível atualizar os metadados da regra."
 
 msgid "Unable to update security service."
 msgstr "Não foi possível atualizar o serviço de segurança."
@@ -1620,8 +2153,14 @@ msgstr "Não é possível atualizar o tipo de acesso."
 msgid "Unable to update share."
 msgstr "Não foi possível atualizar o compartilhamento."
 
+msgid "Unable to update snapshot metadata."
+msgstr "Não foi possível atualizar os metadados do snapshot."
+
 msgid "Unknown"
 msgstr "Desconhecido"
+
+msgid "Unknown Share"
+msgstr "Compartilhamento Desconhecido"
 
 msgid "Unmanage"
 msgstr "Remoção de Gerenciamento"
@@ -1657,11 +2196,17 @@ msgstr "Atualizar Tipo de Compartilhamento"
 msgid "Update share network"
 msgstr "Atualizar rede de compartilhamento."
 
+msgid "Update the reason why this resource is locked."
+msgstr "Atualize o motivo pelo qual este recurso está bloqueado."
+
 msgid "Updated"
 msgstr "Atualizado"
 
 msgid "Updated At"
 msgstr "Atualizado em"
+
+msgid "Updated At:"
+msgstr "Atualizado em:"
 
 #, python-format
 msgid "Updated access for share group type \"%s\"."
@@ -1678,6 +2223,9 @@ msgstr "Rede de compartilhamento atualizada \"%s\"."
 #, python-format
 msgid "Updating share \"%s\""
 msgstr "Atualizando o compartilhamento \"%s\""
+
+msgid "Updating share access rule metadata"
+msgstr "Atualizando os metadados da regra de acesso do compartilhamento"
 
 #, python-format
 msgid "Updating share group \"%s\""
@@ -1708,11 +2256,42 @@ msgstr "Utilizar snapshot como origem."
 msgid "User"
 msgstr "Usuário"
 
+msgid "User Message"
+msgstr "Mensagem do Usuário"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Detalhes da Mensagem do Usuário: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Mensagens do Usuário"
+
+msgid "User Messages Detail"
+msgstr "Detalhes das Mensagens do Usuário"
+
+msgid "User Messages Details"
+msgstr "Detalhes das Mensagens do Usuário"
+
+msgid "User Messages Overview"
+msgstr "Visão Geral das Mensagens do Usuário"
+
 msgid "Visibility"
 msgstr "Visibilidade"
 
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Quando um compartilhamento deixa de ser gerenciado, ele não fica mais visível"
+" no OpenStack. Observe que o compartilhamento não será excluído. <br> <br> "
+"Equivale ao comando <tt>'openstack share abandon'</tt>."
+
 msgid "Writable"
 msgstr "Gravável"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Você pode atualizar o motivo deste bloqueio de recurso."
 
 msgid "as Active?"
 msgstr "como Ativo?"

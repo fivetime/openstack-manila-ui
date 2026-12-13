@@ -20,6 +20,14 @@ msgstr ""
 "X-Generator: Zanata 4.3.3\n"
 "Plural-Forms: nplurals=1; plural=0\n"
 
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Manila 호스트의 기존 공유를 관리 대상으로 등록합니다. 그러면 OpenStack에서 공유를 볼 수 있습니다. <br> <br> "
+"<tt>'openstack share adopt'</tt> 명령과 같습니다."
+
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
 msgstr "%(quota)s 중 %(used)s GIB 사용됨"
@@ -35,11 +43,20 @@ msgstr "%sGiB"
 msgid "(Quota exceeded)"
 msgstr "(Quota 초과)"
 
+msgid "-"
+msgstr "-"
+
 msgid "Access Key"
 msgstr "접근 키"
 
+msgid "Access Key:"
+msgstr "접근 키:"
+
 msgid "Access Level"
 msgstr "엑세스 레벨"
+
+msgid "Access Level:"
+msgstr "엑세스 레벨:"
 
 msgid "Access Rules"
 msgstr "접속 규칙"
@@ -52,6 +69,12 @@ msgstr "엑세스 타입"
 
 msgid "Access to"
 msgstr "에 접근"
+
+msgid "Access to:"
+msgstr "에 엑세스:"
+
+msgid "Action"
+msgstr "동작"
 
 msgctxt "Current status of share network"
 msgid "Active"
@@ -74,6 +97,13 @@ msgid "Add Share Snapshot Rule"
 msgstr "공유 스냅샷 규칙 추가"
 
 msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"공유에 정책 규칙을 추가합니다. 'ip' 규칙은 IPv4 또는 IPv6 주소, 'user' 규칙은 사용자 이름 또는 사용자 그룹, "
+"'cephx' 규칙은 ceph 인증 ID를 나타냅니다."
+
+msgid ""
 "Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
 "represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
 "'cert' rule represents certificate."
@@ -87,6 +117,9 @@ msgstr "규칙 추가"
 
 msgid "Add security services to share network."
 msgstr "공유 네트워크에 보안 서비스 추가."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr "입력 필드의 모든 key=value 쌍이 메타데이터로 설정됩니다."
 
 msgid "All keys and values must be in range from 1 to 255."
 msgstr "모든 키와 값은 1 에서 255까지의 범위에 있어야 합니다."
@@ -148,6 +181,20 @@ msgstr "마이그레이션 취소"
 msgid "Cancel migration of a Share"
 msgstr "공유에 대한 마이그레이션 취소"
 
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"진행 중인 공유 마이그레이션을 취소합니다. <br> <br> <tt>'openstack share migration cancel'</tt>"
+" 명령과 같습니다."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr "%(new)i GiB로 크기를 조정할 수 없습니다. %(avail)i GiB만 사용할 수 있습니다."
+
+msgid "Capabilities"
+msgstr "기능"
+
 msgid "Choose a snapshot"
 msgstr "스냅샷 선택"
 
@@ -159,6 +206,14 @@ msgstr "마이그레이션 완료"
 
 msgid "Complete migration of a Share"
 msgstr "공유에 대한 마이그레이션 완료"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"다른 Manila 호스트로 진행 중인 공유 마이그레이션을 완료합니다. 이 작업 중에는 서비스가 중단될 수 있습니다. <br> <br> "
+"<tt>'openstack share migration complete'</tt> 명령과 같습니다."
 
 msgid "Confirm Migration Cancelling of Share"
 msgstr "공유에 대한 마이그레이션 취소 확인"
@@ -174,6 +229,13 @@ msgstr "비밀번호 확인"
 
 msgid "Confirm Unmanage Share"
 msgstr "공유 관리 해제 확인"
+
+msgid "Consistent snapshots are supported"
+msgstr "일관된 스냅샷이 지원됩니다"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr "일관된 스냅샷이 스토리지 <b>%(level)s</b> 수준에서 지원됩니다"
 
 msgid "Create"
 msgstr "생성"
@@ -202,6 +264,9 @@ msgstr "공유 그룹 타입 생성"
 msgid "Create Share Network"
 msgstr "공유 네트워크 생성"
 
+msgid "Create Share Network Subnet"
+msgstr "공유 네트워크 서브넷 생성"
+
 msgid "Create Share Replica"
 msgstr "공유 레플리카 생성"
 
@@ -210,6 +275,9 @@ msgstr "공유 스냅샷 생성"
 
 msgid "Create Share Type"
 msgstr "공유 유형 생성"
+
+msgid "Create Subnet"
+msgstr "서브넷 생성"
 
 msgid "Create a Share"
 msgstr "공유 생성"
@@ -223,8 +291,15 @@ msgstr "생성됨"
 msgid "Created At"
 msgstr "생성 시점"
 
+msgid "Created At:"
+msgstr "생성 시점:"
+
 msgid "Created at"
 msgstr "생성 시점"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "공유 네트워크 \"%s\"을(를) 생성했습니다."
 
 msgctxt "Current status of replica"
 msgid "Creating"
@@ -275,6 +350,10 @@ msgstr "현재 크기 (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "잠금 삭제"
 
 msgid "Delete Replica"
 msgid_plural "Delete Replicas"
@@ -328,6 +407,14 @@ msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
 msgstr[0] "스냅샷 삭제"
 
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "사용자 메시지 삭제"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "삭제된 잠금"
+
 msgid "Deleted Replica"
 msgid_plural "Deleted Replicas"
 msgstr[0] "레플리카 삭제됨"
@@ -380,6 +467,10 @@ msgid "Deleted Snapshot"
 msgid_plural "Deleted Snapshots"
 msgstr[0] "삭제된 스냅샷"
 
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "삭제된 사용자 메시지"
+
 msgctxt "Current status of replica"
 msgid "Deleting"
 msgstr "Deleting"
@@ -413,11 +504,29 @@ msgstr "중복된 키 '%s'."
 msgid "Edit"
 msgstr "편집"
 
+msgid "Edit Export Location Metadata"
+msgstr "내보내기 위치 메타데이터 편집"
+
+msgid "Edit Lock"
+msgstr "잠금 편집"
+
+msgid "Edit Lock Reason"
+msgstr "잠금 사유 편집"
+
+msgid "Edit Metadata"
+msgstr "메타데이터 편집"
+
+msgid "Edit Rule Metadata"
+msgstr "규칙 메타데이터 편집"
+
 msgid "Edit Security Service"
 msgstr "보안 서비스 편집"
 
 msgid "Edit Share"
 msgstr "공유편집"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "공유 내보내기 위치 메타데이터 편집"
 
 msgid "Edit Share Metadata"
 msgstr "공유 메타데이터 편집"
@@ -425,8 +534,14 @@ msgstr "공유 메타데이터 편집"
 msgid "Edit Share Network"
 msgstr "공유 네트워크 편집"
 
+msgid "Edit Share Network Subnet Metadata"
+msgstr "공유 네트워크 서브넷 메타데이터 편집"
+
 msgid "Edit Share Snapshot"
 msgstr "공유 스냅샷 편집"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "공유 스냅샷 메타데이터 편집"
 
 msgid "Edit Share network"
 msgstr "공유 네트워크 편집"
@@ -487,8 +602,17 @@ msgstr "오류"
 msgid "Expected only pairs of key=value."
 msgstr "key=value 쌍만을 기대합니다."
 
+msgid "Expires at"
+msgstr "만료 시각"
+
+msgid "Export Locations"
+msgstr "위치 내보내기"
+
 msgid "Export location"
 msgstr "위치 내보내기"
+
+msgid "Export location metadata updated."
+msgstr "내보내기 위치 메타데이터를 업데이트했습니다."
 
 msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
 msgstr "공유에 대한 내보내기 위치. NFS 예시: 1.2.3.4:/path/to/share"
@@ -499,6 +623,9 @@ msgstr "위치 내보내기"
 msgctxt "Current status of share"
 msgid "Extending Error"
 msgstr "확장중 에러"
+
+msgid "Extra Spec"
+msgstr "부가 스펙"
 
 msgid ""
 "Extra spec 'driver_handles_share_servers'  is required and should have "
@@ -540,6 +667,11 @@ msgstr "여기서 공유 그룹의 이름, 설명, 표시 여부를 수정할 �
 msgid "From here you can modify name, description and visibility of a share."
 msgstr "여기서 공유의 이름, 설명, 표시 여부를 수정할 수 있습니다."
 
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr "여기에서 공유 유형의 이름, 설명, 부가 스펙 및 공개 여부를 수정할 수 있습니다."
+
 msgid "From here you can revert the share to its latest snapshot."
 msgstr "여기서 가장 최근의 스냅샷으로 공유를 되돌릴 수 있습니다."
 
@@ -568,6 +700,12 @@ msgstr ""
 msgid "Group specs"
 msgstr "그룹 사양"
 
+msgid "Here can be modified extra specs for share type."
+msgstr "여기에서 공유 유형의 부가 스펙을 수정할 수 있습니다."
+
+msgid "Here can be modified group specs for share group type."
+msgstr "여기에서 공유 그룹 유형의 그룹 스펙을 수정할 수 있습니다."
+
 msgid "Host"
 msgstr "호스트"
 
@@ -582,6 +720,9 @@ msgstr "공유가 위치할 호스트, 예시: some.host@driver[#pool]"
 
 msgid "ID"
 msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
 
 msgid "Id"
 msgstr "Id"
@@ -606,6 +747,20 @@ msgctxt "Current status of share network"
 msgid "Inactive"
 msgstr "비활성화 됨"
 
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr "잘못된 형식: 각 줄에는 'key=value' 쌍이 있어야 합니다. 키를 삭제하려는 경우 해당 키가 있는지 확인하세요."
+
+msgid "Is admin only"
+msgstr "관리자 전용"
+
+msgid "Is admin only:"
+msgstr "관리자 전용:"
+
+msgid "Is default"
+msgstr "기본값 여부"
+
 #, python-format
 msgid "Key '%s' has improper length."
 msgstr "키 '%s' 길이가 적절하지 않습니다."
@@ -620,6 +775,21 @@ msgstr "키는 공백을 포함하지 않아야 합니다. '%s' 에 오류가 �
 
 msgid "Limit"
 msgstr "제한"
+
+msgid "Lock Reason"
+msgstr "잠금 사유"
+
+msgid "Lock reason updated successfully."
+msgstr "잠금 사유를 성공적으로 업데이트했습니다."
+
+msgid "Locked Access Rules"
+msgstr "잠긴 접속 규칙"
+
+msgid "Locked Shares"
+msgstr "잠긴 공유"
+
+msgid "Make visible to users from all projects"
+msgstr "모든 프로젝트의 사용자에게 공개"
 
 msgid "Manage"
 msgstr "관리"
@@ -646,6 +816,12 @@ msgstr "공유 스냅샷 규칙 관리"
 msgid "Manage Share Type Access"
 msgstr "공유 유형 액세스 관리"
 
+msgid "Message"
+msgstr "메시지"
+
+msgid "Message Level"
+msgstr "메시지 레벨"
+
 msgid "Metadata"
 msgstr "메타데이터"
 
@@ -654,6 +830,14 @@ msgstr "공유 마이그레이션"
 
 msgid "Migrate a Share"
 msgstr "공유 마이그레이션"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"기존 공유를 다른 Manila 호스트로 마이그레이션합니다. 공유의 모든 데이터가 한 호스트에서 다른 호스트로 이동합니다. <br> <br>"
+" <tt>'openstack share migration start'</tt> 명령과 같습니다."
 
 msgctxt "Current status of share"
 msgid "Migrating"
@@ -673,8 +857,17 @@ msgstr "스냅샷 마운트 지원"
 msgid "Name"
 msgstr "이름"
 
+msgid "Name:"
+msgstr "이름:"
+
+msgid "Network handling enabled:"
+msgstr "네트워크 처리 활성화:"
+
 msgid "Networks"
 msgstr "네트워크"
+
+msgid "Neutron Network"
+msgstr "Neutron 네트워크"
 
 msgid "Neutron Subnet"
 msgstr "Neutron 서브넷"
@@ -687,6 +880,9 @@ msgstr "마이그레이션된 공유에서 설정될 새로운 공유 네트워�
 
 msgid "New share type to be set in migrating share"
 msgstr "마이그레이션된 공유에서 설정될 새로운 공유 네트워크 타입"
+
+msgid "New size must be different from the existing size"
+msgstr "새 크기는 기존 크기와 달라야 합니다"
 
 msgid "No projects found."
 msgstr "프로젝트를 찾을 수 없습니다."
@@ -709,20 +905,39 @@ msgstr "소스가 없음, 빈 공유 그룹"
 msgid "Nondisruptive"
 msgstr "무중단"
 
+msgid "None"
+msgstr "None"
+
 msgid "Number of Share Snapshots"
 msgstr "공유 스냅샷 갯수"
 
 msgid "Number of Shares"
 msgstr "공유 갯수"
 
+msgid "Obtain Migration Progress"
+msgstr "마이그레이션 진행 상황 가져오기"
+
 msgid "Obtain migration progress of a Share"
 msgstr "공유에 대한 마이그레이션 진행사항 가져오기"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"진행 중인 공유 마이그레이션의 진행 상황을 가져옵니다. <br> <br> <tt>'openstack share migration "
+"show'</tt> 명령과 같습니다."
 
 msgid "One line - one action. Empty strings will be ignored."
 msgstr "One line - 하나의 동작. 빈 문자열은 무시됩니다."
 
+msgid "Organizational Unit"
+msgstr "조직 구성 단위"
+
 msgid "Overview"
 msgstr "개요"
+
+msgid "Parent Share"
+msgstr "상위 공유"
 
 msgid "Password"
 msgstr "암호"
@@ -730,11 +945,29 @@ msgstr "암호"
 msgid "Passwords do not match."
 msgstr "비밀번호가 일치하지 않습니다."
 
+msgid "Path"
+msgstr "경로"
+
+msgid "Path:"
+msgstr "경로:"
+
 msgid "Placeholder for description of share group type access managing form."
 msgstr "공유 그룹 타입 접근 관리 양식에 대한 설명을 위한 자리 표시자입니다."
 
 msgid "Placeholder for description of share type access managing form."
 msgstr "굥유 타입 접근 관리 양식에 대한 설명을 위한 자리 표시자입니다."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr "공유 그룹 <b>'%(name)s'</b>에서 생성할 새 공유 그룹 스냅샷의 이름을 입력하세요."
+
+msgid "Preferred"
+msgstr "기본 설정"
+
+msgid "Preferred:"
+msgstr "기본 설정:"
 
 msgid "Preserve Metadata"
 msgstr "메타데이터 보존"
@@ -742,8 +975,14 @@ msgstr "메타데이터 보존"
 msgid "Preserve Snapshots"
 msgstr "스냅샷 보존"
 
+msgid "Private"
+msgstr "비공개"
+
 msgid "Project"
 msgstr "프로젝트"
+
+msgid "Project ID"
+msgstr "프로젝트 ID"
 
 msgid "Projects with access to share group type"
 msgstr "공유 그룹 유형에 대한 액세스를 포함하는 프로젝트"
@@ -775,6 +1014,9 @@ msgstr "레플리카 상태"
 
 msgid "Replicas"
 msgstr "레플리카"
+
+msgid "Request ID"
+msgstr "요청 ID"
 
 msgid "Reset Replica State"
 msgstr "레플리카 상태 리셋"
@@ -810,6 +1052,14 @@ msgid "Reset status"
 msgstr "리셋 status"
 
 #, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "공유 그룹 스냅샷 <b>'%(name)s'</b>의 상태를 재설정합니다."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "공유 그룹 <b>'%(name)s'</b>의 상태를 재설정합니다."
+
+#, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
 msgstr "레플리카 ('%(id)s') 상태를 '%(from)s' 에서 '%(to)s' 로 초기화합니다."
 
@@ -825,6 +1075,31 @@ msgstr "공유 그룹 ('%(id)s') 상태를 '%(from)s' 에서 '%(to)s' 로 초기
 msgid ""
 "Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
 msgstr "공유 그룹 스냅샷 ('%(id)s') 상태를 '%(from)s' 에서 '%(to)s' 로 초기화."
+
+msgid "Resize"
+msgstr "크기 변경"
+
+msgid "Resize Share"
+msgstr "공유 크기 조정"
+
+msgid "Resize the size of a share."
+msgstr "공유의 크기를 조정합니다."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "공유 \"%s\"의 크기를 조정했습니다"
+
+msgid "Resource Action"
+msgstr "리소스 작업"
+
+msgid "Resource ID"
+msgstr "리소스 ID"
+
+msgid "Resource Locks"
+msgstr "리소스 잠금"
+
+msgid "Resource Type"
+msgstr "리소스 유형"
 
 msgid "Resync"
 msgstr "재동기화"
@@ -876,6 +1151,12 @@ msgstr "보안 서비스"
 
 msgid "Security services within share network"
 msgstr "공유 네트워크 내 보안 서비스 "
+
+msgid "Select parameters of share group you want to create."
+msgstr "생성할 공유 그룹의 매개 변수를 선택하세요."
+
+msgid "Select parameters of share you want to create."
+msgstr "생성할 공유의 매개 변수를 선택하세요."
 
 msgid "Selected Networks"
 msgstr "선택된 네트워크"
@@ -961,6 +1242,15 @@ msgstr "공유 그룹 스냅샷"
 msgid "Share Group Type"
 msgstr "공유 그룹 유형"
 
+msgid "Share Group Type ID:"
+msgstr "공유 그룹 유형 ID:"
+
+msgid "Share Group Type Name:"
+msgstr "공유 그룹 유형 이름:"
+
+msgid "Share Group Type Specs:"
+msgstr "공유 그룹 유형 스펙:"
+
 msgid "Share Group Types"
 msgstr "공유 그룹 타입"
 
@@ -999,11 +1289,17 @@ msgstr "공유 네트워크 상세 정보"
 msgid "Share Network Details: %(network_display_name)s"
 msgstr "공유 네트워크 상세 정보: %(network_display_name)s"
 
+msgid "Share Network ID"
+msgstr "공유 네트워크 ID"
+
 msgid "Share Network Info"
 msgstr "공유 네트워크 정보"
 
 msgid "Share Network Overview"
 msgstr "공유 네트워크 개요"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "공유 네트워크 서브넷 메타데이터를 업데이트했습니다."
 
 msgid "Share Networks"
 msgstr "공유 네트워크"
@@ -1016,6 +1312,12 @@ msgstr "공유 프로토콜"
 
 msgid "Share Quotas"
 msgstr "공유 Quotas"
+
+msgid "Share Replica ID"
+msgstr "공유 레플리카 ID"
+
+msgid "Share Replica ID:"
+msgstr "공유 레플리카 ID:"
 
 msgid "Share Replica Overview"
 msgstr "공유 레플리카 개요"
@@ -1044,6 +1346,9 @@ msgstr "공유 서버 상세 정보"
 msgid "Share Server Details: %(server_name)s"
 msgstr "공유 서버 세부 사항: %(server_name)s"
 
+msgid "Share Server ID"
+msgstr "공유 서버 ID"
+
 msgid "Share Server Overview"
 msgstr "공유 서버 개요"
 
@@ -1062,11 +1367,17 @@ msgstr "공유 스냅샷 개요"
 msgid "Share Snapshot Rules"
 msgstr "공유 스냅샷 규칙"
 
+msgid "Share Snapshot gigabytes"
+msgstr "스냅샷 기가바이트 공유"
+
 msgid "Share Snapshots"
 msgstr "공유 스냅샷"
 
 msgid "Share Snapshots Storage"
 msgstr "공유 스냅샷 저장소"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr "공유 스냅샷은 공유 변경 사항을 저장하고 공유를 생성하는 데 사용됩니다."
 
 msgid "Share Source"
 msgstr "공유 소스"
@@ -1076,6 +1387,12 @@ msgstr "공유 저장소"
 
 msgid "Share Type"
 msgstr "공유 유형"
+
+msgid "Share Type Name:"
+msgstr "공유 유형 이름:"
+
+msgid "Share Type Visibility:"
+msgstr "공유 유형 공개 여부:"
 
 msgid "Share Types"
 msgstr "공유 유형"
@@ -1094,6 +1411,11 @@ msgstr "할당될 공유 이름"
 
 msgid "Share network"
 msgstr "공유 네트워크"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr "공유 네트워크에는 공유를 호스팅할 서비스 인스턴스를 생성하는 데 사용되는 네트워크 데이터가 있습니다."
 
 #, python-format
 msgid "Share replica %s has been deleted."
@@ -1124,6 +1446,10 @@ msgstr "공유"
 msgid "Shares on this server"
 msgstr "서버 공유"
 
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "축소 중 에러"
+
 msgid "Sid"
 msgstr "Sid"
 
@@ -1146,9 +1472,15 @@ msgstr "스냅샷 ID"
 msgid "Snapshot Overview"
 msgstr "스냅샷 개요"
 
+msgid "Snapshot Replica ID:"
+msgstr "스냅샷 레플리카 ID:"
+
 #, python-format
 msgid "Snapshot Rules: %(snapshot_display_name)s"
 msgstr "스냅샷 규칙: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "스냅샷 메타데이터를 업데이트했습니다."
 
 msgid "Source"
 msgstr "소스"
@@ -1161,6 +1493,16 @@ msgstr "공유 그룹 스냅샷 소스"
 
 msgid "Source Type"
 msgstr "소스 유형"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"가용 구역 또는 기존 서브넷을 지정하세요. 세부 정보를 지정하지 않으면 가용 구역이 없는 기본 서브넷이 자동으로 "
+"생성됩니다.<br><br><b>메타데이터:</b> 선택적 메타데이터 키와 값을 '='로 구분하여 한 줄에 하나씩 입력합니다. 예: "
+"key1=value1"
 
 msgid ""
 "Specify the new share network for the share. Do not specify this parameter "
@@ -1185,10 +1527,16 @@ msgstr "마이그레이션 시작"
 msgid "Status"
 msgstr "상태"
 
+msgid "Status:"
+msgstr "상태:"
+
 msgid "Submit"
 msgstr "제출"
 
 msgid "Subnet"
+msgstr "서브넷"
+
+msgid "Subnets"
 msgstr "서브넷"
 
 #, python-format
@@ -1200,12 +1548,24 @@ msgid "Successfully created share group type: %s"
 msgstr "성공적으로 생성됨. 공유 그룹 타입: %s"
 
 #, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "다음에 대한 공유 네트워크 서브넷을 성공적으로 생성했습니다: %s"
+
+#, python-format
 msgid "Successfully created share network: %s"
 msgstr "공유 네트워크: %s 를 성공적으로 생성하였습니다"
 
 #, python-format
 msgid "Successfully created share type: %s"
 msgstr "공유 유형: %s 를 성공적으로 생성하였습니다"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "공유 마이그레이션 취소 요청을 성공적으로 보냈습니다: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "공유 마이그레이션 완료 요청을 성공적으로 보냈습니다: %s."
 
 #, python-format
 msgid "Successfully sent the request to manage share: %s"
@@ -1227,8 +1587,15 @@ msgstr "공유 그룹 타입 '%s'의 그룹 스펙을 성공적으로 갱신하�
 msgid "Successfully updated security service \"%s\""
 msgstr "시큐리티 서비스 %s를 성공적으로 업데이트 하였습니다."
 
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "공유 유형 '%s'을(를) 성공적으로 업데이트했습니다."
+
 msgid "Task state"
 msgstr "작업 상태"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "크기 조정 작업의 시간이 초과되었습니다. 다시 시도하세요."
 
 msgid ""
 "The security service can be used by backend drivers to configure clients, "
@@ -1248,14 +1615,26 @@ msgstr "공유 크기는 스냅샷 크기 (%sGiB)보다 작을 수 없습니다.
 msgid "The share type defines the characteristics of a share backend."
 msgstr "공유 타입은 공유 백엔드에대한 특성을 정의합니다."
 
+msgid "To add extra specs use:"
+msgstr "부가 스펙을 추가하기 위해 사용합니다:"
+
 msgid "To add extra-specs use:"
 msgstr "부가 스펙을 추가하기 위해 사용합니다:"
+
+msgid "To add group specs use:"
+msgstr "그룹 스펙을 추가하려면 다음을 사용합니다:"
 
 msgid "To add group-specs use:"
 msgstr "그룹 스펙을 추가하려면 다음을 사용합니다:"
 
 msgid "To add metadata use:"
 msgstr "메타데이터를 추가하려면 사용합니다:"
+
+msgid "To unset extra specs use:"
+msgstr "부가 스펙을 해제하려면 다음을 사용하세요:"
+
+msgid "To unset group specs use:"
+msgstr "그룹 스펙을 해제하려면 다음을 사용하세요:"
 
 msgid "To unset metadata use:"
 msgstr "메타데이터를 설정 해제하려면 다음을 사용합니다:"
@@ -1283,6 +1662,10 @@ msgstr "공유 %s 에 대한 마이그레이션을 완료할 수 없습니다."
 msgid "Unable to create security service."
 msgstr "보안 서비스를 생성할 수 없습니다."
 
+#, python-format
+msgid "Unable to create share %s."
+msgstr "공유 %s을(를) 생성할 수 없습니다."
+
 msgid "Unable to create share group snapshot."
 msgstr "공유 그룹 스냅샷을 생성할 수 없습니다."
 
@@ -1291,6 +1674,13 @@ msgstr "공유 그룹 유형을 생성할 수 없습니다."
 
 msgid "Unable to create share group."
 msgstr "공유 그룹을 생성할 수 없습니다."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "공유 네트워크 \"%s\"을(를) 생성할 수 없습니다."
+
+msgid "Unable to create share network subnet."
+msgstr "공유 네트워크 서브넷을 생성할 수 없습니다."
 
 msgid "Unable to create share network."
 msgstr "공유 네트워크를 생성할 수 없습니다."
@@ -1308,12 +1698,20 @@ msgid "Unable to create share."
 msgstr "공유를 생성할 수 없습니다."
 
 #, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "메시지 \"%s\"을(를) 삭제할 수 없습니다"
+
+#, python-format
 msgid "Unable to delete replica \"%s\"."
 msgstr "레플리카 \"%s\" 를 삭제할 수 없습니다."
 
 #, python-format
 msgid "Unable to delete rule \"%s\"."
 msgstr "규칙 \"%s\" 를 삭제 할 수 없습니다."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "공유 \"%s\"을(를) 삭제할 수 없습니다."
 
 #, python-format
 msgid ""
@@ -1351,6 +1749,12 @@ msgstr "보안 서비스 호스트를 가져올 수 없습니다."
 msgid "Unable to get the specified share group '%s' for snapshot creation."
 msgstr "스냅샷 생성을 위한 지정된 공유 그룹 '%s' 를 얻을 수 없습니다."
 
+msgid "Unable to initialize neutron networks."
+msgstr "Neutron 네트워크를 초기화할 수 없습니다."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Neutron 서브넷을 초기화할 수 없습니다."
+
 msgid "Unable to load the specified share group snapshot."
 msgstr "지정된 공유 그룹 스냅샷을 불러들일 수 없습니다."
 
@@ -1384,15 +1788,35 @@ msgstr "공유 그룹 '%s' 상태를 초기화할 수 없습니다."
 msgid "Unable to reset status of share group snapshot '%s'."
 msgstr "공유 그룹 스냅샷 '%s'의 상태를 초기화할 수 없습니다."
 
+msgid "Unable to resize share."
+msgstr "공유 크기를 조정할 수 없습니다."
+
 #, python-format
 msgid "Unable to resync replica '%s'."
 msgstr "레플리카 '%s' 를 재동기화할 수 없습니다."
 
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "%s 잠금을 찾을 수 없습니다."
+
 msgid "Unable to retrieve default share quotas."
 msgstr "기본 공유 quotas 를 찾을 수 없습니다."
 
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "레플리카 %s의 세부 정보를 찾을 수 없습니다"
+
+msgid "Unable to retrieve export locations."
+msgstr "내보내기 위치를 찾을 수 없습니다."
+
 msgid "Unable to retrieve list of projects."
 msgstr "프로젝트 목록을 가져올 수 없습니다."
+
+msgid "Unable to retrieve lock details."
+msgstr "잠금 세부 정보를 찾을 수 없습니다."
+
+msgid "Unable to retrieve messages list."
+msgstr "메시지 목록을 찾을 수 없습니다."
 
 msgid "Unable to retrieve quotas."
 msgstr "쿼터(quota)를 찾을 수 없습니다."
@@ -1405,8 +1829,18 @@ msgstr "레플리카 '%s' 를 가져올 수 없습니다."
 msgid "Unable to retrieve security service '%s' details."
 msgstr "보안 서비스 '%s'의 상세정보를 가져올 수 없습니다."
 
+msgid "Unable to retrieve security service."
+msgstr "보안 서비스를 찾을 수 없습니다."
+
 msgid "Unable to retrieve security services"
 msgstr "보안 서비스를 가져올 수 없습니다"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "공유 %s을(를) 찾을 수 없습니다."
+
+msgid "Unable to retrieve share access rule."
+msgstr "공유 접속 규칙을 찾을 수 없습니다."
 
 msgid "Unable to retrieve share details."
 msgstr "공유 세부 사항을 가져올 수 없습니다."
@@ -1434,6 +1868,9 @@ msgstr "공유 그룹 스냅샷을 가져올 수 없습니다."
 msgid "Unable to retrieve share group snapshots."
 msgstr "공유 그룹 스냅샷을 가져올 수 없습니다."
 
+msgid "Unable to retrieve share group type."
+msgstr "공유 그룹 유형을 찾을 수 없습니다."
+
 msgid "Unable to retrieve share group types."
 msgstr "공유 그룹 유형을 가져올 수 없습니다."
 
@@ -1458,11 +1895,17 @@ msgstr "공유 목록을 가져올 수 없습니다."
 msgid "Unable to retrieve share network details."
 msgstr "공유 네트워크 상세정보를 가져올 수 없습니다."
 
+msgid "Unable to retrieve share network subnets."
+msgstr "공유 네트워크 서브넷을 찾을 수 없습니다."
+
 msgid "Unable to retrieve share network."
 msgstr "공유네트워크를 가져올 수 없습니다."
 
 msgid "Unable to retrieve share networks"
 msgstr "공유 네트워크를 가져올 수 없습니다"
+
+msgid "Unable to retrieve share quotas."
+msgstr "공유 할당량을 찾을 수 없습니다."
 
 msgid "Unable to retrieve share replicas."
 msgstr "공유 레플리카를 가져올 수 없습니다."
@@ -1488,6 +1931,9 @@ msgstr "공유 스냅샷 목록을 찾을 수 없습니다."
 msgid "Unable to retrieve share snapshots."
 msgstr "공유 스냅샷을 찾지 못했습니다."
 
+msgid "Unable to retrieve share type."
+msgstr "공유 유형을 찾을 수 없습니다."
+
 msgid "Unable to retrieve share types."
 msgstr "공유 유형을 가져올 수 없습니다."
 
@@ -1499,6 +1945,15 @@ msgstr "스냅샷 상세정보를 찾을 수 없습니다."
 
 msgid "Unable to retrieve snapshot."
 msgstr "스냅샷을 찾을 수 없습니다."
+
+msgid "Unable to retrieve the export location."
+msgstr "내보내기 위치를 찾을 수 없습니다."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "공유 네트워크 서브넷을 찾을 수 없습니다."
+
+msgid "Unable to retrieve user message detail."
+msgstr "사용자 메시지 세부 정보를 찾을 수 없습니다."
 
 msgid "Unable to retrieve volume details."
 msgstr "볼륨 세부 사항을 가져올 수 없습니다."
@@ -1523,6 +1978,21 @@ msgstr "공유 유형 \"%s\" 에 대한 액세스를 업데이트할 수 없습�
 
 msgid "Unable to update default quotas."
 msgstr "기본 할당량을 업데이트할 수 없습니다."
+
+msgid "Unable to update export location metadata."
+msgstr "내보내기 위치 메타데이터를 업데이트할 수 없습니다."
+
+msgid "Unable to update group specs for share group type."
+msgstr "공유 그룹 유형의 그룹 스펙을 업데이트할 수 없습니다."
+
+msgid "Unable to update lock reason."
+msgstr "잠금 사유를 업데이트할 수 없습니다."
+
+msgid "Unable to update network subnet metadata."
+msgstr "네트워크 서브넷 메타데이터를 업데이트할 수 없습니다."
+
+msgid "Unable to update rule metadata."
+msgstr "규칙 메타데이터를 업데이트할 수 없습니다."
 
 msgid "Unable to update security service."
 msgstr "보안 서비스를 업데이트 할 수 없습니다."
@@ -1555,8 +2025,14 @@ msgstr "공유 유형을 업데이트할 수 없습니다."
 msgid "Unable to update share."
 msgstr "공유를 업데이트할 수 없습니다."
 
+msgid "Unable to update snapshot metadata."
+msgstr "스냅샷 메타데이터를 업데이트할 수 없습니다."
+
 msgid "Unknown"
 msgstr "알 수 없음"
+
+msgid "Unknown Share"
+msgstr "알 수 없는 공유"
 
 msgid "Unmanage"
 msgstr "관리 해제"
@@ -1592,11 +2068,17 @@ msgstr "공유 유형 업데이트"
 msgid "Update share network"
 msgstr "공유 네트워크 업데이트"
 
+msgid "Update the reason why this resource is locked."
+msgstr "이 리소스가 잠긴 사유를 업데이트합니다."
+
 msgid "Updated"
 msgstr "업데이트됨"
 
 msgid "Updated At"
 msgstr "업데이트"
+
+msgid "Updated At:"
+msgstr "업데이트:"
 
 #, python-format
 msgid "Updated access for share group type \"%s\"."
@@ -1613,6 +2095,9 @@ msgstr "공유 네트워크 \"%s\" 업데이트됨."
 #, python-format
 msgid "Updating share \"%s\""
 msgstr "공유 \"%s\" 업데이트 중"
+
+msgid "Updating share access rule metadata"
+msgstr "공유 접속 규칙 메타데이터 업데이트 중"
 
 #, python-format
 msgid "Updating share group \"%s\""
@@ -1643,11 +2128,41 @@ msgstr "소스로 스냅샷 사용"
 msgid "User"
 msgstr "사용자"
 
+msgid "User Message"
+msgstr "사용자 메시지"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "사용자 메시지 세부 정보: %(message_id)s"
+
+msgid "User Messages"
+msgstr "사용자 메시지"
+
+msgid "User Messages Detail"
+msgstr "사용자 메시지 세부 정보"
+
+msgid "User Messages Details"
+msgstr "사용자 메시지 세부 정보"
+
+msgid "User Messages Overview"
+msgstr "사용자 메시지 개요"
+
 msgid "Visibility"
 msgstr "가시성"
 
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"공유의 관리를 해제하면 OpenStack에서 더 이상 공유를 볼 수 없습니다. 공유가 삭제되지는 않습니다. <br> <br> "
+"<tt>'openstack share abandon'</tt> 명령과 같습니다."
+
 msgid "Writable"
 msgstr "쓰기가능"
+
+msgid "You can update the reason for this resource lock."
+msgstr "이 리소스 잠금의 사유를 업데이트할 수 있습니다."
 
 msgid "as Active?"
 msgstr "활성화로?"

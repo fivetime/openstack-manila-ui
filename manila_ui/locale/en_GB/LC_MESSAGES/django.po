@@ -234,6 +234,13 @@ msgstr "Confirm Password"
 msgid "Confirm Unmanage Share"
 msgstr "Confirm Unmanage Share"
 
+msgid "Consistent snapshots are supported"
+msgstr "Consistent snapshots are supported"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+
 msgid "Create"
 msgstr "Create"
 
@@ -993,6 +1000,14 @@ msgstr "Placeholder for description of share group type access managing form."
 msgid "Placeholder for description of share type access managing form."
 msgstr "Placeholder for description of share type access managing form."
 
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+
 msgid "Preferred"
 msgstr "Preferred"
 
@@ -1004,6 +1019,9 @@ msgstr "Preserve Metadata"
 
 msgid "Preserve Snapshots"
 msgstr "Preserve Snapshots"
+
+msgid "Private"
+msgstr "Private"
 
 msgid "Project"
 msgstr "Project"
@@ -1077,6 +1095,14 @@ msgstr "Reset state"
 
 msgid "Reset status"
 msgstr "Reset status"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "Reset status of <b>'%(name)s'</b> share group snapshot."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Reset status of <b>'%(name)s'</b> share group."
 
 #, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."

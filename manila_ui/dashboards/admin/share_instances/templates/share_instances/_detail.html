@@ -12,14 +12,14 @@
     {% if share_instance.export_locations %}
     {% for el in share_instance.export_locations %}
       <dd><p>
-        <div><b>Path:</b>
+        <div><b>{% trans "Path:" %}</b>
             <input type="text" readonly="true"
                    value="{{ el.path }}" size="{{ share_instance.el_size }}"
                    onClick="this.setSelectionRange(0, this.value.length)">
         </div>
-        <div><b>Preferred:</b> {{ el.preferred }}</div>
+        <div><b>{% trans "Preferred:" %}</b> {{ el.preferred }}</div>
         {% if el.is_admin_only == True or el.is_admin_only == False %}
-        <div><b>Is admin only:</b> {{ el.is_admin_only }}</div>
+        <div><b>{% trans "Is admin only:" %}</b> {{ el.is_admin_only }}</div>
         {% endif %}
       </p></dd>
     {% endfor %}

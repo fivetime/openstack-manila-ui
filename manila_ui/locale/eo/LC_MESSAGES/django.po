@@ -1,0 +1,2245 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Esperanto\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"\"Mastrumi\" ekzistantan kunhavaĵon de Manila-gastiganto. Tio videbligos la "
+"kunhavaĵon en OpenStack. <br> <br> Tio egalas al la komando <tt>'openstack "
+"share adopt'</tt>."
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "%(used)s el %(quota)s GiB uzataj"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "%(used)s el %(quota)s uzataj"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "(Kvoto transpasita)"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "Alira ŝlosilo"
+
+msgid "Access Key:"
+msgstr "Alira ŝlosilo:"
+
+msgid "Access Level"
+msgstr "Alira nivelo"
+
+msgid "Access Level:"
+msgstr "Alira nivelo:"
+
+msgid "Access Rules"
+msgstr "Aliraj reguloj"
+
+msgid "Access To"
+msgstr "Aliro por"
+
+msgid "Access Type"
+msgstr "Alira tipo"
+
+msgid "Access to"
+msgstr "Aliro por"
+
+msgid "Access to:"
+msgstr "Aliro por:"
+
+msgid "Action"
+msgstr "Ago"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "Aktiva"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "Aktiva"
+
+msgid "Add"
+msgstr "Aldoni"
+
+msgid "Add Rule"
+msgstr "Aldoni Regulon"
+
+msgid "Add Security Service"
+msgstr "Aldoni sekurecan servon"
+
+msgid "Add Share Snapshot Rule"
+msgstr "Aldoni regulon de savkopio de kunhavaĵo"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Aldonu politikan regulon al la kunhavaĵo: la regulo 'ip' reprezentas IPv4- aŭ"
+" IPv6-adreson, la regulo 'user' uzantnomon aŭ uzantgrupon, kaj la regulo "
+"'cephx' aŭtentikigan ID de Ceph."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Aldonu politikan regulon al la savkopio: la regulo 'ip' reprezentas IP-"
+"adreson, la regulo 'user' uzantnomon aŭ uzantgrupon, la regulo 'cephx' "
+"aŭtentikigan ID de Ceph, kaj la regulo 'cert' atestilon."
+
+msgid "Add rule"
+msgstr "Aldoni Regulon"
+
+msgid "Add security services to share network."
+msgstr "Aldoni sekurecajn servojn al la reto de kunhavaĵoj."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Ĉiuj paroj key=value en la eniga kampo estos agorditaj kiel metadatumoj."
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr "Ĉiuj ŝlosiloj kaj valoroj devas havi longon inter 1 kaj 255."
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr ""
+"Ĉiuj paroj en la maldekstra kampo estas agorditaj por ĉi tiuj metadatumoj."
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr ""
+"Ĉiuj paroj en la maldekstra kampo estas agorditaj por ĉi tiu tipo de "
+"kunhavaĵa grupo."
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr ""
+"Ĉiuj paroj en la maldekstra kampo estas agorditaj por ĉi tiu tipo de "
+"kunhavaĵo."
+
+msgid "Allow project access to share group type."
+msgstr "Permesi al projektoj aliron al la tipo de kunhavaĵa grupo."
+
+msgid "Allow project access to share type."
+msgstr "Permesi al projektoj aliron al la tipo de kunhavaĵo."
+
+msgid "At least one security service must be specified."
+msgstr "Necesas indiki almenaŭ unu sekurecan servon."
+
+msgid "At least one share type must be specified."
+msgstr "Necesas indiki almenaŭ unu tipon de kunhavaĵo."
+
+msgid "Availability Zone"
+msgstr "Disponebla  Zono"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "Disponebla"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "Disponebla"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "Disponebla"
+
+msgid "Available networks"
+msgstr "Disponeblaj retoj"
+
+msgid "Available projects"
+msgstr "Disponeblaj projektoj"
+
+msgid "Available security services"
+msgstr "Disponeblaj sekurecaj servoj"
+
+msgid "Cancel"
+msgstr "Malfaru"
+
+msgid "Cancel Migration"
+msgstr "Nuligi migradon"
+
+msgid "Cancel migration"
+msgstr "Nuligi migradon"
+
+msgid "Cancel migration of a Share"
+msgstr "Nuligi migradon de kunhavaĵo"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Nuligi la migradon de migranta kunhavaĵo. <br> <br> Tio egalas al la komando "
+"<tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr "Neeblas regrandigi al %(new)i GiB. Nur %(avail)i GiB disponeblas."
+
+msgid "Capabilities"
+msgstr "Kapabloj"
+
+msgid "Choose a snapshot"
+msgstr "Elektu savkopion"
+
+msgid "Complete Migration"
+msgstr "Kompletigi migradon"
+
+msgid "Complete migration"
+msgstr "Kompletigi migradon"
+
+msgid "Complete migration of a Share"
+msgstr "Kompletigi migradon de kunhavaĵo"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Kompletigi la migradon de migranta kunhavaĵo al alia Manila-gastiganto. Ĉi "
+"tiu operacio verŝajne kaŭzos interrompon. <br> <br> Tio egalas al la komando "
+"<tt>'openstack share migration complete'</tt>."
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "Konfirmi nuligon de migrado de kunhavaĵo"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "Konfirmi kompletigon de migrado de kunhavaĵo"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr "Konfirmi ricevon de progreso de migrado de kunhavaĵo"
+
+msgid "Confirm Password"
+msgstr "Konfirmu Pasvorton"
+
+msgid "Confirm Unmanage Share"
+msgstr "Konfirmi malmastrumadon de kunhavaĵo"
+
+msgid "Consistent snapshots are supported"
+msgstr "Koheraj savkopioj estas subtenataj"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Koheraj savkopioj estas subtenataj je la stokeja nivelo <b>%(level)s</b>"
+
+msgid "Create"
+msgstr "Kreu"
+
+msgid "Create Group Share Type"
+msgstr "Krei tipon de kunhavaĵa grupo"
+
+msgid "Create Replica"
+msgstr "Krei replikon"
+
+msgid "Create Security Service"
+msgstr "Krei sekurecan servon"
+
+msgid "Create Share"
+msgstr "Krei kunhavaĵon"
+
+msgid "Create Share Group"
+msgstr "Krei kunhavaĵan grupon"
+
+msgid "Create Share Group Snapshot"
+msgstr "Krei savkopion de kunhavaĵa grupo"
+
+msgid "Create Share Group Type"
+msgstr "Krei tipon de kunhavaĵa grupo"
+
+msgid "Create Share Network"
+msgstr "Krei reton de kunhavaĵoj"
+
+msgid "Create Share Network Subnet"
+msgstr "Krei subreton de reto de kunhavaĵoj"
+
+msgid "Create Share Replica"
+msgstr "Krei replikon de kunhavaĵo"
+
+msgid "Create Share Snapshot"
+msgstr "Krei savkopion de kunhavaĵo"
+
+msgid "Create Share Type"
+msgstr "Krei tipon de kunhavaĵo"
+
+msgid "Create Subnet"
+msgstr "Kreu Subreton"
+
+msgid "Create a Share"
+msgstr "Krei kunhavaĵon"
+
+msgid "Create share replica in specific availability zone."
+msgstr "Krei replikon de kunhavaĵo en specifa disponebla zono."
+
+msgid "Created"
+msgstr "Kreita"
+
+msgid "Created At"
+msgstr "Kreita Je"
+
+msgid "Created At:"
+msgstr "Kreita Je:"
+
+msgid "Created at"
+msgstr "Kreita Je"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Kreis la reton de kunhavaĵoj \"%s\"."
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "Kreata"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "Kreata"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "Kreata"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "Kreata"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "Kreas replikon de la kunhavaĵo \"%s\"."
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "Kreas regulon por \"%s\""
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "Kreas la kunhavaĵon \"%s\""
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "Kreas la kunhavaĵan grupon \"%s\""
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "Kreas la savkopion de kunhavaĵa grupo \"%s\"."
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "Kreas la savkopion de kunhavaĵo \"%s\"."
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "Kreas regulon de savkopio por \"%s\""
+
+msgid "Current Size (GiB)"
+msgstr "Nuntempa Grando (GiB)"
+
+msgid "DNS IP"
+msgstr "IP de DNS"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Forigi ŝloson"
+msgstr[1] "Forigi ŝlosojn"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "Forigi replikon"
+msgstr[1] "Forigi replikojn"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "Forigi regulon"
+msgstr[1] "Forigi regulojn"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "Forigi sekurecan servon"
+msgstr[1] "Forigi sekurecajn servojn"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "Forigi kunhavaĵon"
+msgstr[1] "Forigi kunhavaĵojn"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "Forigi kunhavaĵan grupon"
+msgstr[1] "Forigi kunhavaĵajn grupojn"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "Forigi savkopion de kunhavaĵa grupo"
+msgstr[1] "Forigi savkopiojn de kunhavaĵaj grupoj"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "Forigi tipon de kunhavaĵa grupo"
+msgstr[1] "Forigi tipojn de kunhavaĵa grupo"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "Forigi reton de kunhavaĵoj"
+msgstr[1] "Forigi retojn de kunhavaĵoj"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "Forigi servilon de kunhavaĵoj"
+msgstr[1] "Forigi servilojn de kunhavaĵoj"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "Forigi savkopion de kunhavaĵo"
+msgstr[1] "Forigi savkopiojn de kunhavaĵoj"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "Forigi regulon de savkopio de kunhavaĵo"
+msgstr[1] "Forigi regulojn de savkopio de kunhavaĵo"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "Forigi tipon de kunhavaĵo"
+msgstr[1] "Forigi tipojn de kunhavaĵo"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "Forigi savkopion"
+msgstr[1] "Forigi savkopiojn"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Forigi uzantan mesaĝon"
+msgstr[1] "Forigi uzantajn mesaĝojn"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Forigis ŝloson"
+msgstr[1] "Forigis ŝlosojn"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "Forigis replikon"
+msgstr[1] "Forigis replikojn"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "Forigis regulon"
+msgstr[1] "Forigis regulojn"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "Forigis sekurecan servon"
+msgstr[1] "Forigis sekurecajn servojn"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "Forigis kunhavaĵon"
+msgstr[1] "Forigis kunhavaĵojn"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "Forigis kunhavaĵan grupon"
+msgstr[1] "Forigis kunhavaĵajn grupojn"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "Forigis savkopion de kunhavaĵa grupo"
+msgstr[1] "Forigis savkopiojn de kunhavaĵaj grupoj"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "Forigis tipon de kunhavaĵa grupo"
+msgstr[1] "Forigis tipojn de kunhavaĵa grupo"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "Forigis reton de kunhavaĵoj"
+msgstr[1] "Forigis retojn de kunhavaĵoj"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "Forigis servilon de kunhavaĵoj"
+msgstr[1] "Forigis servilojn de kunhavaĵoj"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "Forigis savkopion de kunhavaĵo"
+msgstr[1] "Forigis savkopiojn de kunhavaĵoj"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "Forigis regulon de savkopio de kunhavaĵo"
+msgstr[1] "Forigis regulojn de savkopio de kunhavaĵo"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "Forigis tipon de kunhavaĵo"
+msgstr[1] "Forigis tipojn de kunhavaĵo"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "Forigis savkopion"
+msgstr[1] "Forigis savkopiojn"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Forigis uzantan mesaĝon"
+msgstr[1] "Forigis uzantajn mesaĝojn"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "Forigata"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "Forigata"
+
+msgid "Description"
+msgstr "Priskribo"
+
+msgid "Description:"
+msgstr "Priskribo:"
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "Cela gastiganto kaj provizejo al kiuj la kunhavaĵo estos migrigita."
+
+msgid "Domain"
+msgstr "Domajno"
+
+msgid "Driver handles share servers"
+msgstr "Pelilo traktas servilojn de kunhavaĵoj"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr "Opcioj de pelilo ('volume_id' por la pelilo Generic, ktp.)"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "Duoblaj ŝlosiloj: '%s'."
+
+msgid "Edit"
+msgstr "Redakti"
+
+msgid "Edit Export Location Metadata"
+msgstr "Redakti metadatumojn de eksporta loko"
+
+msgid "Edit Lock"
+msgstr "Redakti ŝloson"
+
+msgid "Edit Lock Reason"
+msgstr "Redakti kialon de ŝloso"
+
+msgid "Edit Metadata"
+msgstr "Redakti metadatumojn"
+
+msgid "Edit Rule Metadata"
+msgstr "Redakti metadatumojn de regulo"
+
+msgid "Edit Security Service"
+msgstr "Redakti sekurecan servon"
+
+msgid "Edit Share"
+msgstr "Redakti kunhavaĵon"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Redakti metadatumojn de eksporta loko de kunhavaĵo"
+
+msgid "Edit Share Metadata"
+msgstr "Redakti metadatumojn de kunhavaĵo"
+
+msgid "Edit Share Network"
+msgstr "Redakti reton de kunhavaĵoj"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Redakti metadatumojn de subreto de reto de kunhavaĵoj"
+
+msgid "Edit Share Snapshot"
+msgstr "Redakti savkopion de kunhavaĵo"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Redakti metadatumojn de savkopio de kunhavaĵo"
+
+msgid "Edit Share network"
+msgstr "Redakti reton de kunhavaĵoj"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr ""
+"Devigas migrigi la savkopiojn de la kunhavaĵo al la celo. Se agordita al "
+"True, gastigant-helpata migrado ne estos provata."
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr ""
+"Devigas ke la migrado estu seninterrompa. Se agordita al True, gastigant-"
+"helpata migrado ne estos provata."
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Devigas ke la kunhavaĵo restu skribebla dum la enhavo estas movata. Se "
+"agordita al True, gastigant-helpata migrado ne estos provata."
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Devigas konservi ĉiujn dosierajn metadatumojn dum movado de la enhavo. Se "
+"agordita al True, gastigant-helpata migrado ne estos provata."
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr ""
+"Devigas la uzon de la gastigant-helpata migrado, kiu preterpasas optimumigojn"
+" de la pelilo."
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "Eraro"
+
+msgid "Expected only pairs of key=value."
+msgstr "Permesataj estas nur paroj ŝlosilo=valoro."
+
+msgid "Expires at"
+msgstr "Eksvalidiĝas je"
+
+msgid "Export Locations"
+msgstr "Eksportaj lokoj"
+
+msgid "Export location"
+msgstr "Eksporta loko"
+
+msgid "Export location metadata updated."
+msgstr "Metadatumoj de eksporta loko ĝisdatigitaj."
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr ""
+"Eksporta loko de la kunhavaĵo. Ekzemplo por NFS: 1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "Eksportaj lokoj"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "Eraro de pligrandigo"
+
+msgid "Extra Spec"
+msgstr "Kroma specifo"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr ""
+"La kroma specifo 'driver_handles_share_servers' estas deviga kaj havu bulean "
+"valoron."
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr ""
+"La kroma specifo 'driver_handles_share_servers' estas deviga kaj havu bulean "
+"valoron."
+
+msgid "Extra specs"
+msgstr "Kromaj specifoj"
+
+msgid "Force Host Assisted Migration"
+msgstr "Devigi gastigant-helpatan migradon"
+
+msgid "From here you can modify name and description of a security service."
+msgstr "Ĉi tie vi povas modifi la nomon kaj priskribon de sekureca servo."
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr ""
+"Ĉi tie vi povas modifi la nomon kaj priskribon de savkopio de kunhavaĵa "
+"grupo."
+
+msgid "From here you can modify name and description of a share network."
+msgstr "Ĉi tie vi povas modifi la nomon kaj priskribon de reto de kunhavaĵoj."
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr "Ĉi tie vi povas modifi la nomon kaj priskribon de savkopio."
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr ""
+"Ĉi tie vi povas modifi la nomon, priskribon kaj videblecon de kunhavaĵa "
+"grupo."
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr ""
+"Ĉi tie vi povas modifi la nomon, priskribon kaj videblecon de kunhavaĵo."
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Ĉi tie vi povas modifi la nomon, priskribon, kromajn specifojn kaj videblecon"
+" de tipo de kunhavaĵo."
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "Ĉi tie vi povas reporti la kunhavaĵon al ĝia plej nova savkopio."
+
+msgid "From here you can update share network info. "
+msgstr "Ĉi tie vi povas ĝisdatigi informojn pri la reto de kunhavaĵoj."
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr ""
+"Ĉi tie vi povas ĝisdatigi la defaŭltajn kvotojn de kunhavaĵoj (maksimumajn "
+"limojn)."
+
+msgid "Get Migration Progress"
+msgstr "Ricevi progreson de migrado"
+
+msgid "Get migration progress"
+msgstr "Ricevi progreson de migrado"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr ""
+"Malĝusta valoro por la kampo 'driver_options'. Permesataj estas nur paroj "
+"ŝlosilo=valoro."
+
+msgid "Group specs"
+msgstr "Specifoj de grupo"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "Ĉi tie eblas modifi la kromajn specifojn de la tipo de kunhavaĵo."
+
+msgid "Here can be modified group specs for share group type."
+msgstr ""
+"Ĉi tie eblas modifi la grupajn specifojn de la tipo de kunhavaĵa grupo."
+
+msgid "Host"
+msgstr "Gastiganto"
+
+msgid "Host of share"
+msgstr "Gastiganto de kunhavaĵo"
+
+msgid "Host to migrate share"
+msgstr "Gastiganto al kiu migrigi la kunhavaĵon"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr ""
+"Gastiganto kie troviĝas la kunhavaĵo, ekzemple: some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr ""
+"Malĝusta valoro por la deviga kroma specifo "
+"'spec_driver_handles_share_servers'. Permesataj valoroj estas %s. Uskleco ne "
+"gravas."
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "Uzata"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "Uzata"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "Neaktiva"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Nevalida formato: ĉiu linio devas enhavi paron 'key=value'. Se vi intencis "
+"forigi ŝlosilon, certigu ke ĝi ekzistas."
+
+msgid "Is admin only"
+msgstr "Nur por administranto"
+
+msgid "Is admin only:"
+msgstr "Nur por administranto:"
+
+msgid "Is default"
+msgstr "Defaŭlta"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "La ŝlosilo '%s' havas malĝustan longon."
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "Ŝlosilo ne povas enhavi spacetojn. Vidu la ĉenon '%s'."
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "Ŝlosiloj ne enhavu spacetojn. Eraro en '%s'."
+
+msgid "Limit"
+msgstr "Limo"
+
+msgid "Lock Reason"
+msgstr "Kialo de ŝloso"
+
+msgid "Lock reason updated successfully."
+msgstr "Kialo de ŝloso sukcese ĝisdatigita."
+
+msgid "Locked Access Rules"
+msgstr "Ŝlositaj aliraj reguloj"
+
+msgid "Locked Shares"
+msgstr "Ŝlositaj kunhavaĵoj"
+
+msgid "Make visible to users from all projects"
+msgstr "Videbligi al uzantoj el ĉiuj projektoj"
+
+msgid "Manage"
+msgstr "Mastrumu"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "Eraro de mastrumado"
+
+msgid "Manage Replicas"
+msgstr "Mastrumi replikojn"
+
+msgid "Manage Rules"
+msgstr "Mastrumi Regulojn"
+
+msgid "Manage Share"
+msgstr "Mastrumi kunhavaĵon"
+
+msgid "Manage Share Group Type Access"
+msgstr "Mastrumi aliron al tipo de kunhavaĵa grupo"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "Mastrumi regulojn de savkopio de kunhavaĵo"
+
+msgid "Manage Share Type Access"
+msgstr "Mastrumi aliron al tipo de kunhavaĵo"
+
+msgid "Message"
+msgstr "Mesaĝo"
+
+msgid "Message Level"
+msgstr "Mesaĝo Nivelo"
+
+msgid "Metadata"
+msgstr "Metadatumo"
+
+msgid "Migrate Share"
+msgstr "Migrigi kunhavaĵon"
+
+msgid "Migrate a Share"
+msgstr "Migrigi kunhavaĵon"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Migrigi ekzistantan kunhavaĵon al alia Manila-gastiganto. Ĉiuj datumoj de la "
+"kunhavaĵo estos movitaj de unu gastiganto al la alia. <br> <br> Tio egalas al"
+" la komando <tt>'openstack share migration start'</tt>."
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "Migranta"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "Celo de migrado"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr "Migrado de la kunhavaĵo %(name)s atingis %(progress)s procentojn."
+
+msgid "Mount snapshot support"
+msgstr "Subteno de muntado de savkopioj"
+
+msgid "Name"
+msgstr "Nomo"
+
+msgid "Name:"
+msgstr "Nomo:"
+
+msgid "Network handling enabled:"
+msgstr "Reta traktado ebligita:"
+
+msgid "Networks"
+msgstr "Retoj"
+
+msgid "Neutron Network"
+msgstr "Neutron-reto"
+
+msgid "Neutron Subnet"
+msgstr "Neutron-subreto"
+
+msgid "New Size (GiB)"
+msgstr "Nova Grando (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "Nova reto de kunhavaĵoj por la migrigita kunhavaĵo"
+
+msgid "New share type to be set in migrating share"
+msgstr "Nova tipo por la migranta kunhavaĵo"
+
+msgid "New size must be different from the existing size"
+msgstr "La nova grando devas malsami de la nuna"
+
+msgid "No projects found."
+msgstr "Neniuj projektoj trovita."
+
+msgid "No projects selected."
+msgstr "Neniuj projektoj elektitaj."
+
+msgid "No security services found."
+msgstr "Neniuj sekurecaj servoj trovitaj."
+
+msgid "No security services selected."
+msgstr "Neniuj sekurecaj servoj elektitaj."
+
+msgid "No source, empty share"
+msgstr "Neniu fonto, malplena kunhavaĵo"
+
+msgid "No source, empty share group"
+msgstr "Neniu fonto, malplena kunhavaĵa grupo"
+
+msgid "Nondisruptive"
+msgstr "Seninterrompa"
+
+msgid "None"
+msgstr "Neniu"
+
+msgid "Number of Share Snapshots"
+msgstr "Nombro de savkopioj de kunhavaĵoj"
+
+msgid "Number of Shares"
+msgstr "Nombro de kunhavaĵoj"
+
+msgid "Obtain Migration Progress"
+msgstr "Ricevi progreson de migrado"
+
+msgid "Obtain migration progress of a Share"
+msgstr "Ricevi progreson de migrado de kunhavaĵo"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Ricevas la progreson de migrado de migranta kunhavaĵo. <br> <br> Tio egalas "
+"al la komando <tt>'openstack share migration show'</tt>."
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "Unu linio - unu ago. Malplenaj ĉenoj estos ignorataj."
+
+msgid "Organizational Unit"
+msgstr "Organiza unuo"
+
+msgid "Overview"
+msgstr "Superrigardo"
+
+msgid "Parent Share"
+msgstr "Patra kunhavaĵo"
+
+msgid "Password"
+msgstr "Pasvorto"
+
+msgid "Passwords do not match."
+msgstr "Pasvortoj ne kongruas."
+
+msgid "Path"
+msgstr "Pado"
+
+msgid "Path:"
+msgstr "Pado:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr ""
+"Priskribo de la formularo por mastrumi aliron al tipoj de kunhavaĵa grupo."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "Priskribo de la formularo por mastrumi aliron al tipoj de kunhavaĵo."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Bonvolu elekti nomon por la nova savkopio, kiu estos kreita el la kunhavaĵa "
+"grupo <b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Preferata"
+
+msgid "Preferred:"
+msgstr "Preferata:"
+
+msgid "Preserve Metadata"
+msgstr "Konservi metadatumojn"
+
+msgid "Preserve Snapshots"
+msgstr "Konservi savkopiojn"
+
+msgid "Private"
+msgstr "Privata"
+
+msgid "Project"
+msgstr "Projekto"
+
+msgid "Project ID"
+msgstr "ID de projekto"
+
+msgid "Projects with access to share group type"
+msgstr "Projektoj kun aliro al la tipo de kunhavaĵa grupo"
+
+msgid "Projects with access to share type"
+msgstr "Projektoj kun aliro al la tipo de kunhavaĵo"
+
+msgid "Protocol"
+msgstr "Protokolo"
+
+msgid "Public"
+msgstr "Publika"
+
+msgid "Quota Name"
+msgstr "Kvota Nomo"
+
+msgid "Replica Details"
+msgstr "Detaloj de repliko"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "Detaloj de repliko: %(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "Stato de replikado"
+
+msgid "Replica state"
+msgstr "Stato de replikado"
+
+msgid "Replicas"
+msgstr "Replikoj"
+
+msgid "Request ID"
+msgstr "Peto ID"
+
+msgid "Reset Replica State"
+msgstr "Restarigi replikadan staton de repliko"
+
+msgid "Reset Replica Status"
+msgstr "Restarigi staton de repliko"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr "Restarigi staton de savkopio de kunhavaĵa grupo"
+
+msgid "Reset Share Group Status"
+msgstr "Restarigi staton de kunhavaĵa grupo"
+
+msgid "Reset Status"
+msgstr "Restarigi staton"
+
+msgid "Reset replica state"
+msgstr "Restarigi replikadan staton de repliko"
+
+msgid "Reset replica status"
+msgstr "Restarigi staton de repliko"
+
+msgid "Reset share replica's state with ID"
+msgstr "Restarigi replikadan staton de la repliko de kunhavaĵo kun ID"
+
+msgid "Reset share replica's status with ID"
+msgstr "Restarigi staton de la repliko de kunhavaĵo kun ID"
+
+msgid "Reset state"
+msgstr "Restarigi replikadan staton"
+
+msgid "Reset status"
+msgstr "Restarigi staton"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr ""
+"Restarigi la staton de la savkopio de kunhavaĵa grupo <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Restarigi la staton de la kunhavaĵa grupo <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restarigas la replikadan staton de la repliko ('%(id)s') de '%(from)s' al "
+"'%(to)s'."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restarigas la staton de la repliko ('%(id)s') de '%(from)s' al '%(to)s'."
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restarigas la staton de la kunhavaĵa grupo ('%(id)s') de '%(from)s' al "
+"'%(to)s'."
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restarigas la staton de la savkopio de kunhavaĵa grupo ('%(id)s') de "
+"'%(from)s' al '%(to)s'."
+
+msgid "Resize"
+msgstr "Regrandigi"
+
+msgid "Resize Share"
+msgstr "Regrandigi kunhavaĵon"
+
+msgid "Resize the size of a share."
+msgstr "Ŝanĝi la grandon de kunhavaĵo."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Regrandigis la kunhavaĵon \"%s\""
+
+msgid "Resource Action"
+msgstr "Ago de rimedo"
+
+msgid "Resource ID"
+msgstr "ID de rimedo"
+
+msgid "Resource Locks"
+msgstr "Rimedaj ŝlosoj"
+
+msgid "Resource Type"
+msgstr "Tipo de rimedo"
+
+msgid "Resync"
+msgstr "Resinkronigi"
+
+msgid "Resync Replica"
+msgstr "Resinkronigi replikon"
+
+msgid "Resync replica"
+msgstr "Resinkronigi replikon"
+
+msgid "Resync share replica with ID"
+msgstr "Resinkronigi la replikon de kunhavaĵo kun ID"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "Resinkronigas la replikon '%s'"
+
+msgid "Revert Share"
+msgstr "Reporti kunhavaĵon"
+
+msgid "Revert Share to a Snapshot"
+msgstr "Reporti kunhavaĵon al savkopio"
+
+msgid "Revert share to a snapshot"
+msgstr "Reporti kunhavaĵon al savkopio"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "Eraro de reporto"
+
+msgid "Rules"
+msgstr "Reguloj"
+
+msgid "Save Changes"
+msgstr "Savu ŝanĝojn"
+
+msgid "Security Service Details"
+msgstr "Detaloj de sekureca servo"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "Detaloj de sekureca servo: %(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "Superrigardo de sekureca servo"
+
+msgid "Security Services"
+msgstr "Sekurecaj servoj"
+
+msgid "Security services within share network"
+msgstr "Sekurecaj servoj en la reto de kunhavaĵoj"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Elektu la parametrojn de la kreota kunhavaĵa grupo."
+
+msgid "Select parameters of share you want to create."
+msgstr "Elektu la parametrojn de la kreota kunhavaĵo."
+
+msgid "Selected Networks"
+msgstr "Elektitaj retoj"
+
+msgid "Selected Projects"
+msgstr "Selektitaj Projektoj"
+
+msgid "Selected projects"
+msgstr "Selektitaj Projektoj"
+
+msgid "Selected security services"
+msgstr "Elektitaj sekurecaj servoj"
+
+msgid "Server"
+msgstr "Servilo"
+
+msgid "Set Replica as Active"
+msgstr "Agordi replikon kiel aktivan"
+
+msgid "Set as Active"
+msgstr "Agordi kiel aktivan"
+
+msgid "Set maximum quotas for the project."
+msgstr "Agordi maksimumajn kvotojn por la projekto."
+
+msgid "Set share replica with ID"
+msgstr "Ĉu agordi la replikon de kunhavaĵo kun ID"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "Agordas la replikon \"%s\" kiel aktivan..."
+
+msgid "Share"
+msgstr "Kunhavaĵo"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr "La kunhavaĵo \"%(s)s\" estas sukcese reportita al la savkopio \"%(ss)s\""
+
+msgid "Share Details"
+msgstr "Detaloj de kunhavaĵo"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "Detaloj de kunhavaĵo: %(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "Detaloj de kunhavaĵo: %(share_name)s"
+
+msgid "Share Group"
+msgstr "Kunhavaĵa grupo"
+
+msgid "Share Group Details"
+msgstr "Detaloj de kunhavaĵa grupo"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "Detaloj de kunhavaĵa grupo: %s"
+
+msgid "Share Group Name"
+msgstr "Nomo de kunhavaĵa grupo"
+
+msgid "Share Group Overview"
+msgstr "Superrigardo de kunhavaĵa grupo"
+
+msgid "Share Group Snapshot"
+msgstr "Savkopio de kunhavaĵa grupo"
+
+msgid "Share Group Snapshot Details"
+msgstr "Detaloj de savkopio de kunhavaĵa grupo"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr "Detaloj de savkopio de kunhavaĵa grupo: %(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "Superrigardo de savkopio de kunhavaĵa grupo"
+
+msgid "Share Group Snapshots"
+msgstr "Savkopioj de kunhavaĵaj grupoj"
+
+msgid "Share Group Type"
+msgstr "Tipo de kunhavaĵa grupo"
+
+msgid "Share Group Type ID:"
+msgstr "ID de tipo de kunhavaĵa grupo:"
+
+msgid "Share Group Type Name:"
+msgstr "Nomo de tipo de kunhavaĵa grupo:"
+
+msgid "Share Group Type Specs:"
+msgstr "Specifoj de tipo de kunhavaĵa grupo:"
+
+msgid "Share Group Types"
+msgstr "Tipoj de kunhavaĵa grupo"
+
+msgid "Share Groups"
+msgstr "Grupoj de kunhavaĵoj"
+
+msgid "Share ID"
+msgstr "ID de kunhavaĵo"
+
+msgid "Share Instance Details"
+msgstr "Detaloj de instanco de kunhavaĵo"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "Detaloj de instanco de kunhavaĵo: %s"
+
+msgid "Share Instance Overview"
+msgstr "Superrigardo de instanco de kunhavaĵo"
+
+msgid "Share Instances"
+msgstr "Instancoj de kunhavaĵo"
+
+msgid "Share Limits"
+msgstr "Limoj de kunhavaĵoj"
+
+msgid "Share Name"
+msgstr "Nomo de kunhavaĵo"
+
+msgid "Share Network"
+msgstr "Reto de kunhavaĵoj"
+
+msgid "Share Network Details"
+msgstr "Detaloj de reto de kunhavaĵoj"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "Detaloj de reto de kunhavaĵoj: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "ID de reto de kunhavaĵoj"
+
+msgid "Share Network Info"
+msgstr "Informoj pri reto de kunhavaĵoj"
+
+msgid "Share Network Overview"
+msgstr "Superrigardo de reto de kunhavaĵoj"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadatumoj de la subreto de la reto de kunhavaĵoj ĝisdatigitaj."
+
+msgid "Share Networks"
+msgstr "Retoj de kunhavaĵoj"
+
+msgid "Share Overview"
+msgstr "Superrigardo de kunhavaĵo"
+
+msgid "Share Protocol"
+msgstr "Protokolo de kunhavaĵo"
+
+msgid "Share Quotas"
+msgstr "Kvotoj de kunhavaĵoj"
+
+msgid "Share Replica ID"
+msgstr "ID de repliko de kunhavaĵo"
+
+msgid "Share Replica ID:"
+msgstr "ID de repliko de kunhavaĵo:"
+
+msgid "Share Replica Overview"
+msgstr "Superrigardo de repliko de kunhavaĵo"
+
+msgid "Share Replicas"
+msgstr "Replikoj de kunhavaĵo"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "Replikoj de kunhavaĵo: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "Reguloj de kunhavaĵo"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "Reguloj de kunhavaĵo: %(share_display_name)s"
+
+msgid "Share Server"
+msgstr "Servilo de kunhavaĵoj"
+
+msgid "Share Server Details"
+msgstr "Detaloj de servilo de kunhavaĵoj"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "Detaloj de servilo de kunhavaĵoj: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "ID de servilo de kunhavaĵoj"
+
+msgid "Share Server Overview"
+msgstr "Superrigardo de servilo de kunhavaĵoj"
+
+msgid "Share Servers"
+msgstr "Serviloj de kunhavaĵoj"
+
+msgid "Share Snapshot Details"
+msgstr "Detaloj de savkopio de kunhavaĵo"
+
+msgid "Share Snapshot Name"
+msgstr "Nomo de savkopio de kunhavaĵo"
+
+msgid "Share Snapshot Overview"
+msgstr "Superrigardo de savkopio de kunhavaĵo"
+
+msgid "Share Snapshot Rules"
+msgstr "Reguloj de savkopio de kunhavaĵo"
+
+msgid "Share Snapshot gigabytes"
+msgstr "Gigabajtoj de savkopioj de kunhavaĵoj"
+
+msgid "Share Snapshots"
+msgstr "Savkopioj de kunhavaĵoj"
+
+msgid "Share Snapshots Storage"
+msgstr "Stokejo de savkopioj de kunhavaĵoj"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Savkopioj de kunhavaĵoj estas uzataj por konservi ŝanĝojn de kunhavaĵoj kaj "
+"por krei kunhavaĵojn."
+
+msgid "Share Source"
+msgstr "Fonto de kunhavaĵo"
+
+msgid "Share Storage"
+msgstr "Stokejo de kunhavaĵoj"
+
+msgid "Share Type"
+msgstr "Tipo de kunhavaĵo"
+
+msgid "Share Type Name:"
+msgstr "Nomo de tipo de kunhavaĵo:"
+
+msgid "Share Type Visibility:"
+msgstr "Videbleco de tipo de kunhavaĵo:"
+
+msgid "Share Types"
+msgstr "Tipoj de kunhavaĵo"
+
+msgid "Share Types (multiple available)"
+msgstr "Tipoj de kunhavaĵo (pluraj disponeblaj)"
+
+msgid "Share Types (one available)"
+msgstr "Tipoj de kunhavaĵo (unu disponebla)"
+
+msgid "Share gigabytes"
+msgstr "Gigabajtoj de kunhavaĵoj"
+
+msgid "Share name to be assigned"
+msgstr "Nomo asignota al la kunhavaĵo"
+
+msgid "Share network"
+msgstr "Reto de kunhavaĵoj"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Retoj de kunhavaĵoj enhavas retajn datumojn uzotajn por krei la servan "
+"instancon, kiu gastigos la kunhavaĵojn."
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "La repliko de kunhavaĵo %s estas forigita."
+
+msgid "Share server"
+msgstr "Servilo de kunhavaĵoj"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr ""
+"La grando de la kunhavaĵo devas esti egala al aŭ pli granda ol tiu de la "
+"savkopio (%sGiB)"
+
+msgid "Share snapshot gigabytes"
+msgstr "Gigabajtoj de savkopioj de kunhavaĵoj"
+
+msgid "Share snapshots"
+msgstr "Savkopioj de kunhavaĵoj"
+
+msgid "Share type"
+msgstr "Tipo de kunhavaĵo"
+
+msgid "Share types"
+msgstr "Tipoj de kunhavaĵo"
+
+msgid "Shares"
+msgstr "Kunhavaĵoj"
+
+msgid "Shares on this server"
+msgstr "Kunhavaĵoj en ĉi tiu servilo"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Eraro de malgrandigo"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "Grando"
+
+msgid "Size (GiB)"
+msgstr "Grando (GiB)"
+
+msgid "Snapshot"
+msgstr "Savkopio"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "Detaloj de savkopio: %(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "ID de savkopio"
+
+msgid "Snapshot Overview"
+msgstr "Superrigardo de savkopio"
+
+msgid "Snapshot Replica ID:"
+msgstr "ID de repliko de savkopio:"
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "Reguloj de savkopio: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadatumoj de savkopio ĝisdatigitaj."
+
+msgid "Source"
+msgstr "Fonto"
+
+msgid "Source Share Group"
+msgstr "Fonta kunhavaĵa grupo"
+
+msgid "Source Share Group Snapshot"
+msgstr "Fonta savkopio de kunhavaĵa grupo"
+
+msgid "Source Type"
+msgstr "Tipo de fonto"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Indiku disponeblan zonon aŭ ekzistantan subreton. Se neniuj detaloj estas "
+"indikitaj, defaŭlta subreto sen disponebla zono estos aŭtomate "
+"kreita.<br><br><b>Metadatumoj:</b> nedevigaj ŝlosiloj kaj valoroj de "
+"metadatumoj apartigitaj per '=', po unu en linio. Ekzemple, key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr ""
+"Indiku la novan reton por la kunhavaĵo. Ne indiku ĉi tiun parametron se la "
+"migranta kunhavaĵo restu en sia nuna reto."
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr ""
+"Indiku la novan tipon por la kunhavaĵo. Ne indiku ĉi tiun parametron se la "
+"migranta kunhavaĵo konservu sian nunan tipon."
+
+msgid "Specs"
+msgstr "Specifoj"
+
+msgid "Start migration"
+msgstr "Komenci migradon"
+
+msgid "Status"
+msgstr "Statuso"
+
+msgid "Status:"
+msgstr "Statuso:"
+
+msgid "Submit"
+msgstr "Sendu"
+
+msgid "Subnet"
+msgstr "Subreto"
+
+msgid "Subnets"
+msgstr "Subretoj"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "Sukcese kreis sekurecan servon: %s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "Sukcese kreis tipon de kunhavaĵa grupo: %s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Sukcese kreis subreton por la reto de kunhavaĵoj: %s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "Sukcese kreis reton de kunhavaĵoj: %s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "Sukcese kreis tipon de kunhavaĵo: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "Sukcese sendis la peton nuligi la migradon de la kunhavaĵo: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "Sukcese sendis la peton kompletigi la migradon de la kunhavaĵo: %s."
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr "Sukcese sendis la peton mastrumi la kunhavaĵon: %s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr "Sukcese sendis la peton migrigi la kunhavaĵon: %s."
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr "Sukcese sendis la peton malmastrumi la kunhavaĵon: %s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr ""
+"Sukcese ĝisdatigis la grupajn specifojn de la tipo de kunhavaĵa grupo '%s'."
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "Sukcese ĝisdatigis la sekurecan servon \"%s\""
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Sukcese ĝisdatigis la tipon de kunhavaĵo '%s'."
+
+msgid "Task state"
+msgstr "Stato de tasko"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "La operacio eltempiĝis dum regrandigo. Bonvolu provi denove."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"Internaĵaj peliloj povas uzi la sekurecan servon por agordi klientojn, por "
+"pli sekura uzo de la kunhavaĵo."
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr ""
+"La tipo de kunhavaĵa grupo difinas la trajtojn de internaĵo de kunhavaĵaj "
+"grupoj."
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr ""
+"La grando de la kunhavaĵo ne povas esti malpli ol tiu de la savkopio (%sGiB)"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "La tipo de kunhavaĵo difinas la trajtojn de internaĵo de kunhavaĵoj."
+
+msgid "To add extra specs use:"
+msgstr "Por aldoni kromajn specifojn uzu:"
+
+msgid "To add extra-specs use:"
+msgstr "Por aldoni kromajn specifojn uzu:"
+
+msgid "To add group specs use:"
+msgstr "Por aldoni grupajn specifojn uzu:"
+
+msgid "To add group-specs use:"
+msgstr "Por aldoni grupajn specifojn uzu:"
+
+msgid "To add metadata use:"
+msgstr "Por aldoni metadatumojn uzu:"
+
+msgid "To unset extra specs use:"
+msgstr "Por malagordi kromajn specifojn uzu:"
+
+msgid "To unset group specs use:"
+msgstr "Por malagordi grupajn specifojn uzu:"
+
+msgid "To unset metadata use:"
+msgstr "Por malagordi metadatumojn uzu:"
+
+msgid "Total Gibibytes"
+msgstr "Entute gibibajtoj"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Unable to add rule."
+msgstr "Neeblas aldoni la regulon."
+
+msgid "Unable to add snapshot rule."
+msgstr "Neeblas aldoni la regulon de savkopio."
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr "Nun neeblas nuligi la migradon de la kunhavaĵo %s."
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "Neeblas kompletigi la migradon de la kunhavaĵo %s."
+
+msgid "Unable to create security service."
+msgstr "Neeblas krei la sekurecan servon."
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Neeblas krei la kunhavaĵon %s."
+
+msgid "Unable to create share group snapshot."
+msgstr "Neeblas krei la savkopion de kunhavaĵa grupo."
+
+msgid "Unable to create share group type."
+msgstr "Neeblas krei la tipon de kunhavaĵa grupo."
+
+msgid "Unable to create share group."
+msgstr "Neeblas krei la kunhavaĵan grupon."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Neeblas krei la reton de kunhavaĵoj \"%s\"."
+
+msgid "Unable to create share network subnet."
+msgstr "Neeblas krei la subreton de la reto de kunhavaĵoj."
+
+msgid "Unable to create share network."
+msgstr "Neeblas krei la reton de kunhavaĵoj."
+
+msgid "Unable to create share replica."
+msgstr "Neeblas krei la replikon de la kunhavaĵo."
+
+msgid "Unable to create share snapshot."
+msgstr "Neeblas krei la savkopion de kunhavaĵo."
+
+msgid "Unable to create share type."
+msgstr "Neeblas krei la tipon de kunhavaĵo."
+
+msgid "Unable to create share."
+msgstr "Neeblas krei la kunhavaĵon."
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Neeblas forigi la mesaĝon \"%s\""
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "Neeblas forigi la replikon \"%s\"."
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "Neeblas forigi la regulon \"%s\"."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Neeblas forigi la kunhavaĵon \"%s\"."
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr ""
+"Neeblas forigi la savkopion de kunhavaĵa grupo \"%s\". Unu aŭ pli da "
+"kunhavaĵaj grupoj dependas de ĝi."
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr ""
+"Neeblas forigi la savkopion \"%s\". Unu aŭ pli da kunhavaĵoj dependas de ĝi."
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "Neeblas forigi la regulon de savkopio \"%s\"."
+
+msgid "Unable to get information about share group type access."
+msgstr "Neeblas ricevi informojn pri la aliro al la tipo de kunhavaĵa grupo."
+
+msgid "Unable to get information about share type access."
+msgstr "Neeblas ricevi informojn pri la aliro al la tipo de kunhavaĵo."
+
+msgid "Unable to get list of projects."
+msgstr "Neeblas ricevi la liston de projektoj."
+
+msgid "Unable to get manila default quota."
+msgstr "Neeblas ricevi la defaŭltan kvoton de Manila."
+
+msgid "Unable to get the security services hosts"
+msgstr "Neeblas ricevi la gastigantojn de la sekurecaj servoj"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr "Neeblas ricevi la indikitan kunhavaĵan grupon '%s' por krei savkopion."
+
+msgid "Unable to initialize neutron networks."
+msgstr "Neeblas pravalorizi la Neutron-retojn."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Neeblas pravalorizi la Neutron-subretojn."
+
+msgid "Unable to load the specified share group snapshot."
+msgstr "Neeblas ŝargi la indikitan savkopion de kunhavaĵa grupo."
+
+msgid "Unable to load the specified snapshot."
+msgstr "Neeblas ŝuti la difinitan savkopion."
+
+msgid "Unable to manage share"
+msgstr "Neeblas mastrumi la kunhavaĵon"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "Neeblas migrigi la kunhavaĵon %s."
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr "Nun neeblas ricevi la progreson de migrado de la kunhavaĵo %s."
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr "Neeblas restarigi la replikadan staton de la repliko '%s'."
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "Neeblas restarigi la staton de la repliko '%s'."
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr "Neeblas restarigi la staton de la kunhavaĵa grupo '%s'."
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr "Neeblas restarigi la staton de la savkopio de kunhavaĵa grupo '%s'."
+
+msgid "Unable to resize share."
+msgstr "Neeblas regrandigi la kunhavaĵon."
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "Neeblas resinkronigi la replikon '%s'."
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Neeblas ricevi ŝlosojn de %s."
+
+msgid "Unable to retrieve default share quotas."
+msgstr "Neeblas ricevi la defaŭltajn kvotojn de kunhavaĵoj."
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "Neeblas ricevi la detalojn de la repliko %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "Neeblas ricevi la eksportajn lokojn."
+
+msgid "Unable to retrieve list of projects."
+msgstr "Neeblas ricevi la liston de projektoj."
+
+msgid "Unable to retrieve lock details."
+msgstr "Neeblas ricevi la detalojn de la ŝloso."
+
+msgid "Unable to retrieve messages list."
+msgstr "Neeblas ricevi la liston de mesaĝoj."
+
+msgid "Unable to retrieve quotas."
+msgstr "Neeblas ricevi la kvotojn."
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "Neeblas ricevi la replikon '%s'."
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr "Neeblas ricevi la detalojn de la sekureca servo '%s'."
+
+msgid "Unable to retrieve security service."
+msgstr "Neeblas ricevi la sekurecan servon."
+
+msgid "Unable to retrieve security services"
+msgstr "Neeblas ricevi la sekurecajn servojn"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Neeblas ricevi la kunhavaĵon %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Neeblas ricevi la aliran regulon de la kunhavaĵo."
+
+msgid "Unable to retrieve share details."
+msgstr "Neeblas ricevi la detalojn de la kunhavaĵo."
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "Neeblas ricevi la kunhavaĵan grupon '%s'."
+
+msgid "Unable to retrieve share group details."
+msgstr "Neeblas ricevi la detalojn de la kunhavaĵa grupo."
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr "Neeblas ricevi la savkopion de kunhavaĵa grupo '%s'."
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr "Neeblas ricevi la detalojn de la savkopio de kunhavaĵa grupo."
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr "Neeblas ricevi la liston de savkopioj de kunhavaĵaj grupoj."
+
+msgid "Unable to retrieve share group snapshot."
+msgstr "Neeblas ricevi la savkopion de kunhavaĵa grupo."
+
+msgid "Unable to retrieve share group snapshots."
+msgstr "Neeblas ricevi la savkopiojn de kunhavaĵaj grupoj."
+
+msgid "Unable to retrieve share group type."
+msgstr "Neeblas ricevi la tipon de kunhavaĵa grupo."
+
+msgid "Unable to retrieve share group types."
+msgstr "Neeblas ricevi la tipojn de kunhavaĵa grupo."
+
+msgid "Unable to retrieve share group."
+msgstr "Neeblas ricevi la kunhavaĵan grupon."
+
+msgid "Unable to retrieve share groups."
+msgstr "Neeblas ricevi la kunhavaĵajn grupojn."
+
+msgid "Unable to retrieve share instance details."
+msgstr "Neeblas ricevi la detalojn de la instanco de kunhavaĵo."
+
+msgid "Unable to retrieve share instances."
+msgstr "Neeblas ricevi la instancojn de kunhavaĵo."
+
+msgid "Unable to retrieve share limit information."
+msgstr "Neeblas ricevi informojn pri la limoj de kunhavaĵoj."
+
+msgid "Unable to retrieve share list."
+msgstr "Neeblas ricevi la liston de kunhavaĵoj."
+
+msgid "Unable to retrieve share network details."
+msgstr "Neeblas ricevi la detalojn de la reto de kunhavaĵoj."
+
+msgid "Unable to retrieve share network subnets."
+msgstr "Neeblas ricevi la subretojn de la reto de kunhavaĵoj."
+
+msgid "Unable to retrieve share network."
+msgstr "Neeblas ricevi la reton de kunhavaĵoj."
+
+msgid "Unable to retrieve share networks"
+msgstr "Neeblas ricevi la retojn de kunhavaĵoj"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Neeblas ricevi la kvotojn de kunhavaĵoj."
+
+msgid "Unable to retrieve share replicas."
+msgstr "Neeblas ricevi la replikojn de la kunhavaĵo."
+
+msgid "Unable to retrieve share rules."
+msgstr "Neeblas ricevi la regulojn de la kunhavaĵo."
+
+msgid "Unable to retrieve share server details."
+msgstr "Neeblas ricevi la detalojn de la servilo de kunhavaĵoj."
+
+msgid "Unable to retrieve share servers"
+msgstr "Neeblas ricevi la servilojn de kunhavaĵoj"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr "Neeblas ricevi la regulojn de savkopio de kunhavaĵo."
+
+msgid "Unable to retrieve share snapshot."
+msgstr "Neeblas ricevi la savkopion de kunhavaĵo."
+
+msgid "Unable to retrieve share snapshots list."
+msgstr "Neeblas ricevi la liston de savkopioj de kunhavaĵoj."
+
+msgid "Unable to retrieve share snapshots."
+msgstr "Neeblas ricevi la savkopiojn de kunhavaĵoj."
+
+msgid "Unable to retrieve share type."
+msgstr "Neeblas ricevi la tipon de kunhavaĵo."
+
+msgid "Unable to retrieve share types."
+msgstr "Neeblas ricevi la tipojn de kunhavaĵo."
+
+msgid "Unable to retrieve share."
+msgstr "Neeblas ricevi la kunhavaĵon."
+
+msgid "Unable to retrieve snapshot details."
+msgstr "Neeblas ricevi savkopio detajlojn."
+
+msgid "Unable to retrieve snapshot."
+msgstr "Neeblas ricevi la savkopion."
+
+msgid "Unable to retrieve the export location."
+msgstr "Neeblas ricevi la eksportan lokon."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Neeblas ricevi la subreton de la reto de kunhavaĵoj."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Neeblas ricevi la detalojn de la uzanta mesaĝo."
+
+msgid "Unable to retrieve volume details."
+msgstr "Neeblas ricevi volumo detajlojn."
+
+msgid "Unable to revert share to the snapshot."
+msgstr "Neeblas reporti la kunhavaĵon al la savkopio."
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "Neeblas agordi la replikon '%s' kiel aktivan."
+
+msgid "Unable to unmanage share."
+msgstr "Neeblas malmastrumi la kunhavaĵon."
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr "Neeblas ĝisdatigi la aliron al la tipo de kunhavaĵa grupo \"%s\"."
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr "Neeblas ĝisdatigi la aliron al la tipo de kunhavaĵo \"%s\"."
+
+msgid "Unable to update default quotas."
+msgstr "Neeblas ĝisdatigi defaŭlt kvotojn."
+
+msgid "Unable to update export location metadata."
+msgstr "Neeblas ĝisdatigi la metadatumojn de la eksporta loko."
+
+msgid "Unable to update group specs for share group type."
+msgstr "Neeblas ĝisdatigi la grupajn specifojn de la tipo de kunhavaĵa grupo."
+
+msgid "Unable to update lock reason."
+msgstr "Neeblas ĝisdatigi la kialon de ŝloso."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Neeblas ĝisdatigi la metadatumojn de la subreto."
+
+msgid "Unable to update rule metadata."
+msgstr "Neeblas ĝisdatigi la metadatumojn de la regulo."
+
+msgid "Unable to update security service."
+msgstr "Neeblas ĝisdatigi la sekurecan servon."
+
+msgid "Unable to update share group snapshot."
+msgstr "Neeblas ĝisdatigi la savkopion de kunhavaĵa grupo."
+
+msgid "Unable to update share group type."
+msgstr "Neeblas ĝisdatigi la tipon de kunhavaĵa grupo."
+
+msgid "Unable to update share group."
+msgstr "Neeblas ĝisdatigi la kunhavaĵan grupon."
+
+msgid "Unable to update share metadata."
+msgstr "Neeblas ĝisdatigi la metadatumojn de la kunhavaĵo."
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "Neeblas ĝisdatigi la reton de kunhavaĵoj \"%s\"."
+
+msgid "Unable to update share network."
+msgstr "Neeblas ĝisdatigi la reton de kunhavaĵoj."
+
+msgid "Unable to update share snapshot."
+msgstr "Neeblas ĝisdatigi la savkopion de kunhavaĵo."
+
+msgid "Unable to update share type."
+msgstr "Neeblas ĝisdatigi la tipon de kunhavaĵo."
+
+msgid "Unable to update share."
+msgstr "Neeblas ĝisdatigi la kunhavaĵon."
+
+msgid "Unable to update snapshot metadata."
+msgstr "Neeblas ĝisdatigi la metadatumojn de savkopio."
+
+msgid "Unknown"
+msgstr "Nekonata"
+
+msgid "Unknown Share"
+msgstr "Nekonata kunhavaĵo"
+
+msgid "Unmanage"
+msgstr "Malmastrumu"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "Eraro de malmastrumado"
+
+msgid "Unmanage Share"
+msgstr "Malmastrumi kunhavaĵon"
+
+msgid "Update"
+msgstr "Ĝisdatigo"
+
+msgid "Update Share Group"
+msgstr "Ĝisdatigi kunhavaĵan grupon"
+
+msgid "Update Share Group Snapshot"
+msgstr "Ĝisdatigi savkopion de kunhavaĵa grupo"
+
+msgid "Update Share Group Type"
+msgstr "Ĝisdatigi tipon de kunhavaĵa grupo"
+
+msgid "Update Share Network"
+msgstr "Ĝisdatigi reton de kunhavaĵoj"
+
+msgid "Update Share Snapshot"
+msgstr "Ĝisdatigi savkopion de kunhavaĵo"
+
+msgid "Update Share Type"
+msgstr "Ĝisdatigi tipon de kunhavaĵo"
+
+msgid "Update share network"
+msgstr "Ĝisdatigi reton de kunhavaĵoj"
+
+msgid "Update the reason why this resource is locked."
+msgstr "Ĝisdatigi la kialon, pro kiu ĉi tiu rimedo estas ŝlosita."
+
+msgid "Updated"
+msgstr "Ĝisdatigita"
+
+msgid "Updated At"
+msgstr "Ĝisdatigita  Je"
+
+msgid "Updated At:"
+msgstr "Ĝisdatigita  Je:"
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "Ĝisdatigis la aliron al la tipo de kunhavaĵa grupo \"%s\"."
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "Ĝisdatigis la aliron al la tipo de kunhavaĵo \"%s\"."
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "Ĝisdatigis la reton de kunhavaĵoj \"%s\"."
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "Ĝisdatigas la kunhavaĵon \"%s\""
+
+msgid "Updating share access rule metadata"
+msgstr "Ĝisdatigas la metadatumojn de la alira regulo de la kunhavaĵo"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "Ĝisdatigas la kunhavaĵan grupon \"%s\""
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "Ĝisdatigas la savkopion de kunhavaĵa grupo \"%s\""
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "Ĝisdatigas la metadatumojn de la kunhavaĵo \"%s\""
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "Ĝisdatigas la reton de kunhavaĵoj \"%s\""
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "Ĝisdatigas la savkopion de kunhavaĵo \"%s\""
+
+msgid "Use share group snapshot as a source"
+msgstr "Uzi savkopion de kunhavaĵa grupo kiel fonton"
+
+msgid "Use snapshot as a source"
+msgstr "Uzu savkopion kiel fonto"
+
+msgid "User"
+msgstr "Uzanto"
+
+msgid "User Message"
+msgstr "Uzanta mesaĝo"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Detaloj de uzanta mesaĝo: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Uzantaj mesaĝoj"
+
+msgid "User Messages Detail"
+msgstr "Detaloj de uzantaj mesaĝoj"
+
+msgid "User Messages Details"
+msgstr "Detaloj de uzantaj mesaĝoj"
+
+msgid "User Messages Overview"
+msgstr "Superrigardo de uzantaj mesaĝoj"
+
+msgid "Visibility"
+msgstr "Videbleco"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Kiam kunhavaĵo estas \"malmastrumita\", ĝi ne plu estos videbla en OpenStack."
+" Notu ke la kunhavaĵo ne estos forigita. <br> <br> Tio egalas al la komando "
+"<tt>'openstack share abandon'</tt>."
+
+msgid "Writable"
+msgstr "Skribebla"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Vi povas ĝisdatigi la kialon de ĉi tiu rimeda ŝloso."
+
+msgid "as Active?"
+msgstr "kiel aktivan?"
+
+msgid "key=value pairs per line can be set"
+msgstr "Eblas agordi unu paron ŝlosilo=valoro en ĉiu linio"

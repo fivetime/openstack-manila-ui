@@ -1,0 +1,2139 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Manila ホスト上の既存の共有を「管理」対象にします。これにより OpenStack 内で共有が見えるようになります。<br> <br> これは "
+"<tt>'openstack share adopt'</tt> コマンドと同等です。"
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "%(used)s / %(quota)s GiB 使用中"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "%(used)s / %(quota)s 使用中"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "(クォータを超過しました)"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "アクセスキー"
+
+msgid "Access Key:"
+msgstr "アクセスキー:"
+
+msgid "Access Level"
+msgstr "アクセスレベル"
+
+msgid "Access Level:"
+msgstr "アクセスレベル:"
+
+msgid "Access Rules"
+msgstr "アクセスルール"
+
+msgid "Access To"
+msgstr "アクセス先"
+
+msgid "Access Type"
+msgstr "アクセス種別"
+
+msgid "Access to"
+msgstr "アクセス先"
+
+msgid "Access to:"
+msgstr "アクセス先:"
+
+msgid "Action"
+msgstr "アクション"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "稼働中"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "稼働中"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Add Rule"
+msgstr "ルールの追加"
+
+msgid "Add Security Service"
+msgstr "セキュリティーサービスの追加"
+
+msgid "Add Share Snapshot Rule"
+msgstr "共有スナップショットのルールの追加"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"共有にポリシールールを追加します。'ip' ルールは IPv4 または IPv6 アドレス、'user' "
+"ルールはユーザー名またはユーザーグループ、'cephx' ルールは Ceph の認証 ID を表します。"
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"スナップショットにポリシールールを追加します。'ip' ルールは IP アドレス、'user' ルールはユーザー名またはユーザーグループ、'cephx' "
+"ルールは Ceph の認証 ID、'cert' ルールは証明書を表します。"
+
+msgid "Add rule"
+msgstr "ルールの追加"
+
+msgid "Add security services to share network."
+msgstr "共有ネットワークにセキュリティーサービスを追加します。"
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr "入力フィールドのすべての key=value ペアがメタデータとして設定されます。"
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr "キーと値の長さはすべて 1 から 255 の範囲でなければなりません。"
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr "左のフィールドにあるすべてのペアがこのメタデータに設定されています。"
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr "左のフィールドにあるすべてのペアがこの共有グループ種別に設定されています。"
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr "左のフィールドにあるすべてのペアがこの共有種別に設定されています。"
+
+msgid "Allow project access to share group type."
+msgstr "プロジェクトに共有グループ種別へのアクセスを許可します。"
+
+msgid "Allow project access to share type."
+msgstr "プロジェクトに共有種別へのアクセスを許可します。"
+
+msgid "At least one security service must be specified."
+msgstr "セキュリティーサービスを 1 つ以上指定する必要があります。"
+
+msgid "At least one share type must be specified."
+msgstr "共有種別を 1 つ以上指定する必要があります。"
+
+msgid "Availability Zone"
+msgstr "アベイラビリティーゾーン"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "利用可能"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "利用可能"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "利用可能"
+
+msgid "Available networks"
+msgstr "利用可能なネットワーク"
+
+msgid "Available projects"
+msgstr "利用可能なプロジェクト"
+
+msgid "Available security services"
+msgstr "利用可能なセキュリティーサービス"
+
+msgid "Cancel"
+msgstr "取り消し"
+
+msgid "Cancel Migration"
+msgstr "移行の取り消し"
+
+msgid "Cancel migration"
+msgstr "移行の取り消し"
+
+msgid "Cancel migration of a Share"
+msgstr "共有の移行の取り消し"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"移行中の共有の移行を取り消します。<br> <br> これは <tt>'openstack share migration cancel'</tt> "
+"コマンドと同等です。"
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr "%(new)i GiB にリサイズできません。利用可能なのは %(avail)i GiB のみです。"
+
+msgid "Capabilities"
+msgstr "機能"
+
+msgid "Choose a snapshot"
+msgstr "スナップショットを選択してください"
+
+msgid "Complete Migration"
+msgstr "移行の完了"
+
+msgid "Complete migration"
+msgstr "移行の完了"
+
+msgid "Complete migration of a Share"
+msgstr "共有の移行の完了"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"移行中の共有の別の Manila ホストへの移行を完了します。この操作ではサービスの中断が予想されます。<br> <br> これは "
+"<tt>'openstack share migration complete'</tt> コマンドと同等です。"
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "共有の移行取り消しの確認"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "共有の移行完了の確認"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr "共有の移行の進捗取得の確認"
+
+msgid "Confirm Password"
+msgstr "パスワード (確認)"
+
+msgid "Confirm Unmanage Share"
+msgstr "共有の管理解除の確認"
+
+msgid "Consistent snapshots are supported"
+msgstr "整合性のあるスナップショットがサポートされています"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr "整合性のあるスナップショットがストレージの <b>%(level)s</b> レベルでサポートされています"
+
+msgid "Create"
+msgstr "作成"
+
+msgid "Create Group Share Type"
+msgstr "共有グループ種別の作成"
+
+msgid "Create Replica"
+msgstr "レプリカの作成"
+
+msgid "Create Security Service"
+msgstr "セキュリティーサービスの作成"
+
+msgid "Create Share"
+msgstr "共有の作成"
+
+msgid "Create Share Group"
+msgstr "共有グループの作成"
+
+msgid "Create Share Group Snapshot"
+msgstr "共有グループのスナップショットの作成"
+
+msgid "Create Share Group Type"
+msgstr "共有グループ種別の作成"
+
+msgid "Create Share Network"
+msgstr "共有ネットワークの作成"
+
+msgid "Create Share Network Subnet"
+msgstr "共有ネットワークのサブネットの作成"
+
+msgid "Create Share Replica"
+msgstr "共有レプリカの作成"
+
+msgid "Create Share Snapshot"
+msgstr "共有スナップショットの作成"
+
+msgid "Create Share Type"
+msgstr "共有種別の作成"
+
+msgid "Create Subnet"
+msgstr "サブネットの作成"
+
+msgid "Create a Share"
+msgstr "共有の作成"
+
+msgid "Create share replica in specific availability zone."
+msgstr "指定したアベイラビリティーゾーンに共有レプリカを作成します。"
+
+msgid "Created"
+msgstr "作成時刻"
+
+msgid "Created At"
+msgstr "作成時刻"
+
+msgid "Created At:"
+msgstr "作成時刻:"
+
+msgid "Created at"
+msgstr "作成時刻"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "共有ネットワーク \"%s\" を作成しました。"
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "作成中"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "作成中"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "作成中"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "作成中"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "共有 \"%s\" のレプリカを作成しています。"
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "\"%s\" のルールを作成しています"
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "共有 \"%s\" を作成しています"
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "共有グループ \"%s\" を作成しています"
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "共有グループのスナップショット \"%s\" を作成しています。"
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "共有スナップショット \"%s\" を作成しています。"
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "\"%s\" のスナップショットルールを作成しています"
+
+msgid "Current Size (GiB)"
+msgstr "現在のサイズ (GiB)"
+
+msgid "DNS IP"
+msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "ロックの削除"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "レプリカの削除"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "ルールの削除"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "セキュリティーサービスの削除"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "共有の削除"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "共有グループの削除"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "共有グループのスナップショットの削除"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "共有グループ種別の削除"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "共有ネットワークの削除"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "共有サーバーの削除"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "共有スナップショットの削除"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "共有スナップショットのルールの削除"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "共有種別の削除"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "スナップショットの削除"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "ユーザーメッセージの削除"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "ロックを削除しました"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "レプリカを削除しました"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "ルールを削除しました"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "セキュリティーサービスを削除しました"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "共有を削除しました"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "共有グループを削除しました"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "共有グループのスナップショットを削除しました"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "共有グループ種別を削除しました"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "共有ネットワークを削除しました"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "共有サーバーを削除しました"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "共有スナップショットを削除しました"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "共有スナップショットのルールを削除しました"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "共有種別を削除しました"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "スナップショットを削除しました"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "ユーザーメッセージを削除しました"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "削除中"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "削除中"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "Description:"
+msgstr "説明:"
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "共有の移行先となるホストとプール。"
+
+msgid "Domain"
+msgstr "ドメイン"
+
+msgid "Driver handles share servers"
+msgstr "ドライバーによる共有サーバーの処理"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr "ドライバーのオプション (Generic ドライバーの場合は 'volume_id' など)"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "キー '%s' が重複しています。"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit Export Location Metadata"
+msgstr "エクスポート場所のメタデータの編集"
+
+msgid "Edit Lock"
+msgstr "ロックの編集"
+
+msgid "Edit Lock Reason"
+msgstr "ロック理由の編集"
+
+msgid "Edit Metadata"
+msgstr "メタデータの編集"
+
+msgid "Edit Rule Metadata"
+msgstr "ルールのメタデータの編集"
+
+msgid "Edit Security Service"
+msgstr "セキュリティーサービスの編集"
+
+msgid "Edit Share"
+msgstr "共有の編集"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "共有のエクスポート場所のメタデータの編集"
+
+msgid "Edit Share Metadata"
+msgstr "共有のメタデータの編集"
+
+msgid "Edit Share Network"
+msgstr "共有ネットワークの編集"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "共有ネットワークのサブネットのメタデータの編集"
+
+msgid "Edit Share Snapshot"
+msgstr "共有スナップショットの編集"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "共有スナップショットのメタデータの編集"
+
+msgid "Edit Share network"
+msgstr "共有ネットワークの編集"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr "共有のスナップショットも移行先に移行することを強制します。True に設定すると、ホスト支援移行は試行されません。"
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr "無停止での移行を強制します。True に設定すると、ホスト支援移行は試行されません。"
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr "内容の移動中も共有を書き込み可能に保つことを強制します。True に設定すると、ホスト支援移行は試行されません。"
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr "内容の移動時にすべてのファイルメタデータを保持することを強制します。True に設定すると、ホスト支援移行は試行されません。"
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr "ドライバーによる最適化を使わない、ホスト支援方式の移行を強制します。"
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "エラー"
+
+msgid "Expected only pairs of key=value."
+msgstr "key=value 形式のペアのみ指定できます。"
+
+msgid "Expires at"
+msgstr "有効期限"
+
+msgid "Export Locations"
+msgstr "エクスポート場所"
+
+msgid "Export location"
+msgstr "エクスポート場所"
+
+msgid "Export location metadata updated."
+msgstr "エクスポート場所のメタデータを更新しました。"
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr "共有のエクスポート場所。NFS の例: 1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "エクスポート場所"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "拡張エラー"
+
+msgid "Extra Spec"
+msgstr "追加スペック"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr "追加スペック 'driver_handles_share_servers' は必須で、値はブール値でなければなりません。"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr "追加スペック 'driver_handles_share_servers' は必須で、値はブール値でなければなりません。"
+
+msgid "Extra specs"
+msgstr "追加スペック"
+
+msgid "Force Host Assisted Migration"
+msgstr "ホスト支援移行の強制"
+
+msgid "From here you can modify name and description of a security service."
+msgstr "ここでセキュリティーサービスの名前と説明を変更できます。"
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr "ここで共有グループのスナップショットの名前と説明を変更できます。"
+
+msgid "From here you can modify name and description of a share network."
+msgstr "ここで共有ネットワークの名前と説明を変更できます。"
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr "ここでスナップショットの名前と説明を変更できます。"
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr "ここで共有グループの名前、説明、可視性を変更できます。"
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr "ここで共有の名前、説明、可視性を変更できます。"
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr "ここで共有種別の名前、説明、追加スペック、可視性を変更できます。"
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "ここで共有を最新のスナップショットに復元できます。"
+
+msgid "From here you can update share network info. "
+msgstr "ここで共有ネットワークの情報を更新できます。"
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr "ここで共有のデフォルトのクォータ (上限値) を更新できます。"
+
+msgid "Get Migration Progress"
+msgstr "移行の進捗の取得"
+
+msgid "Get migration progress"
+msgstr "移行の進捗の取得"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr "フィールド 'driver_options' の値が不適切です。key=value 形式のペアのみ指定できます。"
+
+msgid "Group specs"
+msgstr "グループスペック"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "ここで共有種別の追加スペックを変更できます。"
+
+msgid "Here can be modified group specs for share group type."
+msgstr "ここで共有グループ種別のグループスペックを変更できます。"
+
+msgid "Host"
+msgstr "ホスト"
+
+msgid "Host of share"
+msgstr "共有のホスト"
+
+msgid "Host to migrate share"
+msgstr "共有の移行先ホスト"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr "共有が配置されているホスト。例: some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr ""
+"必須の追加スペック 'spec_driver_handles_share_servers' に不適切な値が設定されています。使用できる値は %s "
+"です。大文字と小文字は区別されません。"
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "使用中"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "使用中"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "停止中"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr "形式が無効です。各行には 'key=value' のペアが必要です。キーを削除する場合は、そのキーが存在することを確認してください。"
+
+msgid "Is admin only"
+msgstr "管理者のみ"
+
+msgid "Is admin only:"
+msgstr "管理者のみ:"
+
+msgid "Is default"
+msgstr "デフォルト"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "キー '%s' の長さが不適切です。"
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "キーに空白を含めることはできません。文字列 '%s' を確認してください。"
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "キーに空白を含めることはできません。'%s' に誤りがあります。"
+
+msgid "Limit"
+msgstr "上限値"
+
+msgid "Lock Reason"
+msgstr "ロックの理由"
+
+msgid "Lock reason updated successfully."
+msgstr "ロックの理由を更新しました。"
+
+msgid "Locked Access Rules"
+msgstr "ロックされたアクセスルール"
+
+msgid "Locked Shares"
+msgstr "ロックされた共有"
+
+msgid "Make visible to users from all projects"
+msgstr "すべてのプロジェクトのユーザーに公開する"
+
+msgid "Manage"
+msgstr "管理"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "管理エラー"
+
+msgid "Manage Replicas"
+msgstr "レプリカの管理"
+
+msgid "Manage Rules"
+msgstr "ルールの管理"
+
+msgid "Manage Share"
+msgstr "共有の管理"
+
+msgid "Manage Share Group Type Access"
+msgstr "共有グループ種別のアクセスの管理"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "共有スナップショットのルールの管理"
+
+msgid "Manage Share Type Access"
+msgstr "共有種別のアクセスの管理"
+
+msgid "Message"
+msgstr "メッセージ"
+
+msgid "Message Level"
+msgstr "メッセージレベル"
+
+msgid "Metadata"
+msgstr "メタデータ"
+
+msgid "Migrate Share"
+msgstr "共有の移行"
+
+msgid "Migrate a Share"
+msgstr "共有の移行"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"既存の共有を別の Manila ホストに移行します。共有のすべてのデータがホスト間で移動されます。<br> <br> これは <tt>'openstack"
+" share migration start'</tt> コマンドと同等です。"
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "移行中"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "移行先として作成中"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr "共有 %(name)s の移行の進捗は %(progress)s パーセントです。"
+
+msgid "Mount snapshot support"
+msgstr "スナップショットのマウントのサポート"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Name:"
+msgstr "名前:"
+
+msgid "Network handling enabled:"
+msgstr "ネットワーク処理の有効化:"
+
+msgid "Networks"
+msgstr "ネットワーク"
+
+msgid "Neutron Network"
+msgstr "Neutron ネットワーク"
+
+msgid "Neutron Subnet"
+msgstr "Neutron サブネット"
+
+msgid "New Size (GiB)"
+msgstr "新しいサイズ (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "移行後の共有に設定する新しい共有ネットワーク"
+
+msgid "New share type to be set in migrating share"
+msgstr "移行する共有に設定する新しい共有種別"
+
+msgid "New size must be different from the existing size"
+msgstr "新しいサイズは現在のサイズと異なる必要があります"
+
+msgid "No projects found."
+msgstr "プロジェクトが見つかりませんでした。"
+
+msgid "No projects selected."
+msgstr "プロジェクトが選択されていません。"
+
+msgid "No security services found."
+msgstr "セキュリティーサービスが見つかりませんでした。"
+
+msgid "No security services selected."
+msgstr "セキュリティーサービスが選択されていません。"
+
+msgid "No source, empty share"
+msgstr "ソースなし、空の共有"
+
+msgid "No source, empty share group"
+msgstr "ソースなし、空の共有グループ"
+
+msgid "Nondisruptive"
+msgstr "無停止"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Number of Share Snapshots"
+msgstr "共有スナップショットの数"
+
+msgid "Number of Shares"
+msgstr "共有の数"
+
+msgid "Obtain Migration Progress"
+msgstr "移行の進捗の取得"
+
+msgid "Obtain migration progress of a Share"
+msgstr "共有の移行の進捗の取得"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"移行中の共有の移行の進捗を取得します。<br> <br> これは <tt>'openstack share migration show'</tt> "
+"コマンドと同等です。"
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "1 行につき 1 つの操作です。空行は無視されます。"
+
+msgid "Organizational Unit"
+msgstr "組織単位"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Parent Share"
+msgstr "親の共有"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Passwords do not match."
+msgstr "パスワードが一致しません。"
+
+msgid "Path"
+msgstr "パス"
+
+msgid "Path:"
+msgstr "パス:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr "共有グループ種別のアクセスを管理するフォームの説明。"
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "共有種別のアクセスを管理するフォームの説明。"
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr "共有グループ <b>'%(name)s'</b> から作成する新しいスナップショットの名前を指定してください。"
+
+msgid "Preferred"
+msgstr "優先"
+
+msgid "Preferred:"
+msgstr "優先:"
+
+msgid "Preserve Metadata"
+msgstr "メタデータの保持"
+
+msgid "Preserve Snapshots"
+msgstr "スナップショットの保持"
+
+msgid "Private"
+msgstr "プライベート"
+
+msgid "Project"
+msgstr "プロジェクト"
+
+msgid "Project ID"
+msgstr "プロジェクト ID"
+
+msgid "Projects with access to share group type"
+msgstr "共有グループ種別にアクセスできるプロジェクト"
+
+msgid "Projects with access to share type"
+msgstr "共有種別にアクセスできるプロジェクト"
+
+msgid "Protocol"
+msgstr "プロトコル"
+
+msgid "Public"
+msgstr "パブリック"
+
+msgid "Quota Name"
+msgstr "クォータ名"
+
+msgid "Replica Details"
+msgstr "レプリカの詳細"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "レプリカの詳細: %(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "レプリカの状態"
+
+msgid "Replica state"
+msgstr "レプリカの状態"
+
+msgid "Replicas"
+msgstr "レプリカ"
+
+msgid "Request ID"
+msgstr "リクエスト ID"
+
+msgid "Reset Replica State"
+msgstr "レプリカの状態のリセット"
+
+msgid "Reset Replica Status"
+msgstr "レプリカのステータスのリセット"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr "共有グループのスナップショットのステータスのリセット"
+
+msgid "Reset Share Group Status"
+msgstr "共有グループのステータスのリセット"
+
+msgid "Reset Status"
+msgstr "ステータスのリセット"
+
+msgid "Reset replica state"
+msgstr "レプリカの状態のリセット"
+
+msgid "Reset replica status"
+msgstr "レプリカのステータスのリセット"
+
+msgid "Reset share replica's state with ID"
+msgstr "共有レプリカの状態のリセット。ID"
+
+msgid "Reset share replica's status with ID"
+msgstr "共有レプリカのステータスのリセット。ID"
+
+msgid "Reset state"
+msgstr "状態のリセット"
+
+msgid "Reset status"
+msgstr "ステータスのリセット"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "共有グループのスナップショット <b>'%(name)s'</b> のステータスをリセットします。"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "共有グループ <b>'%(name)s'</b> のステータスをリセットします。"
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr "レプリカ ('%(id)s') の状態を '%(from)s' から '%(to)s' にリセットしています。"
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "レプリカ ('%(id)s') のステータスを '%(from)s' から '%(to)s' にリセットしています。"
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "共有グループ ('%(id)s') のステータスを '%(from)s' から '%(to)s' にリセットしています。"
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "共有グループのスナップショット ('%(id)s') のステータスを '%(from)s' から '%(to)s' にリセットしています。"
+
+msgid "Resize"
+msgstr "リサイズ"
+
+msgid "Resize Share"
+msgstr "共有のリサイズ"
+
+msgid "Resize the size of a share."
+msgstr "共有のサイズを変更します。"
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "共有 \"%s\" をリサイズしました"
+
+msgid "Resource Action"
+msgstr "リソースの操作"
+
+msgid "Resource ID"
+msgstr "リソース ID"
+
+msgid "Resource Locks"
+msgstr "リソースロック"
+
+msgid "Resource Type"
+msgstr "リソース種別"
+
+msgid "Resync"
+msgstr "再同期"
+
+msgid "Resync Replica"
+msgstr "レプリカの再同期"
+
+msgid "Resync replica"
+msgstr "レプリカの再同期"
+
+msgid "Resync share replica with ID"
+msgstr "共有レプリカの再同期。ID"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "レプリカ '%s' を再同期しています"
+
+msgid "Revert Share"
+msgstr "共有の復元"
+
+msgid "Revert Share to a Snapshot"
+msgstr "共有のスナップショットへの復元"
+
+msgid "Revert share to a snapshot"
+msgstr "共有のスナップショットへの復元"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "復元エラー"
+
+msgid "Rules"
+msgstr "ルール"
+
+msgid "Save Changes"
+msgstr "変更の保存"
+
+msgid "Security Service Details"
+msgstr "セキュリティーサービスの詳細"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "セキュリティーサービスの詳細: %(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "セキュリティーサービスの概要"
+
+msgid "Security Services"
+msgstr "セキュリティーサービス"
+
+msgid "Security services within share network"
+msgstr "共有ネットワーク内のセキュリティーサービス"
+
+msgid "Select parameters of share group you want to create."
+msgstr "作成する共有グループのパラメーターを選択してください。"
+
+msgid "Select parameters of share you want to create."
+msgstr "作成する共有のパラメーターを選択してください。"
+
+msgid "Selected Networks"
+msgstr "選択済みのネットワーク"
+
+msgid "Selected Projects"
+msgstr "選択済みのプロジェクト"
+
+msgid "Selected projects"
+msgstr "選択済みのプロジェクト"
+
+msgid "Selected security services"
+msgstr "選択済みのセキュリティーサービス"
+
+msgid "Server"
+msgstr "サーバー"
+
+msgid "Set Replica as Active"
+msgstr "レプリカをアクティブに設定"
+
+msgid "Set as Active"
+msgstr "アクティブに設定"
+
+msgid "Set maximum quotas for the project."
+msgstr "このプロジェクトの最大クォータを設定します。"
+
+msgid "Set share replica with ID"
+msgstr "共有レプリカ (ID"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "レプリカ \"%s\" をアクティブに設定しています..."
+
+msgid "Share"
+msgstr "共有"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr "共有 \"%(s)s\" をスナップショット \"%(ss)s\" に復元しました"
+
+msgid "Share Details"
+msgstr "共有の詳細"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "共有の詳細: %(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "共有の詳細: %(share_name)s"
+
+msgid "Share Group"
+msgstr "共有グループ"
+
+msgid "Share Group Details"
+msgstr "共有グループの詳細"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "共有グループの詳細: %s"
+
+msgid "Share Group Name"
+msgstr "共有グループ名"
+
+msgid "Share Group Overview"
+msgstr "共有グループの概要"
+
+msgid "Share Group Snapshot"
+msgstr "共有グループのスナップショット"
+
+msgid "Share Group Snapshot Details"
+msgstr "共有グループのスナップショットの詳細"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr "共有グループのスナップショットの詳細: %(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "共有グループのスナップショットの概要"
+
+msgid "Share Group Snapshots"
+msgstr "共有グループのスナップショット"
+
+msgid "Share Group Type"
+msgstr "共有グループ種別"
+
+msgid "Share Group Type ID:"
+msgstr "共有グループ種別 ID:"
+
+msgid "Share Group Type Name:"
+msgstr "共有グループ種別名:"
+
+msgid "Share Group Type Specs:"
+msgstr "共有グループ種別のスペック:"
+
+msgid "Share Group Types"
+msgstr "共有グループ種別"
+
+msgid "Share Groups"
+msgstr "共有グループ"
+
+msgid "Share ID"
+msgstr "共有 ID"
+
+msgid "Share Instance Details"
+msgstr "共有インスタンスの詳細"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "共有インスタンスの詳細: %s"
+
+msgid "Share Instance Overview"
+msgstr "共有インスタンスの概要"
+
+msgid "Share Instances"
+msgstr "共有インスタンス"
+
+msgid "Share Limits"
+msgstr "共有の上限"
+
+msgid "Share Name"
+msgstr "共有名"
+
+msgid "Share Network"
+msgstr "共有ネットワーク"
+
+msgid "Share Network Details"
+msgstr "共有ネットワークの詳細"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "共有ネットワークの詳細: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "共有ネットワーク ID"
+
+msgid "Share Network Info"
+msgstr "共有ネットワークの情報"
+
+msgid "Share Network Overview"
+msgstr "共有ネットワークの概要"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "共有ネットワークのサブネットのメタデータを更新しました。"
+
+msgid "Share Networks"
+msgstr "共有ネットワーク"
+
+msgid "Share Overview"
+msgstr "共有の概要"
+
+msgid "Share Protocol"
+msgstr "共有プロトコル"
+
+msgid "Share Quotas"
+msgstr "共有のクォータ"
+
+msgid "Share Replica ID"
+msgstr "共有レプリカ ID"
+
+msgid "Share Replica ID:"
+msgstr "共有レプリカ ID:"
+
+msgid "Share Replica Overview"
+msgstr "共有レプリカの概要"
+
+msgid "Share Replicas"
+msgstr "共有レプリカ"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "共有レプリカ: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "共有のルール"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "共有のルール: %(share_display_name)s"
+
+msgid "Share Server"
+msgstr "共有サーバー"
+
+msgid "Share Server Details"
+msgstr "共有サーバーの詳細"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "共有サーバーの詳細: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "共有サーバー ID"
+
+msgid "Share Server Overview"
+msgstr "共有サーバーの概要"
+
+msgid "Share Servers"
+msgstr "共有サーバー"
+
+msgid "Share Snapshot Details"
+msgstr "共有スナップショットの詳細"
+
+msgid "Share Snapshot Name"
+msgstr "共有スナップショット名"
+
+msgid "Share Snapshot Overview"
+msgstr "共有スナップショットの概要"
+
+msgid "Share Snapshot Rules"
+msgstr "共有スナップショットのルール"
+
+msgid "Share Snapshot gigabytes"
+msgstr "共有スナップショットの合計容量 (GiB)"
+
+msgid "Share Snapshots"
+msgstr "共有スナップショット"
+
+msgid "Share Snapshots Storage"
+msgstr "共有スナップショットのストレージ"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr "共有スナップショットは、共有の変更を保存したり、共有を作成したりするために使用します。"
+
+msgid "Share Source"
+msgstr "共有のソース"
+
+msgid "Share Storage"
+msgstr "共有ストレージ"
+
+msgid "Share Type"
+msgstr "共有種別"
+
+msgid "Share Type Name:"
+msgstr "共有種別名:"
+
+msgid "Share Type Visibility:"
+msgstr "共有種別の可視性:"
+
+msgid "Share Types"
+msgstr "共有種別"
+
+msgid "Share Types (multiple available)"
+msgstr "共有種別 (複数利用可能)"
+
+msgid "Share Types (one available)"
+msgstr "共有種別 (1 つ利用可能)"
+
+msgid "Share gigabytes"
+msgstr "共有の合計容量 (GiB)"
+
+msgid "Share name to be assigned"
+msgstr "割り当てる共有名"
+
+msgid "Share network"
+msgstr "共有ネットワーク"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr "共有ネットワークには、共有をホストするサービスインスタンスの作成に使用されるネットワークのデータが含まれます。"
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "共有レプリカ %s を削除しました。"
+
+msgid "Share server"
+msgstr "共有サーバー"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr "共有のサイズはスナップショットのサイズ (%sGiB) 以上でなければなりません"
+
+msgid "Share snapshot gigabytes"
+msgstr "共有スナップショットの合計容量 (GiB)"
+
+msgid "Share snapshots"
+msgstr "共有スナップショット"
+
+msgid "Share type"
+msgstr "共有種別"
+
+msgid "Share types"
+msgstr "共有種別"
+
+msgid "Shares"
+msgstr "共有"
+
+msgid "Shares on this server"
+msgstr "このサーバー上の共有"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "縮小エラー"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "Size (GiB)"
+msgstr "サイズ (GiB)"
+
+msgid "Snapshot"
+msgstr "スナップショット"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "スナップショットの詳細: %(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "スナップショット ID"
+
+msgid "Snapshot Overview"
+msgstr "スナップショットの概要"
+
+msgid "Snapshot Replica ID:"
+msgstr "スナップショットのレプリカ ID:"
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "スナップショットのルール: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "スナップショットのメタデータを更新しました。"
+
+msgid "Source"
+msgstr "ソース"
+
+msgid "Source Share Group"
+msgstr "ソースの共有グループ"
+
+msgid "Source Share Group Snapshot"
+msgstr "ソースの共有グループスナップショット"
+
+msgid "Source Type"
+msgstr "ソース種別"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"アベイラビリティーゾーンまたは既存のサブネットを指定してください。何も指定しない場合は、アベイラビリティーゾーンが未設定のデフォルトのサブネットが自動的に作成されます。<br><br><b>メタデータ:</b>"
+" 任意のメタデータのキーと値を '=' で区切り、1 行に 1 つずつ指定します。例: key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr "共有の新しい共有ネットワークを指定します。移行する共有を現在の共有ネットワークに残す場合は、このパラメーターを指定しないでください。"
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr "共有の新しい共有種別を指定します。移行する共有の現在の共有種別を維持する場合は、このパラメーターを指定しないでください。"
+
+msgid "Specs"
+msgstr "スペック"
+
+msgid "Start migration"
+msgstr "移行の開始"
+
+msgid "Status"
+msgstr "ステータス"
+
+msgid "Status:"
+msgstr "ステータス:"
+
+msgid "Submit"
+msgstr "送信"
+
+msgid "Subnet"
+msgstr "サブネット"
+
+msgid "Subnets"
+msgstr "サブネット"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "セキュリティーサービスを作成しました: %s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "共有グループ種別を作成しました: %s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "共有ネットワークのサブネットを作成しました: %s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "共有ネットワークを作成しました: %s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "共有種別を作成しました: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "共有の移行取り消しリクエストを送信しました: %s。"
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "共有の移行完了リクエストを送信しました: %s。"
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr "共有の管理リクエストを送信しました: %s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr "共有の移行リクエストを送信しました: %s。"
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr "共有の管理解除リクエストを送信しました: %s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr "共有グループ種別 '%s' のグループスペックを更新しました。"
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "セキュリティーサービス \"%s\" を更新しました"
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "共有種別 '%s' を更新しました。"
+
+msgid "Task state"
+msgstr "タスクの状態"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "リサイズ中に操作がタイムアウトしました。もう一度お試しください。"
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr "セキュリティーサービスは、共有をより安全に使用できるように、バックエンドドライバーがクライアントを設定する際に使用できます。"
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr "共有グループ種別は共有グループのバックエンドの特性を定義します。"
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr "共有のサイズをスナップショットのサイズ (%sGiB) より小さくすることはできません"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "共有種別は共有のバックエンドの特性を定義します。"
+
+msgid "To add extra specs use:"
+msgstr "追加スペックを追加するには次の形式を使用します:"
+
+msgid "To add extra-specs use:"
+msgstr "追加スペックを追加するには次の形式を使用します:"
+
+msgid "To add group specs use:"
+msgstr "グループスペックを追加するには次の形式を使用します:"
+
+msgid "To add group-specs use:"
+msgstr "グループスペックを追加するには次の形式を使用します:"
+
+msgid "To add metadata use:"
+msgstr "メタデータを追加するには次の形式を使用します:"
+
+msgid "To unset extra specs use:"
+msgstr "追加スペックを解除するには次の形式を使用します:"
+
+msgid "To unset group specs use:"
+msgstr "グループスペックを解除するには次の形式を使用します:"
+
+msgid "To unset metadata use:"
+msgstr "メタデータを解除するには次の形式を使用します:"
+
+msgid "Total Gibibytes"
+msgstr "合計ギビバイト"
+
+msgid "Type"
+msgstr "種別"
+
+msgid "Unable to add rule."
+msgstr "ルールを追加できません。"
+
+msgid "Unable to add snapshot rule."
+msgstr "スナップショットルールを追加できません。"
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr "現在、共有 %s の移行を取り消せません。"
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "共有 %s の移行を完了できません。"
+
+msgid "Unable to create security service."
+msgstr "セキュリティーサービスを作成できません。"
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "共有 %s を作成できません。"
+
+msgid "Unable to create share group snapshot."
+msgstr "共有グループのスナップショットを作成できません。"
+
+msgid "Unable to create share group type."
+msgstr "共有グループ種別を作成できません。"
+
+msgid "Unable to create share group."
+msgstr "共有グループを作成できません。"
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "共有ネットワーク \"%s\" を作成できません。"
+
+msgid "Unable to create share network subnet."
+msgstr "共有ネットワークのサブネットを作成できません。"
+
+msgid "Unable to create share network."
+msgstr "共有ネットワークを作成できません。"
+
+msgid "Unable to create share replica."
+msgstr "共有レプリカを作成できません。"
+
+msgid "Unable to create share snapshot."
+msgstr "共有スナップショットを作成できません。"
+
+msgid "Unable to create share type."
+msgstr "共有種別を作成できません。"
+
+msgid "Unable to create share."
+msgstr "共有を作成できません。"
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "メッセージ \"%s\" を削除できません"
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "レプリカ \"%s\" を削除できません。"
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "ルール \"%s\" を削除できません。"
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "共有 \"%s\" を削除できません。"
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr "共有グループのスナップショット \"%s\" を削除できません。1 つ以上の共有グループが依存しています。"
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr "スナップショット \"%s\" を削除できません。1 つ以上の共有が依存しています。"
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "スナップショットルール \"%s\" を削除できません。"
+
+msgid "Unable to get information about share group type access."
+msgstr "共有グループ種別のアクセスに関する情報を取得できません。"
+
+msgid "Unable to get information about share type access."
+msgstr "共有種別のアクセスに関する情報を取得できません。"
+
+msgid "Unable to get list of projects."
+msgstr "プロジェクトの一覧を取得できません。"
+
+msgid "Unable to get manila default quota."
+msgstr "Manila のデフォルトのクォータを取得できません。"
+
+msgid "Unable to get the security services hosts"
+msgstr "セキュリティーサービスのホストを取得できません"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr "スナップショットの作成用に指定された共有グループ '%s' を取得できません。"
+
+msgid "Unable to initialize neutron networks."
+msgstr "Neutron ネットワークを初期化できません。"
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Neutron サブネットを初期化できません。"
+
+msgid "Unable to load the specified share group snapshot."
+msgstr "指定された共有グループのスナップショットをロードできません。"
+
+msgid "Unable to load the specified snapshot."
+msgstr "指定されたスナップショットをロードできません。"
+
+msgid "Unable to manage share"
+msgstr "共有を管理できません"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "共有 %s を移行できません。"
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr "現在、共有 %s の移行の進捗を取得できません。"
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr "レプリカ '%s' の状態をリセットできません。"
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "レプリカ '%s' のステータスをリセットできません。"
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr "共有グループ '%s' のステータスをリセットできません。"
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr "共有グループのスナップショット '%s' のステータスをリセットできません。"
+
+msgid "Unable to resize share."
+msgstr "共有をリサイズできません。"
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "レプリカ '%s' を再同期できません。"
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "%s のロックを取得できません。"
+
+msgid "Unable to retrieve default share quotas."
+msgstr "共有のデフォルトのクォータを取得できません。"
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "レプリカ %s の詳細を取得できません"
+
+msgid "Unable to retrieve export locations."
+msgstr "エクスポート場所の一覧を取得できません。"
+
+msgid "Unable to retrieve list of projects."
+msgstr "プロジェクトの一覧を取得できません。"
+
+msgid "Unable to retrieve lock details."
+msgstr "ロックの詳細を取得できません。"
+
+msgid "Unable to retrieve messages list."
+msgstr "メッセージの一覧を取得できません。"
+
+msgid "Unable to retrieve quotas."
+msgstr "クォータを取得できません。"
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "レプリカ '%s' を取得できません。"
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr "セキュリティーサービス '%s' の詳細を取得できません。"
+
+msgid "Unable to retrieve security service."
+msgstr "セキュリティーサービスを取得できません。"
+
+msgid "Unable to retrieve security services"
+msgstr "セキュリティーサービスを取得できません"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "共有 %s を取得できません。"
+
+msgid "Unable to retrieve share access rule."
+msgstr "共有のアクセスルールを取得できません。"
+
+msgid "Unable to retrieve share details."
+msgstr "共有の詳細を取得できません。"
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "共有グループ '%s' を取得できません。"
+
+msgid "Unable to retrieve share group details."
+msgstr "共有グループの詳細を取得できません。"
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr "共有グループのスナップショット '%s' を取得できません。"
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr "共有グループのスナップショットの詳細を取得できません。"
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr "共有グループのスナップショットの一覧を取得できません。"
+
+msgid "Unable to retrieve share group snapshot."
+msgstr "共有グループのスナップショットを取得できません。"
+
+msgid "Unable to retrieve share group snapshots."
+msgstr "共有グループのスナップショットの一覧を取得できません。"
+
+msgid "Unable to retrieve share group type."
+msgstr "共有グループ種別を取得できません。"
+
+msgid "Unable to retrieve share group types."
+msgstr "共有グループ種別の一覧を取得できません。"
+
+msgid "Unable to retrieve share group."
+msgstr "共有グループを取得できません。"
+
+msgid "Unable to retrieve share groups."
+msgstr "共有グループの一覧を取得できません。"
+
+msgid "Unable to retrieve share instance details."
+msgstr "共有インスタンスの詳細を取得できません。"
+
+msgid "Unable to retrieve share instances."
+msgstr "共有インスタンスの一覧を取得できません。"
+
+msgid "Unable to retrieve share limit information."
+msgstr "共有の上限の情報を取得できません。"
+
+msgid "Unable to retrieve share list."
+msgstr "共有の一覧を取得できません。"
+
+msgid "Unable to retrieve share network details."
+msgstr "共有ネットワークの詳細を取得できません。"
+
+msgid "Unable to retrieve share network subnets."
+msgstr "共有ネットワークのサブネットを取得できません。"
+
+msgid "Unable to retrieve share network."
+msgstr "共有ネットワークを取得できません。"
+
+msgid "Unable to retrieve share networks"
+msgstr "共有ネットワークの一覧を取得できません"
+
+msgid "Unable to retrieve share quotas."
+msgstr "共有のクォータを取得できません。"
+
+msgid "Unable to retrieve share replicas."
+msgstr "共有レプリカの一覧を取得できません。"
+
+msgid "Unable to retrieve share rules."
+msgstr "共有のルールを取得できません。"
+
+msgid "Unable to retrieve share server details."
+msgstr "共有サーバーの詳細を取得できません。"
+
+msgid "Unable to retrieve share servers"
+msgstr "共有サーバーの一覧を取得できません"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr "共有スナップショットのルールを取得できません。"
+
+msgid "Unable to retrieve share snapshot."
+msgstr "共有スナップショットを取得できません。"
+
+msgid "Unable to retrieve share snapshots list."
+msgstr "共有スナップショットの一覧を取得できません。"
+
+msgid "Unable to retrieve share snapshots."
+msgstr "共有スナップショットの一覧を取得できません。"
+
+msgid "Unable to retrieve share type."
+msgstr "共有種別を取得できません。"
+
+msgid "Unable to retrieve share types."
+msgstr "共有種別の一覧を取得できません。"
+
+msgid "Unable to retrieve share."
+msgstr "共有を取得できません。"
+
+msgid "Unable to retrieve snapshot details."
+msgstr "スナップショットの詳細を取得できません。"
+
+msgid "Unable to retrieve snapshot."
+msgstr "スナップショットを取得できません。"
+
+msgid "Unable to retrieve the export location."
+msgstr "エクスポート場所を取得できません。"
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "共有ネットワークのサブネットを取得できません。"
+
+msgid "Unable to retrieve user message detail."
+msgstr "ユーザーメッセージの詳細を取得できません。"
+
+msgid "Unable to retrieve volume details."
+msgstr "ボリュームの詳細を取得できません。"
+
+msgid "Unable to revert share to the snapshot."
+msgstr "共有をスナップショットに復元できません。"
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "レプリカ '%s' をアクティブに設定できません。"
+
+msgid "Unable to unmanage share."
+msgstr "共有を管理解除できません。"
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr "共有グループ種別 \"%s\" のアクセスを更新できません。"
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr "共有種別 \"%s\" のアクセスを更新できません。"
+
+msgid "Unable to update default quotas."
+msgstr "標準のクォータを更新できません。"
+
+msgid "Unable to update export location metadata."
+msgstr "エクスポート場所のメタデータを更新できません。"
+
+msgid "Unable to update group specs for share group type."
+msgstr "共有グループ種別のグループスペックを更新できません。"
+
+msgid "Unable to update lock reason."
+msgstr "ロックの理由を更新できません。"
+
+msgid "Unable to update network subnet metadata."
+msgstr "ネットワークのサブネットのメタデータを更新できません。"
+
+msgid "Unable to update rule metadata."
+msgstr "ルールのメタデータを更新できません。"
+
+msgid "Unable to update security service."
+msgstr "セキュリティーサービスを更新できません。"
+
+msgid "Unable to update share group snapshot."
+msgstr "共有グループのスナップショットを更新できません。"
+
+msgid "Unable to update share group type."
+msgstr "共有グループ種別を更新できません。"
+
+msgid "Unable to update share group."
+msgstr "共有グループを更新できません。"
+
+msgid "Unable to update share metadata."
+msgstr "共有のメタデータを更新できません。"
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "共有ネットワーク \"%s\" を更新できません。"
+
+msgid "Unable to update share network."
+msgstr "共有ネットワークを更新できません。"
+
+msgid "Unable to update share snapshot."
+msgstr "共有スナップショットを更新できません。"
+
+msgid "Unable to update share type."
+msgstr "共有種別を更新できません。"
+
+msgid "Unable to update share."
+msgstr "共有を更新できません。"
+
+msgid "Unable to update snapshot metadata."
+msgstr "スナップショットのメタデータを更新できません。"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Unknown Share"
+msgstr "不明な共有"
+
+msgid "Unmanage"
+msgstr "管理解除"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "管理解除エラー"
+
+msgid "Unmanage Share"
+msgstr "共有の管理解除"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Update Share Group"
+msgstr "共有グループの更新"
+
+msgid "Update Share Group Snapshot"
+msgstr "共有グループのスナップショットの更新"
+
+msgid "Update Share Group Type"
+msgstr "共有グループ種別の更新"
+
+msgid "Update Share Network"
+msgstr "共有ネットワークの更新"
+
+msgid "Update Share Snapshot"
+msgstr "共有スナップショットの更新"
+
+msgid "Update Share Type"
+msgstr "共有種別の更新"
+
+msgid "Update share network"
+msgstr "共有ネットワークの更新"
+
+msgid "Update the reason why this resource is locked."
+msgstr "このリソースがロックされている理由を更新します。"
+
+msgid "Updated"
+msgstr "更新日時"
+
+msgid "Updated At"
+msgstr "最終更新"
+
+msgid "Updated At:"
+msgstr "最終更新:"
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "共有グループ種別 \"%s\" のアクセスを更新しました。"
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "共有種別 \"%s\" のアクセスを更新しました。"
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "共有ネットワーク \"%s\" を更新しました。"
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "共有 \"%s\" を更新しています"
+
+msgid "Updating share access rule metadata"
+msgstr "共有のアクセスルールのメタデータを更新しています"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "共有グループ \"%s\" を更新しています"
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "共有グループのスナップショット \"%s\" を更新しています"
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "共有のメタデータ \"%s\" を更新しています"
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "共有ネットワーク \"%s\" を更新しています"
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "共有スナップショット \"%s\" を更新しています"
+
+msgid "Use share group snapshot as a source"
+msgstr "共有グループのスナップショットをソースとして使用する"
+
+msgid "Use snapshot as a source"
+msgstr "スナップショットをソースとして使用する"
+
+msgid "User"
+msgstr "ユーザー"
+
+msgid "User Message"
+msgstr "ユーザーメッセージ"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "ユーザーメッセージの詳細: %(message_id)s"
+
+msgid "User Messages"
+msgstr "ユーザーメッセージ"
+
+msgid "User Messages Detail"
+msgstr "ユーザーメッセージの詳細"
+
+msgid "User Messages Details"
+msgstr "ユーザーメッセージの詳細"
+
+msgid "User Messages Overview"
+msgstr "ユーザーメッセージの概要"
+
+msgid "Visibility"
+msgstr "可視性"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"共有を「管理解除」すると、その共有は OpenStack 内で見えなくなります。共有自体は削除されません。<br> <br> これは "
+"<tt>'openstack share abandon'</tt> コマンドと同等です。"
+
+msgid "Writable"
+msgstr "書き込み可能"
+
+msgid "You can update the reason for this resource lock."
+msgstr "このリソースロックの理由を更新できます。"
+
+msgid "as Active?"
+msgstr ") をアクティブに設定しますか？"
+
+msgid "key=value pairs per line can be set"
+msgstr "1 行につき 1 つの key=value ペアを設定できます"

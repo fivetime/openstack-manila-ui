@@ -1,0 +1,2263 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Polish (Poland)\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Obejmuje zarządzaniem istniejący udział z hosta Manila. Udział stanie się "
+"widoczny w OpenStack. <br> <br> Jest to odpowiednik polecenia <tt>'openstack "
+"share adopt'</tt>."
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "Wykorzystano %(used)s z %(quota)s GiB"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "Wykorzystano %(used)s z %(quota)s"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "(Przekroczono limity)"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "Klucz dostępu"
+
+msgid "Access Key:"
+msgstr "Klucz dostępu:"
+
+msgid "Access Level"
+msgstr "Poziom dostępu"
+
+msgid "Access Level:"
+msgstr "Poziom dostępu:"
+
+msgid "Access Rules"
+msgstr "Reguły dostępu"
+
+msgid "Access To"
+msgstr "Dostęp dla"
+
+msgid "Access Type"
+msgstr "Typ dostępu"
+
+msgid "Access to"
+msgstr "Dostęp dla"
+
+msgid "Access to:"
+msgstr "Dostęp dla:"
+
+msgid "Action"
+msgstr "Akcja"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "Aktywny"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "Aktywny"
+
+msgid "Add"
+msgstr "Dodaj"
+
+msgid "Add Rule"
+msgstr "Dodaj regułę"
+
+msgid "Add Security Service"
+msgstr "Dodaj usługę bezpieczeństwa"
+
+msgid "Add Share Snapshot Rule"
+msgstr "Dodaj regułę migawki udziału"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Dodaj regułę dostępu do udziału: reguła „ip” oznacza adres IPv4 lub IPv6, "
+"reguła „user” – nazwę użytkownika lub grupę użytkowników, a reguła „cephx” – "
+"identyfikator uwierzytelniania Ceph."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Dodaj regułę dostępu do migawki: reguła „ip” oznacza adres IP, reguła „user” "
+"– nazwę użytkownika lub grupę użytkowników, reguła „cephx” – identyfikator "
+"uwierzytelniania Ceph, a reguła „cert” – certyfikat."
+
+msgid "Add rule"
+msgstr "Dodaj regułę"
+
+msgid "Add security services to share network."
+msgstr "Dodaj usługi bezpieczeństwa do sieci udziałów."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Wszystkie pary key=value w polu wejściowym zostaną ustawione jako metadane."
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr "Wszystkie klucze i wartości muszą mieć długość od 1 do 255."
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr ""
+"Wszystkie pary w polu po lewej stronie są ustawione dla tych metadanych."
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr ""
+"Wszystkie pary w polu po lewej stronie są ustawione dla tego typu grupy "
+"udziałów."
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr ""
+"Wszystkie pary w polu po lewej stronie są ustawione dla tego typu udziału."
+
+msgid "Allow project access to share group type."
+msgstr "Zezwól projektom na dostęp do typu grupy udziałów."
+
+msgid "Allow project access to share type."
+msgstr "Zezwól projektom na dostęp do typu udziału."
+
+msgid "At least one security service must be specified."
+msgstr "Należy podać co najmniej jedną usługę bezpieczeństwa."
+
+msgid "At least one share type must be specified."
+msgstr "Należy podać co najmniej jeden typ udziału."
+
+msgid "Availability Zone"
+msgstr "Strefa dostępności"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "Dostępne"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "Dostępne"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "Dostępne"
+
+msgid "Available networks"
+msgstr "Dostępne sieci"
+
+msgid "Available projects"
+msgstr "Dostępne projekty"
+
+msgid "Available security services"
+msgstr "Dostępne usługi bezpieczeństwa"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Cancel Migration"
+msgstr "Anuluj migrację"
+
+msgid "Cancel migration"
+msgstr "Anuluj migrację"
+
+msgid "Cancel migration of a Share"
+msgstr "Anuluj migrację udziału"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Anuluje trwającą migrację udziału. <br> <br> Jest to odpowiednik polecenia "
+"<tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"Nie można zmienić rozmiaru na %(new)i GiB. Dostępne jest tylko %(avail)i GiB."
+
+msgid "Capabilities"
+msgstr "Możliwości"
+
+msgid "Choose a snapshot"
+msgstr "Wybierz migawkę"
+
+msgid "Complete Migration"
+msgstr "Ukończ migrację"
+
+msgid "Complete migration"
+msgstr "Ukończ migrację"
+
+msgid "Complete migration of a Share"
+msgstr "Ukończ migrację udziału"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Kończy trwającą migrację udziału na inny host Manila. Należy się spodziewać, "
+"że ta operacja spowoduje zakłócenia. <br> <br> Jest to odpowiednik polecenia "
+"<tt>'openstack share migration complete'</tt>."
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "Potwierdź anulowanie migracji udziału"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "Potwierdź ukończenie migracji udziału"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr "Potwierdź pobranie postępu migracji udziału"
+
+msgid "Confirm Password"
+msgstr "Potwierdź hasło"
+
+msgid "Confirm Unmanage Share"
+msgstr "Potwierdź zaprzestanie zarządzania udziałem"
+
+msgid "Consistent snapshots are supported"
+msgstr "Spójne migawki są obsługiwane"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Spójne migawki są obsługiwane na poziomie pamięci masowej <b>%(level)s</b>"
+
+msgid "Create"
+msgstr "Utwórz"
+
+msgid "Create Group Share Type"
+msgstr "Utwórz typ grupy udziałów"
+
+msgid "Create Replica"
+msgstr "Utwórz replikę"
+
+msgid "Create Security Service"
+msgstr "Utwórz usługę bezpieczeństwa"
+
+msgid "Create Share"
+msgstr "Utwórz udział"
+
+msgid "Create Share Group"
+msgstr "Utwórz grupę udziałów"
+
+msgid "Create Share Group Snapshot"
+msgstr "Utwórz migawkę grupy udziałów"
+
+msgid "Create Share Group Type"
+msgstr "Utwórz typ grupy udziałów"
+
+msgid "Create Share Network"
+msgstr "Utwórz sieć udziałów"
+
+msgid "Create Share Network Subnet"
+msgstr "Utwórz podsieć sieci udziałów"
+
+msgid "Create Share Replica"
+msgstr "Utwórz replikę udziału"
+
+msgid "Create Share Snapshot"
+msgstr "Utwórz migawkę udziału"
+
+msgid "Create Share Type"
+msgstr "Utwórz typ udziału"
+
+msgid "Create Subnet"
+msgstr "Utwórz podsieć"
+
+msgid "Create a Share"
+msgstr "Utwórz udział"
+
+msgid "Create share replica in specific availability zone."
+msgstr "Utwórz replikę udziału w określonej strefie dostępności."
+
+msgid "Created"
+msgstr "Utworzono"
+
+msgid "Created At"
+msgstr "Utworzono"
+
+msgid "Created At:"
+msgstr "Utworzono:"
+
+msgid "Created at"
+msgstr "Utworzono"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Utworzono sieć udziałów „%s”."
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "Tworzenie"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "Tworzenie"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "Tworzenie"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "Tworzenie"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "Tworzenie repliki udziału „%s”."
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "Tworzenie reguły dla „%s”"
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "Tworzenie udziału „%s”"
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "Tworzenie grupy udziałów „%s”"
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "Tworzenie migawki grupy udziałów „%s”."
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "Tworzenie migawki udziału „%s”."
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "Tworzenie reguły migawki dla „%s”"
+
+msgid "Current Size (GiB)"
+msgstr "Bieżący rozmiar (GiB)"
+
+msgid "DNS IP"
+msgstr "Adres IP DNS"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Usuń blokadę"
+msgstr[1] "Usuń blokady"
+msgstr[2] "Usuń blokady"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "Usuń replikę"
+msgstr[1] "Usuń repliki"
+msgstr[2] "Usuń repliki"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "Usuń regułę"
+msgstr[1] "Usuń reguły"
+msgstr[2] "Usuń reguły"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "Usuń usługę bezpieczeństwa"
+msgstr[1] "Usuń usługi bezpieczeństwa"
+msgstr[2] "Usuń usługi bezpieczeństwa"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "Usuń udział"
+msgstr[1] "Usuń udziały"
+msgstr[2] "Usuń udziały"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "Usuń grupę udziałów"
+msgstr[1] "Usuń grupy udziałów"
+msgstr[2] "Usuń grupy udziałów"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "Usuń migawkę grupy udziałów"
+msgstr[1] "Usuń migawki grup udziałów"
+msgstr[2] "Usuń migawki grup udziałów"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "Usuń typ grupy udziałów"
+msgstr[1] "Usuń typy grup udziałów"
+msgstr[2] "Usuń typy grup udziałów"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "Usuń sieć udziałów"
+msgstr[1] "Usuń sieci udziałów"
+msgstr[2] "Usuń sieci udziałów"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "Usuń serwer udziałów"
+msgstr[1] "Usuń serwery udziałów"
+msgstr[2] "Usuń serwery udziałów"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "Usuń migawkę udziału"
+msgstr[1] "Usuń migawki udziałów"
+msgstr[2] "Usuń migawki udziałów"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "Usuń regułę migawki udziału"
+msgstr[1] "Usuń reguły migawki udziału"
+msgstr[2] "Usuń reguły migawki udziału"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "Usuń typ udziału"
+msgstr[1] "Usuń typy udziałów"
+msgstr[2] "Usuń typy udziałów"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "Usuń migawkę"
+msgstr[1] "Usuń migawki"
+msgstr[2] "Usuń migawki"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Usuń wiadomość użytkownika"
+msgstr[1] "Usuń wiadomości użytkownika"
+msgstr[2] "Usuń wiadomości użytkownika"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Usunięto blokadę"
+msgstr[1] "Usunięto blokady"
+msgstr[2] "Usunięto blokady"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "Usunięto replikę"
+msgstr[1] "Usunięto repliki"
+msgstr[2] "Usunięto repliki"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "Usunięto regułę"
+msgstr[1] "Usunięto reguły"
+msgstr[2] "Usunięto reguły"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "Usunięto usługę bezpieczeństwa"
+msgstr[1] "Usunięto usługi bezpieczeństwa"
+msgstr[2] "Usunięto usługi bezpieczeństwa"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "Usunięto udział"
+msgstr[1] "Usunięto udziały"
+msgstr[2] "Usunięto udziały"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "Usunięto grupę udziałów"
+msgstr[1] "Usunięto grupy udziałów"
+msgstr[2] "Usunięto grupy udziałów"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "Usunięto migawkę grupy udziałów"
+msgstr[1] "Usunięto migawki grup udziałów"
+msgstr[2] "Usunięto migawki grup udziałów"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "Usunięto typ grupy udziałów"
+msgstr[1] "Usunięto typy grup udziałów"
+msgstr[2] "Usunięto typy grup udziałów"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "Usunięto sieć udziałów"
+msgstr[1] "Usunięto sieci udziałów"
+msgstr[2] "Usunięto sieci udziałów"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "Usunięto serwer udziałów"
+msgstr[1] "Usunięto serwery udziałów"
+msgstr[2] "Usunięto serwery udziałów"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "Usunięto migawkę udziału"
+msgstr[1] "Usunięto migawki udziałów"
+msgstr[2] "Usunięto migawki udziałów"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "Usunięto regułę migawki udziału"
+msgstr[1] "Usunięto reguły migawki udziału"
+msgstr[2] "Usunięto reguły migawki udziału"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "Usunięto typ udziału"
+msgstr[1] "Usunięto typy udziałów"
+msgstr[2] "Usunięto typy udziałów"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "Usunięto migawkę"
+msgstr[1] "Usunięto migawki"
+msgstr[2] "Usunięto migawki"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Usunięto wiadomość użytkownika"
+msgstr[1] "Usunięto wiadomości użytkownika"
+msgstr[2] "Usunięto wiadomości użytkownika"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "Usuwanie"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "Usuwanie"
+
+msgid "Description"
+msgstr "Opis"
+
+msgid "Description:"
+msgstr "Opis:"
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "Docelowy host i pula, do których zostanie zmigrowany udział."
+
+msgid "Domain"
+msgstr "Domena"
+
+msgid "Driver handles share servers"
+msgstr "Sterownik obsługuje serwery udziałów"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr "Opcje sterownika („volume_id” dla sterownika Generic itp.)"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "Zduplikowane klucze: „%s”."
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Edit Export Location Metadata"
+msgstr "Edytuj metadane lokalizacji eksportu"
+
+msgid "Edit Lock"
+msgstr "Edytuj blokadę"
+
+msgid "Edit Lock Reason"
+msgstr "Edytuj powód blokady"
+
+msgid "Edit Metadata"
+msgstr "Edytuj metadane"
+
+msgid "Edit Rule Metadata"
+msgstr "Edytuj metadane reguły"
+
+msgid "Edit Security Service"
+msgstr "Edytuj usługę bezpieczeństwa"
+
+msgid "Edit Share"
+msgstr "Edytuj udział"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Edytuj metadane lokalizacji eksportu udziału"
+
+msgid "Edit Share Metadata"
+msgstr "Edytuj metadane udziału"
+
+msgid "Edit Share Network"
+msgstr "Edytuj sieć udziałów"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Edytuj metadane podsieci sieci udziałów"
+
+msgid "Edit Share Snapshot"
+msgstr "Edytuj migawkę udziału"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Edytuj metadane migawki udziału"
+
+msgid "Edit Share network"
+msgstr "Edytuj sieć udziałów"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr ""
+"Wymusza migrację migawek udziału do miejsca docelowego. Jeśli ustawiono True,"
+" migracja wspomagana przez hosta nie zostanie podjęta."
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr ""
+"Wymusza migrację bez zakłóceń. Jeśli ustawiono True, migracja wspomagana "
+"przez hosta nie zostanie podjęta."
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Wymusza zachowanie możliwości zapisu w udziale podczas przenoszenia "
+"zawartości. Jeśli ustawiono True, migracja wspomagana przez hosta nie "
+"zostanie podjęta."
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Wymusza zachowanie wszystkich metadanych plików podczas przenoszenia "
+"zawartości. Jeśli ustawiono True, migracja wspomagana przez hosta nie "
+"zostanie podjęta."
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr ""
+"Wymusza migrację wspomaganą przez hosta, która pomija optymalizacje "
+"sterownika."
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "Błąd"
+
+msgid "Expected only pairs of key=value."
+msgstr "Dozwolone są tylko pary klucz=wartość."
+
+msgid "Expires at"
+msgstr "Wygasa"
+
+msgid "Export Locations"
+msgstr "Lokalizacje eksportu"
+
+msgid "Export location"
+msgstr "Lokalizacja eksportu"
+
+msgid "Export location metadata updated."
+msgstr "Zaktualizowano metadane lokalizacji eksportu."
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr "Lokalizacja eksportu udziału. Przykład dla NFS: 1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "Lokalizacje eksportu"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "Błąd powiększania"
+
+msgid "Extra Spec"
+msgstr "Dodatkowa specyfikacja"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr ""
+"Dodatkowa specyfikacja „driver_handles_share_servers” jest wymagana i powinna"
+" mieć wartość logiczną."
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr ""
+"Dodatkowa specyfikacja „driver_handles_share_servers” jest wymagana i powinna"
+" mieć wartość logiczną."
+
+msgid "Extra specs"
+msgstr "Dodatkowe specyfikacje"
+
+msgid "Force Host Assisted Migration"
+msgstr "Wymuś migrację wspomaganą przez hosta"
+
+msgid "From here you can modify name and description of a security service."
+msgstr "W tym miejscu można zmodyfikować nazwę i opis usługi bezpieczeństwa."
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr "W tym miejscu można zmodyfikować nazwę i opis migawki grupy udziałów."
+
+msgid "From here you can modify name and description of a share network."
+msgstr "W tym miejscu można zmodyfikować nazwę i opis sieci udziałów."
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr "W tym miejscu można zmodyfikować nazwę i opis migawki."
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr ""
+"W tym miejscu można zmodyfikować nazwę, opis i widoczność grupy udziałów."
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr "W tym miejscu można zmodyfikować nazwę, opis i widoczność udziału."
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"W tym miejscu można zmodyfikować nazwę, opis, dodatkowe specyfikacje i "
+"widoczność typu udziału."
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "W tym miejscu można przywrócić udział do jego najnowszej migawki."
+
+msgid "From here you can update share network info. "
+msgstr "W tym miejscu można zaktualizować informacje o sieci udziałów."
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr ""
+"W tym miejscu można zaktualizować domyślne limity udziałów (wartości "
+"maksymalne)."
+
+msgid "Get Migration Progress"
+msgstr "Pobierz postęp migracji"
+
+msgid "Get migration progress"
+msgstr "Pobierz postęp migracji"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr ""
+"Nieprawidłowa wartość pola „driver_options”. Dozwolone są tylko pary "
+"klucz=wartość."
+
+msgid "Group specs"
+msgstr "Specyfikacje grupy"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "W tym miejscu można zmodyfikować dodatkowe specyfikacje typu udziału."
+
+msgid "Here can be modified group specs for share group type."
+msgstr ""
+"W tym miejscu można zmodyfikować specyfikacje grupy dla typu grupy udziałów."
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Host of share"
+msgstr "Host udziału"
+
+msgid "Host to migrate share"
+msgstr "Host, na który ma zostać zmigrowany udział"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr ""
+"Host, na którym znajduje się udział, na przykład: some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr ""
+"Nieprawidłowa wartość wymaganej dodatkowej specyfikacji "
+"„spec_driver_handles_share_servers”. Dozwolone wartości to %s. Wielkość liter"
+" nie ma znaczenia."
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "W użyciu"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "W użyciu"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "Nieaktywny"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Nieprawidłowy format: każdy wiersz musi zawierać parę „key=value”. Jeśli "
+"celem było usunięcie klucza, upewnij się, że ten klucz istnieje."
+
+msgid "Is admin only"
+msgstr "Tylko dla administratora"
+
+msgid "Is admin only:"
+msgstr "Tylko dla administratora:"
+
+msgid "Is default"
+msgstr "Domyślny"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "Klucz „%s” ma nieprawidłową długość."
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "Klucz nie może zawierać spacji. Patrz ciąg „%s”."
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "Klucze nie mogą zawierać spacji. Błąd w „%s”."
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Lock Reason"
+msgstr "Powód blokady"
+
+msgid "Lock reason updated successfully."
+msgstr "Pomyślnie zaktualizowano powód blokady."
+
+msgid "Locked Access Rules"
+msgstr "Zablokowane reguły dostępu"
+
+msgid "Locked Shares"
+msgstr "Zablokowane udziały"
+
+msgid "Make visible to users from all projects"
+msgstr "Udostępnij użytkownikom ze wszystkich projektów"
+
+msgid "Manage"
+msgstr "Zarządzaj"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "Błąd objęcia zarządzaniem"
+
+msgid "Manage Replicas"
+msgstr "Zarządzaj replikami"
+
+msgid "Manage Rules"
+msgstr "Zarządzaj regułami"
+
+msgid "Manage Share"
+msgstr "Zarządzaj udziałem"
+
+msgid "Manage Share Group Type Access"
+msgstr "Zarządzaj dostępem do typu grupy udziałów"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "Zarządzaj regułami migawki udziału"
+
+msgid "Manage Share Type Access"
+msgstr "Zarządzaj dostępem do typu udziału"
+
+msgid "Message"
+msgstr "Wiadomość"
+
+msgid "Message Level"
+msgstr "Poziom wiadomości"
+
+msgid "Metadata"
+msgstr "Metadane"
+
+msgid "Migrate Share"
+msgstr "Migruj udział"
+
+msgid "Migrate a Share"
+msgstr "Migruj udział"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Migruje istniejący udział na inny host Manila. Wszystkie dane udziału zostaną"
+" przeniesione z jednego hosta na drugi. <br> <br> Jest to odpowiednik "
+"polecenia <tt>'openstack share migration start'</tt>."
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "Migrowanie"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "Cel migracji"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr "Postęp migracji udziału %(name)s: %(progress)s procent."
+
+msgid "Mount snapshot support"
+msgstr "Obsługa montowania migawek"
+
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "Name:"
+msgstr "Nazwa:"
+
+msgid "Network handling enabled:"
+msgstr "Włączona obsługa sieci:"
+
+msgid "Networks"
+msgstr "Sieci"
+
+msgid "Neutron Network"
+msgstr "Sieć Neutron"
+
+msgid "Neutron Subnet"
+msgstr "Podsieć Neutron"
+
+msgid "New Size (GiB)"
+msgstr "Nowy rozmiar (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "Nowa sieć udziałów dla zmigrowanego udziału"
+
+msgid "New share type to be set in migrating share"
+msgstr "Nowy typ udziału dla migrowanego udziału"
+
+msgid "New size must be different from the existing size"
+msgstr "Nowy rozmiar musi różnić się od bieżącego"
+
+msgid "No projects found."
+msgstr "Nie znaleziono projektów."
+
+msgid "No projects selected."
+msgstr "Nie wybrano projektów."
+
+msgid "No security services found."
+msgstr "Nie znaleziono usług bezpieczeństwa."
+
+msgid "No security services selected."
+msgstr "Nie wybrano usług bezpieczeństwa."
+
+msgid "No source, empty share"
+msgstr "Brak źródła, pusty udział"
+
+msgid "No source, empty share group"
+msgstr "Brak źródła, pusta grupa udziałów"
+
+msgid "Nondisruptive"
+msgstr "Bez zakłóceń"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "Number of Share Snapshots"
+msgstr "Liczba migawek udziałów"
+
+msgid "Number of Shares"
+msgstr "Liczba udziałów"
+
+msgid "Obtain Migration Progress"
+msgstr "Pobierz postęp migracji"
+
+msgid "Obtain migration progress of a Share"
+msgstr "Pobierz postęp migracji udziału"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Pobiera postęp trwającej migracji udziału. <br> <br> Jest to odpowiednik "
+"polecenia <tt>'openstack share migration show'</tt>."
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "Jeden wiersz – jedna akcja. Puste ciągi zostaną zignorowane."
+
+msgid "Organizational Unit"
+msgstr "Jednostka organizacyjna"
+
+msgid "Overview"
+msgstr "Przegląd"
+
+msgid "Parent Share"
+msgstr "Udział nadrzędny"
+
+msgid "Password"
+msgstr "Hasło"
+
+msgid "Passwords do not match."
+msgstr "Hasła nie pasują do siebie."
+
+msgid "Path"
+msgstr "Ścieżka"
+
+msgid "Path:"
+msgstr "Ścieżka:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr "Opis formularza zarządzania dostępem do typów grup udziałów."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "Opis formularza zarządzania dostępem do typów udziałów."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Wybierz nazwę nowej migawki, która zostanie utworzona z grupy udziałów "
+"<b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Preferowana"
+
+msgid "Preferred:"
+msgstr "Preferowana:"
+
+msgid "Preserve Metadata"
+msgstr "Zachowaj metadane"
+
+msgid "Preserve Snapshots"
+msgstr "Zachowaj migawki"
+
+msgid "Private"
+msgstr "Prywatny"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project ID"
+msgstr "ID projektu"
+
+msgid "Projects with access to share group type"
+msgstr "Projekty z dostępem do typu grupy udziałów"
+
+msgid "Projects with access to share type"
+msgstr "Projekty z dostępem do typu udziału"
+
+msgid "Protocol"
+msgstr "Protokół"
+
+msgid "Public"
+msgstr "Publiczny"
+
+msgid "Quota Name"
+msgstr "Nazwa limitu"
+
+msgid "Replica Details"
+msgstr "Szczegóły repliki"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "Szczegóły repliki: %(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "Stan replikacji"
+
+msgid "Replica state"
+msgstr "Stan replikacji"
+
+msgid "Replicas"
+msgstr "Repliki"
+
+msgid "Request ID"
+msgstr "ID żądania"
+
+msgid "Reset Replica State"
+msgstr "Resetuj stan replikacji repliki"
+
+msgid "Reset Replica Status"
+msgstr "Resetuj stan repliki"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr "Resetuj stan migawki grupy udziałów"
+
+msgid "Reset Share Group Status"
+msgstr "Resetuj stan grupy udziałów"
+
+msgid "Reset Status"
+msgstr "Resetuj stan"
+
+msgid "Reset replica state"
+msgstr "Resetuj stan replikacji repliki"
+
+msgid "Reset replica status"
+msgstr "Resetuj stan repliki"
+
+msgid "Reset share replica's state with ID"
+msgstr "Resetuj stan replikacji repliki udziału o ID"
+
+msgid "Reset share replica's status with ID"
+msgstr "Resetuj stan repliki udziału o ID"
+
+msgid "Reset state"
+msgstr "Resetuj stan replikacji"
+
+msgid "Reset status"
+msgstr "Resetuj stan"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "Resetuj stan migawki grupy udziałów <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Resetuj stan grupy udziałów <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr ""
+"Resetowanie stanu replikacji repliki („%(id)s”) z „%(from)s” na „%(to)s”."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "Resetowanie stanu repliki („%(id)s”) z „%(from)s” na „%(to)s”."
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "Resetowanie stanu grupy udziałów („%(id)s”) z „%(from)s” na „%(to)s”."
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Resetowanie stanu migawki grupy udziałów („%(id)s”) z „%(from)s” na „%(to)s”."
+
+msgid "Resize"
+msgstr "Zmień rozmiar"
+
+msgid "Resize Share"
+msgstr "Zmień rozmiar udziału"
+
+msgid "Resize the size of a share."
+msgstr "Zmień rozmiar udziału."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Zmieniono rozmiar udziału „%s”"
+
+msgid "Resource Action"
+msgstr "Akcja zasobu"
+
+msgid "Resource ID"
+msgstr "ID zasobu"
+
+msgid "Resource Locks"
+msgstr "Blokady zasobów"
+
+msgid "Resource Type"
+msgstr "Typ zasobu"
+
+msgid "Resync"
+msgstr "Synchronizuj ponownie"
+
+msgid "Resync Replica"
+msgstr "Synchronizuj replikę ponownie"
+
+msgid "Resync replica"
+msgstr "Synchronizuj replikę ponownie"
+
+msgid "Resync share replica with ID"
+msgstr "Zsynchronizować ponownie replikę udziału o ID"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "Ponowna synchronizacja repliki „%s”"
+
+msgid "Revert Share"
+msgstr "Przywróć udział"
+
+msgid "Revert Share to a Snapshot"
+msgstr "Przywróć udział do migawki"
+
+msgid "Revert share to a snapshot"
+msgstr "Przywróć udział do migawki"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "Błąd przywracania"
+
+msgid "Rules"
+msgstr "Reguły"
+
+msgid "Save Changes"
+msgstr "Zapisz zmiany"
+
+msgid "Security Service Details"
+msgstr "Szczegóły usługi bezpieczeństwa"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "Szczegóły usługi bezpieczeństwa: %(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "Przegląd usługi bezpieczeństwa"
+
+msgid "Security Services"
+msgstr "Usługi bezpieczeństwa"
+
+msgid "Security services within share network"
+msgstr "Usługi bezpieczeństwa w sieci udziałów"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Wybierz parametry grupy udziałów, którą chcesz utworzyć."
+
+msgid "Select parameters of share you want to create."
+msgstr "Wybierz parametry udziału, który chcesz utworzyć."
+
+msgid "Selected Networks"
+msgstr "Wybrane sieci"
+
+msgid "Selected Projects"
+msgstr "Wybrane projekty"
+
+msgid "Selected projects"
+msgstr "Wybrane projekty"
+
+msgid "Selected security services"
+msgstr "Wybrane usługi bezpieczeństwa"
+
+msgid "Server"
+msgstr "Serwer"
+
+msgid "Set Replica as Active"
+msgstr "Ustaw replikę jako aktywną"
+
+msgid "Set as Active"
+msgstr "Ustaw jako aktywną"
+
+msgid "Set maximum quotas for the project."
+msgstr "Ustawienie maksymalnych limitów dla projektu."
+
+msgid "Set share replica with ID"
+msgstr "Ustawić replikę udziału o ID"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "Ustawianie repliki „%s” jako aktywnej..."
+
+msgid "Share"
+msgstr "Udział"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr "Pomyślnie przywrócono udział „%(s)s” do migawki „%(ss)s”"
+
+msgid "Share Details"
+msgstr "Szczegóły udziału"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "Szczegóły udziału: %(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "Szczegóły udziału: %(share_name)s"
+
+msgid "Share Group"
+msgstr "Grupa udziałów"
+
+msgid "Share Group Details"
+msgstr "Szczegóły grupy udziałów"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "Szczegóły grupy udziałów: %s"
+
+msgid "Share Group Name"
+msgstr "Nazwa grupy udziałów"
+
+msgid "Share Group Overview"
+msgstr "Przegląd grupy udziałów"
+
+msgid "Share Group Snapshot"
+msgstr "Migawka grupy udziałów"
+
+msgid "Share Group Snapshot Details"
+msgstr "Szczegóły migawki grupy udziałów"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr "Szczegóły migawki grupy udziałów: %(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "Przegląd migawki grupy udziałów"
+
+msgid "Share Group Snapshots"
+msgstr "Migawki grup udziałów"
+
+msgid "Share Group Type"
+msgstr "Typ grupy udziałów"
+
+msgid "Share Group Type ID:"
+msgstr "ID typu grupy udziałów:"
+
+msgid "Share Group Type Name:"
+msgstr "Nazwa typu grupy udziałów:"
+
+msgid "Share Group Type Specs:"
+msgstr "Specyfikacje typu grupy udziałów:"
+
+msgid "Share Group Types"
+msgstr "Typy grup udziałów"
+
+msgid "Share Groups"
+msgstr "Grupy udziałów"
+
+msgid "Share ID"
+msgstr "ID udziału"
+
+msgid "Share Instance Details"
+msgstr "Szczegóły instancji udziału"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "Szczegóły instancji udziału: %s"
+
+msgid "Share Instance Overview"
+msgstr "Przegląd instancji udziału"
+
+msgid "Share Instances"
+msgstr "Instancje udziałów"
+
+msgid "Share Limits"
+msgstr "Limity udziałów"
+
+msgid "Share Name"
+msgstr "Nazwa udziału"
+
+msgid "Share Network"
+msgstr "Sieć udziałów"
+
+msgid "Share Network Details"
+msgstr "Szczegóły sieci udziałów"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "Szczegóły sieci udziałów: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "ID sieci udziałów"
+
+msgid "Share Network Info"
+msgstr "Informacje o sieci udziałów"
+
+msgid "Share Network Overview"
+msgstr "Przegląd sieci udziałów"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Zaktualizowano metadane podsieci sieci udziałów."
+
+msgid "Share Networks"
+msgstr "Sieci udziałów"
+
+msgid "Share Overview"
+msgstr "Przegląd udziału"
+
+msgid "Share Protocol"
+msgstr "Protokół udziału"
+
+msgid "Share Quotas"
+msgstr "Limity udziałów"
+
+msgid "Share Replica ID"
+msgstr "ID repliki udziału"
+
+msgid "Share Replica ID:"
+msgstr "ID repliki udziału:"
+
+msgid "Share Replica Overview"
+msgstr "Przegląd repliki udziału"
+
+msgid "Share Replicas"
+msgstr "Repliki udziału"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "Repliki udziału: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "Reguły udziału"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "Reguły udziału: %(share_display_name)s"
+
+msgid "Share Server"
+msgstr "Serwer udziałów"
+
+msgid "Share Server Details"
+msgstr "Szczegóły serwera udziałów"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "Szczegóły serwera udziałów: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "ID serwera udziałów"
+
+msgid "Share Server Overview"
+msgstr "Przegląd serwera udziałów"
+
+msgid "Share Servers"
+msgstr "Serwery udziałów"
+
+msgid "Share Snapshot Details"
+msgstr "Szczegóły migawki udziału"
+
+msgid "Share Snapshot Name"
+msgstr "Nazwa migawki udziału"
+
+msgid "Share Snapshot Overview"
+msgstr "Przegląd migawki udziału"
+
+msgid "Share Snapshot Rules"
+msgstr "Reguły migawki udziału"
+
+msgid "Share Snapshot gigabytes"
+msgstr "Gigabajty migawek udziałów"
+
+msgid "Share Snapshots"
+msgstr "Migawki udziałów"
+
+msgid "Share Snapshots Storage"
+msgstr "Przestrzeń migawek udziałów"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Migawki udziałów służą do przechowywania zmian w udziałach i do tworzenia "
+"udziałów."
+
+msgid "Share Source"
+msgstr "Źródło udziału"
+
+msgid "Share Storage"
+msgstr "Przestrzeń udziałów"
+
+msgid "Share Type"
+msgstr "Typ udziału"
+
+msgid "Share Type Name:"
+msgstr "Nazwa typu udziału:"
+
+msgid "Share Type Visibility:"
+msgstr "Widoczność typu udziału:"
+
+msgid "Share Types"
+msgstr "Typy udziałów"
+
+msgid "Share Types (multiple available)"
+msgstr "Typy udziałów (dostępnych wiele)"
+
+msgid "Share Types (one available)"
+msgstr "Typy udziałów (dostępny jeden)"
+
+msgid "Share gigabytes"
+msgstr "Gigabajty udziałów"
+
+msgid "Share name to be assigned"
+msgstr "Nazwa, która ma zostać nadana udziałowi"
+
+msgid "Share network"
+msgstr "Sieć udziałów"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Sieci udziałów zawierają dane sieciowe używane do utworzenia instancji "
+"usługi, na której będą udostępniane udziały."
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "Replika udziału %s została usunięta."
+
+msgid "Share server"
+msgstr "Serwer udziałów"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr ""
+"Rozmiar udziału musi być równy rozmiarowi migawki lub od niego większy "
+"(%sGiB)"
+
+msgid "Share snapshot gigabytes"
+msgstr "Gigabajty migawek udziałów"
+
+msgid "Share snapshots"
+msgstr "Migawki udziałów"
+
+msgid "Share type"
+msgstr "Typ udziału"
+
+msgid "Share types"
+msgstr "Typy udziałów"
+
+msgid "Shares"
+msgstr "Udziały"
+
+msgid "Shares on this server"
+msgstr "Udziały na tym serwerze"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Błąd zmniejszania"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "Rozmiar"
+
+msgid "Size (GiB)"
+msgstr "Rozmiar (GiB)"
+
+msgid "Snapshot"
+msgstr "Migawka"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "Szczegóły migawki: %(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "ID migawki"
+
+msgid "Snapshot Overview"
+msgstr "Przegląd migawki"
+
+msgid "Snapshot Replica ID:"
+msgstr "ID repliki migawki:"
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "Reguły migawki: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Zaktualizowano metadane migawki."
+
+msgid "Source"
+msgstr "Źródło"
+
+msgid "Source Share Group"
+msgstr "Źródłowa grupa udziałów"
+
+msgid "Source Share Group Snapshot"
+msgstr "Źródłowa migawka grupy udziałów"
+
+msgid "Source Type"
+msgstr "Typ źródła"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Podaj strefę dostępności lub istniejącą podsieć. Jeśli nie podano żadnych "
+"szczegółów, automatycznie zostanie utworzona domyślna podsieć bez strefy "
+"dostępności.<br><br><b>Metadane:</b> opcjonalne klucze i wartości metadanych "
+"rozdzielone znakiem „=”, po jednej parze w wierszu. Na przykład key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr ""
+"Podaj nową sieć udziałów dla udziału. Nie podawaj tego parametru, jeśli "
+"migrowany udział ma pozostać w bieżącej sieci udziałów."
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr ""
+"Podaj nowy typ udziału. Nie podawaj tego parametru, jeśli migrowany udział ma"
+" zachować bieżący typ udziału."
+
+msgid "Specs"
+msgstr "Specyfikacja"
+
+msgid "Start migration"
+msgstr "Rozpocznij migrację"
+
+msgid "Status"
+msgstr "Stan"
+
+msgid "Status:"
+msgstr "Stan:"
+
+msgid "Submit"
+msgstr "Wyślij"
+
+msgid "Subnet"
+msgstr "Podsieć"
+
+msgid "Subnets"
+msgstr "Podsieci"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "Pomyślnie utworzono usługę bezpieczeństwa: %s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "Pomyślnie utworzono typ grupy udziałów: %s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Pomyślnie utworzono podsieć dla sieci udziałów: %s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "Pomyślnie utworzono sieć udziałów: %s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "Pomyślnie utworzono typ udziału: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "Pomyślnie wysłano żądanie anulowania migracji udziału: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "Pomyślnie wysłano żądanie ukończenia migracji udziału: %s."
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr "Pomyślnie wysłano żądanie objęcia udziału zarządzaniem: %s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr "Pomyślnie wysłano żądanie migracji udziału: %s."
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr "Pomyślnie wysłano żądanie zaprzestania zarządzania udziałem: %s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr ""
+"Pomyślnie zaktualizowano specyfikacje grupy dla typu grupy udziałów „%s”."
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "Pomyślnie zaktualizowano usługę bezpieczeństwa „%s”"
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Pomyślnie zaktualizowano typ udziału „%s”."
+
+msgid "Task state"
+msgstr "Stan zadania"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "Przekroczono limit czasu zmiany rozmiaru. Spróbuj ponownie."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"Sterowniki zaplecza mogą używać usługi bezpieczeństwa do konfigurowania "
+"klientów, aby korzystanie z udziału było bezpieczniejsze."
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr "Typ grupy udziałów określa cechy zaplecza grup udziałów."
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr "Rozmiar udziału nie może być mniejszy niż rozmiar migawki (%sGiB)"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "Typ udziału określa cechy zaplecza udziałów."
+
+msgid "To add extra specs use:"
+msgstr "Aby dodać dodatkowe specyfikacje, użyj:"
+
+msgid "To add extra-specs use:"
+msgstr "Aby dodać dodatkowe specyfikacje, użyj:"
+
+msgid "To add group specs use:"
+msgstr "Aby dodać specyfikacje grupy, użyj:"
+
+msgid "To add group-specs use:"
+msgstr "Aby dodać specyfikacje grupy, użyj:"
+
+msgid "To add metadata use:"
+msgstr "Aby dodać metadane, użyj:"
+
+msgid "To unset extra specs use:"
+msgstr "Aby usunąć dodatkowe specyfikacje, użyj:"
+
+msgid "To unset group specs use:"
+msgstr "Aby usunąć specyfikacje grupy, użyj:"
+
+msgid "To unset metadata use:"
+msgstr "Aby usunąć metadane, użyj:"
+
+msgid "Total Gibibytes"
+msgstr "Łącznie gibibajtów"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Unable to add rule."
+msgstr "Nie można dodać reguły."
+
+msgid "Unable to add snapshot rule."
+msgstr "Nie można dodać reguły migawki."
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr "W tej chwili nie można anulować migracji udziału %s."
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "Nie można ukończyć migracji udziału %s."
+
+msgid "Unable to create security service."
+msgstr "Nie można utworzyć usługi bezpieczeństwa."
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Nie można utworzyć udziału %s."
+
+msgid "Unable to create share group snapshot."
+msgstr "Nie można utworzyć migawki grupy udziałów."
+
+msgid "Unable to create share group type."
+msgstr "Nie można utworzyć typu grupy udziałów."
+
+msgid "Unable to create share group."
+msgstr "Nie można utworzyć grupy udziałów."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Nie można utworzyć sieci udziałów „%s”."
+
+msgid "Unable to create share network subnet."
+msgstr "Nie można utworzyć podsieci sieci udziałów."
+
+msgid "Unable to create share network."
+msgstr "Nie można utworzyć sieci udziałów."
+
+msgid "Unable to create share replica."
+msgstr "Nie można utworzyć repliki udziału."
+
+msgid "Unable to create share snapshot."
+msgstr "Nie można utworzyć migawki udziału."
+
+msgid "Unable to create share type."
+msgstr "Nie można utworzyć typu udziału."
+
+msgid "Unable to create share."
+msgstr "Nie można utworzyć udziału."
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Nie można usunąć wiadomości „%s”"
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "Nie można usunąć repliki „%s”."
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "Nie można usunąć reguły „%s”."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Nie można usunąć udziału „%s”."
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr ""
+"Nie można usunąć migawki grupy udziałów „%s”. Zależy od niej co najmniej "
+"jedna grupa udziałów."
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr ""
+"Nie można usunąć migawki „%s”. Zależy od niej co najmniej jeden udział."
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "Nie można usunąć reguły migawki „%s”."
+
+msgid "Unable to get information about share group type access."
+msgstr "Nie można pobrać informacji o dostępie do typu grupy udziałów."
+
+msgid "Unable to get information about share type access."
+msgstr "Nie można pobrać informacji o dostępie do typu udziału."
+
+msgid "Unable to get list of projects."
+msgstr "Nie można pobrać listy projektów."
+
+msgid "Unable to get manila default quota."
+msgstr "Nie można pobrać domyślnego limitu usługi Manila."
+
+msgid "Unable to get the security services hosts"
+msgstr "Nie można pobrać hostów usług bezpieczeństwa"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr ""
+"Nie można pobrać podanej grupy udziałów „%s” w celu utworzenia migawki."
+
+msgid "Unable to initialize neutron networks."
+msgstr "Nie można zainicjować sieci Neutron."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Nie można zainicjować podsieci Neutron."
+
+msgid "Unable to load the specified share group snapshot."
+msgstr "Nie można wczytać podanej migawki grupy udziałów."
+
+msgid "Unable to load the specified snapshot."
+msgstr "Nie można wczytać podanej migawki."
+
+msgid "Unable to manage share"
+msgstr "Nie można objąć udziału zarządzaniem"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "Nie można zmigrować udziału %s."
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr "W tej chwili nie można uzyskać postępu migracji udziału %s."
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr "Nie można zresetować stanu replikacji repliki „%s”."
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "Nie można zresetować stanu repliki „%s”."
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr "Nie można zresetować stanu grupy udziałów „%s”."
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr "Nie można zresetować stanu migawki grupy udziałów „%s”."
+
+msgid "Unable to resize share."
+msgstr "Nie można zmienić rozmiaru udziału."
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "Nie można ponownie zsynchronizować repliki „%s”."
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Nie można pobrać blokad: %s."
+
+msgid "Unable to retrieve default share quotas."
+msgstr "Nie można pobrać domyślnych limitów udziałów."
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "Nie można pobrać szczegółów repliki %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "Nie można pobrać lokalizacji eksportu."
+
+msgid "Unable to retrieve list of projects."
+msgstr "Nie można pobrać listy projektów."
+
+msgid "Unable to retrieve lock details."
+msgstr "Nie można pobrać szczegółów blokady."
+
+msgid "Unable to retrieve messages list."
+msgstr "Nie można pobrać listy wiadomości."
+
+msgid "Unable to retrieve quotas."
+msgstr "Nie można pobrać limitów."
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "Nie można pobrać repliki „%s”."
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr "Nie można pobrać szczegółów usługi bezpieczeństwa „%s”."
+
+msgid "Unable to retrieve security service."
+msgstr "Nie można pobrać usługi bezpieczeństwa."
+
+msgid "Unable to retrieve security services"
+msgstr "Nie można pobrać usług bezpieczeństwa"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Nie można pobrać udziału %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Nie można pobrać reguły dostępu do udziału."
+
+msgid "Unable to retrieve share details."
+msgstr "Nie można pobrać szczegółów udziału."
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "Nie można pobrać grupy udziałów „%s”."
+
+msgid "Unable to retrieve share group details."
+msgstr "Nie można pobrać szczegółów grupy udziałów."
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr "Nie można pobrać migawki grupy udziałów „%s”."
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr "Nie można pobrać szczegółów migawki grupy udziałów."
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr "Nie można pobrać listy migawek grup udziałów."
+
+msgid "Unable to retrieve share group snapshot."
+msgstr "Nie można pobrać migawki grupy udziałów."
+
+msgid "Unable to retrieve share group snapshots."
+msgstr "Nie można pobrać migawek grup udziałów."
+
+msgid "Unable to retrieve share group type."
+msgstr "Nie można pobrać typu grupy udziałów."
+
+msgid "Unable to retrieve share group types."
+msgstr "Nie można pobrać typów grup udziałów."
+
+msgid "Unable to retrieve share group."
+msgstr "Nie można pobrać grupy udziałów."
+
+msgid "Unable to retrieve share groups."
+msgstr "Nie można pobrać grup udziałów."
+
+msgid "Unable to retrieve share instance details."
+msgstr "Nie można pobrać szczegółów instancji udziału."
+
+msgid "Unable to retrieve share instances."
+msgstr "Nie można pobrać instancji udziałów."
+
+msgid "Unable to retrieve share limit information."
+msgstr "Nie można pobrać informacji o limitach udziałów."
+
+msgid "Unable to retrieve share list."
+msgstr "Nie można pobrać listy udziałów."
+
+msgid "Unable to retrieve share network details."
+msgstr "Nie można pobrać szczegółów sieci udziałów."
+
+msgid "Unable to retrieve share network subnets."
+msgstr "Nie można pobrać podsieci sieci udziałów."
+
+msgid "Unable to retrieve share network."
+msgstr "Nie można pobrać sieci udziałów."
+
+msgid "Unable to retrieve share networks"
+msgstr "Nie można pobrać sieci udziałów"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Nie można pobrać limitów udziałów."
+
+msgid "Unable to retrieve share replicas."
+msgstr "Nie można pobrać replik udziału."
+
+msgid "Unable to retrieve share rules."
+msgstr "Nie można pobrać reguł udziału."
+
+msgid "Unable to retrieve share server details."
+msgstr "Nie można pobrać szczegółów serwera udziałów."
+
+msgid "Unable to retrieve share servers"
+msgstr "Nie można pobrać serwerów udziałów"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr "Nie można pobrać reguł migawki udziału."
+
+msgid "Unable to retrieve share snapshot."
+msgstr "Nie można pobrać migawki udziału."
+
+msgid "Unable to retrieve share snapshots list."
+msgstr "Nie można pobrać listy migawek udziałów."
+
+msgid "Unable to retrieve share snapshots."
+msgstr "Nie można pobrać migawek udziałów."
+
+msgid "Unable to retrieve share type."
+msgstr "Nie można pobrać typu udziału."
+
+msgid "Unable to retrieve share types."
+msgstr "Nie można pobrać typów udziałów."
+
+msgid "Unable to retrieve share."
+msgstr "Nie można pobrać udziału."
+
+msgid "Unable to retrieve snapshot details."
+msgstr "Nie można pobrać szczegółów migawki."
+
+msgid "Unable to retrieve snapshot."
+msgstr "Nie można pobrać migawki."
+
+msgid "Unable to retrieve the export location."
+msgstr "Nie można pobrać lokalizacji eksportu."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Nie można pobrać podsieci sieci udziałów."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Nie można pobrać szczegółów wiadomości użytkownika."
+
+msgid "Unable to retrieve volume details."
+msgstr "Nie można pobrać szczegółów wolumenu."
+
+msgid "Unable to revert share to the snapshot."
+msgstr "Nie można przywrócić udziału do migawki."
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "Nie można ustawić repliki „%s” jako aktywnej."
+
+msgid "Unable to unmanage share."
+msgstr "Nie można przestać zarządzać udziałem."
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr "Nie można zaktualizować dostępu do typu grupy udziałów „%s”."
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr "Nie można zaktualizować dostępu do typu udziału „%s”."
+
+msgid "Unable to update default quotas."
+msgstr "Nie można zaktualizować domyślnych limitów."
+
+msgid "Unable to update export location metadata."
+msgstr "Nie można zaktualizować metadanych lokalizacji eksportu."
+
+msgid "Unable to update group specs for share group type."
+msgstr "Nie można zaktualizować specyfikacji grupy dla typu grupy udziałów."
+
+msgid "Unable to update lock reason."
+msgstr "Nie można zaktualizować powodu blokady."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Nie można zaktualizować metadanych podsieci."
+
+msgid "Unable to update rule metadata."
+msgstr "Nie można zaktualizować metadanych reguły."
+
+msgid "Unable to update security service."
+msgstr "Nie można zaktualizować usługi bezpieczeństwa."
+
+msgid "Unable to update share group snapshot."
+msgstr "Nie można zaktualizować migawki grupy udziałów."
+
+msgid "Unable to update share group type."
+msgstr "Nie można zaktualizować typu grupy udziałów."
+
+msgid "Unable to update share group."
+msgstr "Nie można zaktualizować grupy udziałów."
+
+msgid "Unable to update share metadata."
+msgstr "Nie można zaktualizować metadanych udziału."
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "Nie można zaktualizować sieci udziałów „%s”."
+
+msgid "Unable to update share network."
+msgstr "Nie można zaktualizować sieci udziałów."
+
+msgid "Unable to update share snapshot."
+msgstr "Nie można zaktualizować migawki udziału."
+
+msgid "Unable to update share type."
+msgstr "Nie można zaktualizować typu udziału."
+
+msgid "Unable to update share."
+msgstr "Nie można zaktualizować udziału."
+
+msgid "Unable to update snapshot metadata."
+msgstr "Nie można zaktualizować metadanych migawki."
+
+msgid "Unknown"
+msgstr "Nieznane"
+
+msgid "Unknown Share"
+msgstr "Nieznany udział"
+
+msgid "Unmanage"
+msgstr "Przestań zarządzać"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "Błąd zaprzestania zarządzania"
+
+msgid "Unmanage Share"
+msgstr "Przestań zarządzać udziałem"
+
+msgid "Update"
+msgstr "Aktualizuj"
+
+msgid "Update Share Group"
+msgstr "Aktualizuj grupę udziałów"
+
+msgid "Update Share Group Snapshot"
+msgstr "Aktualizuj migawkę grupy udziałów"
+
+msgid "Update Share Group Type"
+msgstr "Aktualizuj typ grupy udziałów"
+
+msgid "Update Share Network"
+msgstr "Aktualizuj sieć udziałów"
+
+msgid "Update Share Snapshot"
+msgstr "Aktualizuj migawkę udziału"
+
+msgid "Update Share Type"
+msgstr "Aktualizuj typ udziału"
+
+msgid "Update share network"
+msgstr "Aktualizuj sieć udziałów"
+
+msgid "Update the reason why this resource is locked."
+msgstr "Zaktualizuj powód zablokowania tego zasobu."
+
+msgid "Updated"
+msgstr "Zaktualizowany"
+
+msgid "Updated At"
+msgstr "Zaktualizowano"
+
+msgid "Updated At:"
+msgstr "Zaktualizowano:"
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "Zaktualizowano dostęp do typu grupy udziałów „%s”."
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "Zaktualizowano dostęp do typu udziału „%s”."
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "Zaktualizowano sieć udziałów „%s”."
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "Aktualizowanie udziału „%s”"
+
+msgid "Updating share access rule metadata"
+msgstr "Aktualizowanie metadanych reguły dostępu do udziału"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "Aktualizowanie grupy udziałów „%s”"
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "Aktualizowanie migawki grupy udziałów „%s”"
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "Aktualizowanie metadanych udziału „%s”"
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "Aktualizowanie sieci udziałów „%s”"
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "Aktualizowanie migawki udziału „%s”"
+
+msgid "Use share group snapshot as a source"
+msgstr "Wykorzystaj migawkę grupy udziałów jako źródło"
+
+msgid "Use snapshot as a source"
+msgstr "Wykorzystaj migawkę jako źródło"
+
+msgid "User"
+msgstr "Użytkownik"
+
+msgid "User Message"
+msgstr "Wiadomość użytkownika"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Szczegóły wiadomości użytkownika: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Wiadomości użytkownika"
+
+msgid "User Messages Detail"
+msgstr "Szczegóły wiadomości użytkownika"
+
+msgid "User Messages Details"
+msgstr "Szczegóły wiadomości użytkownika"
+
+msgid "User Messages Overview"
+msgstr "Przegląd wiadomości użytkownika"
+
+msgid "Visibility"
+msgstr "Widoczność"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Po zaprzestaniu zarządzania udział nie będzie już widoczny w OpenStack. "
+"Udział nie zostanie usunięty. <br> <br> Jest to odpowiednik polecenia "
+"<tt>'openstack share abandon'</tt>."
+
+msgid "Writable"
+msgstr "Z możliwością zapisu"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Można zaktualizować powód tej blokady zasobu."
+
+msgid "as Active?"
+msgstr "jako aktywną?"
+
+msgid "key=value pairs per line can be set"
+msgstr "W każdym wierszu można ustawić jedną parę klucz=wartość"

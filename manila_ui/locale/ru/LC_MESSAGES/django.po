@@ -246,6 +246,14 @@ msgstr "Подтвердите пароль"
 msgid "Confirm Unmanage Share"
 msgstr "Подтвердить отмену управления файловым хранилищем"
 
+msgid "Consistent snapshots are supported"
+msgstr "Согласованные снимки поддерживаются"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Согласованные снимки поддерживаются на уровне хранилища <b>%(level)s</b>"
+
 msgid "Create"
 msgstr "Создать"
 
@@ -1057,6 +1065,14 @@ msgid "Placeholder for description of share type access managing form."
 msgstr ""
 "Поле для описания формы управления доступом к типу файлового хранилища."
 
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Выберите имя для нового снимка, который будет создан из группы файловых "
+"хранилищ <b>'%(name)s'</b>."
+
 msgid "Preferred"
 msgstr "Предпочтительный"
 
@@ -1068,6 +1084,9 @@ msgstr "Сохранить метаданные"
 
 msgid "Preserve Snapshots"
 msgstr "Сохранить снимки"
+
+msgid "Private"
+msgstr "Приватный"
 
 msgid "Project"
 msgstr "Проект"
@@ -1141,6 +1160,14 @@ msgstr "Сбросить состояние"
 
 msgid "Reset status"
 msgstr "Сбросить статус"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "Сбросить статус снимка группы файловых хранилищ <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Сбросить статус группы файловых хранилищ <b>'%(name)s'</b>."
 
 #, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."

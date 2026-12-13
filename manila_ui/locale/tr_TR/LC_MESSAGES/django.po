@@ -15,6 +15,23 @@ msgstr ""
 "X-Generator: Zanata 4.3.3\n"
 "X-POOTLE-MTIME: 1495463317.000000\n"
 
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Bir Manila istemcisindeki mevcut paylaşımı yönetime alır. Bu, paylaşımı "
+"OpenStack içinde görünür yapar. <br> <br> <tt>'openstack share adopt'</tt> "
+"komutuna eşdeğerdir."
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "%(used)s / %(quota)s GiB Kullanıldı"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "%(used)s / %(quota)s Kullanıldı"
+
 #, python-format
 msgid "%sGiB"
 msgstr "%sGiB"
@@ -22,11 +39,23 @@ msgstr "%sGiB"
 msgid "(Quota exceeded)"
 msgstr "(Kota aşıldı)"
 
+msgid "-"
+msgstr "-"
+
 msgid "Access Key"
 msgstr "Erişim Anahtarı"
 
+msgid "Access Key:"
+msgstr "Erişim Anahtarı:"
+
 msgid "Access Level"
 msgstr "Erişim Seviyesi"
+
+msgid "Access Level:"
+msgstr "Erişim Seviyesi:"
+
+msgid "Access Rules"
+msgstr "Erişim Kuralları"
 
 msgid "Access To"
 msgstr "Erişim"
@@ -36,6 +65,12 @@ msgstr "Erişim Türü"
 
 msgid "Access to"
 msgstr "Erişim"
+
+msgid "Access to:"
+msgstr "Erişim:"
+
+msgid "Action"
+msgstr "Aksiyon"
 
 msgctxt "Current status of share network"
 msgid "Active"
@@ -57,14 +92,43 @@ msgstr "Güvenlik Servisi Ekle"
 msgid "Add Share Snapshot Rule"
 msgstr "Paylaşım Anlık Görüntü Kuralı Ekle"
 
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Paylaşıma ilke kuralı ekleyin; 'ip' kuralı IPv4 veya IPv6 adresini, 'user' "
+"kuralı kullanıcı adını veya kullanıcı grubunu, 'cephx' kuralı ceph kimlik "
+"doğrulama kimliğini belirtir."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Anlık görüntüye ilke kuralı ekleyin; 'ip' kuralı IP adresini, 'user' kuralı "
+"kullanıcı adını veya kullanıcı grubunu, 'cephx' kuralı ceph kimlik doğrulama "
+"kimliğini ve 'cert' kuralı sertifikayı belirtir."
+
 msgid "Add rule"
 msgstr "Kural ekle"
 
 msgid "Add security services to share network."
 msgstr "Paylaşım ağına güvenlik servisleri ekle."
 
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr "Giriş alanındaki tüm key=value çiftleri metaveri olarak ayarlanır."
+
 msgid "All keys and values must be in range from 1 to 255."
 msgstr "Tüm anahtarlar ve değerler 1 ve 255 aralığında olmalı."
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr "Sol alandaki tüm çiftler bu metaveri için ayarlanmıştır."
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr "Sol alandaki tüm çiftler bu paylaşım grubu türü için ayarlanmıştır."
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr "Sol alandaki tüm çiftler bu paylaşım türü için ayarlanmıştır."
 
 msgid "Allow project access to share group type."
 msgstr "Paylaşım grubu türüne proje erişimine izin ver."
@@ -93,11 +157,17 @@ msgctxt "Current status of snapshot"
 msgid "Available"
 msgstr "Uygun"
 
+msgid "Available networks"
+msgstr "Kullanılabilir ağlar"
+
 msgid "Available projects"
 msgstr "Kullanılabilir projeler"
 
 msgid "Available security services"
 msgstr "Kullanılabilir güvenlik servisleri"
+
+msgid "Cancel"
+msgstr "İptal"
 
 msgid "Cancel Migration"
 msgstr "Göçü İptal Et"
@@ -107,6 +177,22 @@ msgstr "Göçü iptal et"
 
 msgid "Cancel migration of a Share"
 msgstr "Bir Paylaşımın göçünü iptal et"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Göç etmekte olan bir paylaşımın göçünü iptal eder. <br> <br> <tt>'openstack "
+"share migration cancel'</tt> komutuna eşdeğerdir."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"%(new)i GiB olarak yeniden boyutlandırılamıyor. Yalnızca %(avail)i GiB "
+"kullanılabilir."
+
+msgid "Capabilities"
+msgstr "Yetenekler"
 
 msgid "Choose a snapshot"
 msgstr "Bir anlık görüntü seçin"
@@ -119,6 +205,15 @@ msgstr "Göçü tamamla"
 
 msgid "Complete migration of a Share"
 msgstr "Bir paylaşımın göçünü tamamla"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Göç etmekte olan bir paylaşımın başka bir Manila istemcisine göçünü tamamlar."
+" Bu işlemin kesintiye yol açması beklenir. <br> <br> <tt>'openstack share "
+"migration complete'</tt> komutuna eşdeğerdir."
 
 msgid "Confirm Migration Cancelling of Share"
 msgstr "Paylaşım Göç İptalini Onayla"
@@ -135,8 +230,19 @@ msgstr "Parolayı Onayla"
 msgid "Confirm Unmanage Share"
 msgstr "Paylaşım Yönetim İptalini Onayla"
 
+msgid "Consistent snapshots are supported"
+msgstr "Tutarlı anlık görüntüler destekleniyor"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Tutarlı anlık görüntüler <b>%(level)s</b> depolama düzeyinde destekleniyor"
+
 msgid "Create"
 msgstr "Oluştur"
+
+msgid "Create Group Share Type"
+msgstr "Paylaşım Grubu Türü Oluştur"
 
 msgid "Create Replica"
 msgstr "Kopya Oluştur"
@@ -159,20 +265,42 @@ msgstr "Paylaşım Grubu Türü Oluştur"
 msgid "Create Share Network"
 msgstr "Paylaşım Ağı Oluştur"
 
+msgid "Create Share Network Subnet"
+msgstr "Paylaşım Ağı Alt Ağı Oluştur"
+
+msgid "Create Share Replica"
+msgstr "Paylaşım Kopyası Oluştur"
+
 msgid "Create Share Snapshot"
 msgstr "Paylaşım Anlık Görüntüsü Oluştur"
 
 msgid "Create Share Type"
 msgstr "Paylaşım Türü Oluştur"
 
+msgid "Create Subnet"
+msgstr "Alt Ağ Oluştur"
+
 msgid "Create a Share"
 msgstr "Bir Paylaşım Oluştur"
+
+msgid "Create share replica in specific availability zone."
+msgstr "Belirli bir kullanılırlık bölgesinde paylaşım kopyası oluşturun."
+
+msgid "Created"
+msgstr "Oluşturuldu"
 
 msgid "Created At"
 msgstr "Oluşturulma Tarihi"
 
+msgid "Created At:"
+msgstr "Oluşturulma:"
+
 msgid "Created at"
 msgstr "Oluşturulma"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "\"%s\" paylaşım ağı oluşturuldu."
 
 msgctxt "Current status of replica"
 msgid "Creating"
@@ -223,6 +351,11 @@ msgstr "Mevcut Boyut (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Kilidi Sil"
+msgstr[1] "Kilitleri Sil"
 
 msgid "Delete Replica"
 msgid_plural "Delete Replicas"
@@ -289,6 +422,16 @@ msgid_plural "Delete Snapshots"
 msgstr[0] "Anlık Görüntü Sil"
 msgstr[1] "Anlık Görüntüleri Sil"
 
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Kullanıcı İletisini Sil"
+msgstr[1] "Kullanıcı İletilerini Sil"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Kilit Silindi"
+msgstr[1] "Kilitler Silindi"
+
 msgid "Deleted Replica"
 msgid_plural "Deleted Replicas"
 msgstr[0] "Kopya Silindi"
@@ -354,6 +497,11 @@ msgid_plural "Deleted Snapshots"
 msgstr[0] "Anlık Görüntü Silindi"
 msgstr[1] "Anlık Görüntüler Silindi"
 
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Kullanıcı İletisi Silindi"
+msgstr[1] "Kullanıcı İletileri Silindi"
+
 msgctxt "Current status of replica"
 msgid "Deleting"
 msgstr "Siliniyor"
@@ -364,6 +512,9 @@ msgstr "Siliniyor"
 
 msgid "Description"
 msgstr "Açıklama"
+
+msgid "Description:"
+msgstr "Açıklama:"
 
 msgid "Destination host and pool where share will be migrated to."
 msgstr "Paylaşımın geçirileceği hedef istemci ve havuz."
@@ -384,11 +535,29 @@ msgstr "Kopya anahtarlar '%s'."
 msgid "Edit"
 msgstr "Düzenle"
 
+msgid "Edit Export Location Metadata"
+msgstr "Dışa Aktarma Konumu Metaverisini Düzenle"
+
+msgid "Edit Lock"
+msgstr "Kilidi Düzenle"
+
+msgid "Edit Lock Reason"
+msgstr "Kilit Nedenini Düzenle"
+
+msgid "Edit Metadata"
+msgstr "Metaveriyi Düzenle"
+
+msgid "Edit Rule Metadata"
+msgstr "Kural Metaverisini Düzenle"
+
 msgid "Edit Security Service"
 msgstr "Güvenlik Servisini Düzenle"
 
 msgid "Edit Share"
 msgstr "Paylaşımı Düzenle"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Paylaşımın Dışa Aktarma Konumu Metaverisini Düzenle"
 
 msgid "Edit Share Metadata"
 msgstr "Paylaşım Metaverisini Düzenle"
@@ -396,8 +565,17 @@ msgstr "Paylaşım Metaverisini Düzenle"
 msgid "Edit Share Network"
 msgstr "Paylaşım Ağını Düzenle"
 
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Paylaşım Ağı Alt Ağının Metaverisini Düzenle"
+
 msgid "Edit Share Snapshot"
 msgstr "Paylaşım Anlık Görüntüsü Düzenle"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Paylaşım Anlık Görüntüsünün Metaverisini Düzenle"
+
+msgid "Edit Share network"
+msgstr "Paylaşım Ağını Düzenle"
 
 msgid ""
 "Enforces migration of the share snapshots to the destination. If set to "
@@ -457,16 +635,45 @@ msgstr "Hata"
 msgid "Expected only pairs of key=value."
 msgstr "Yalnızca anahtar=değer çiftleri bekleniyor."
 
+msgid "Expires at"
+msgstr "Sona erme tarihi"
+
+msgid "Export Locations"
+msgstr "Dışa aktarma konumları"
+
 msgid "Export location"
 msgstr "Dışa aktarım konumu"
+
+msgid "Export location metadata updated."
+msgstr "Dışa aktarma konumu metaverisi güncellendi."
 
 msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
 msgstr ""
 "Paylaşımın dışa aktarım konumu. Örneğin NFS için 1.2.3.4:/paylaşım/yolu"
 
+msgid "Export locations"
+msgstr "Dışa aktarma konumları"
+
 msgctxt "Current status of share"
 msgid "Extending Error"
 msgstr "Genişletme Hatası"
+
+msgid "Extra Spec"
+msgstr "Ek Özellik"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr ""
+"'driver_handles_share_servers' ek özelliği zorunludur ve boolean bir değere "
+"sahip olmalıdır."
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr ""
+"'driver_handles_share_servers' ek özelliği zorunludur ve boolean bir değere "
+"sahip olmalıdır."
 
 msgid "Extra specs"
 msgstr "Ek özellikler"
@@ -474,11 +681,59 @@ msgstr "Ek özellikler"
 msgid "Force Host Assisted Migration"
 msgstr "İstemci Destekli Göçe Zorla"
 
+msgid "From here you can modify name and description of a security service."
+msgstr ""
+"Buradan bir güvenlik servisinin adını ve açıklamasını değiştirebilirsiniz."
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr ""
+"Buradan bir paylaşım grubu anlık görüntüsünün adını ve açıklamasını "
+"değiştirebilirsiniz."
+
+msgid "From here you can modify name and description of a share network."
+msgstr "Buradan bir paylaşım ağının adını ve açıklamasını değiştirebilirsiniz."
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr ""
+"Buradan bir anlık görüntünün adını ve açıklamasını değiştirebilirsiniz."
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr ""
+"Buradan bir paylaşım grubunun adını, açıklamasını ve görünürlüğünü "
+"değiştirebilirsiniz."
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr ""
+"Buradan bir paylaşımın adını, açıklamasını ve görünürlüğünü "
+"değiştirebilirsiniz."
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Buradan bir paylaşım türünün adını, açıklamasını, ek özelliklerini ve "
+"görünürlüğünü değiştirebilirsiniz."
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "Buradan paylaşımı en son anlık görüntüsüne geri döndürebilirsiniz."
+
 msgid "From here you can update share network info. "
 msgstr "Burdan paylaşım ağı bilgisini güncelleyebilirsiniz. "
 
+msgid "From here you can update the default share quotas (max limits)."
+msgstr ""
+"Buradan varsayılan paylaşım kotalarını (üst sınırları) güncelleyebilirsiniz."
+
+msgid "Get Migration Progress"
+msgstr "Göç ilerlemesini al"
+
 msgid "Get migration progress"
 msgstr "Göç ilerlemesini al"
+
+msgid "GiB"
+msgstr "GiB"
 
 msgid ""
 "Got improper value for field 'driver_options'. Expected only pairs of "
@@ -489,6 +744,12 @@ msgstr ""
 
 msgid "Group specs"
 msgstr "Grup özellikleri"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "Burada paylaşım türünün ek özellikleri değiştirilebilir."
+
+msgid "Here can be modified group specs for share group type."
+msgstr "Burada paylaşım grubu türünün grup özellikleri değiştirilebilir."
 
 msgid "Host"
 msgstr "Sunucu"
@@ -504,6 +765,9 @@ msgstr "Paylaşımın konumlandığı sunucu, örneğin: bir.sunucu@sürücü[#h
 
 msgid "ID"
 msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
 
 msgid "Id"
 msgstr "Id"
@@ -528,6 +792,22 @@ msgctxt "Current status of share network"
 msgid "Inactive"
 msgstr "Pasif"
 
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Geçersiz biçim: Her satır bir 'key=value' çifti içermelidir. Bir anahtarı "
+"silmek istediyseniz anahtarın var olduğundan emin olun."
+
+msgid "Is admin only"
+msgstr "Yalnızca yönetici"
+
+msgid "Is admin only:"
+msgstr "Yalnızca yönetici:"
+
+msgid "Is default"
+msgstr "Varsayılan"
+
 #, python-format
 msgid "Key '%s' has improper length."
 msgstr "Anahtar '%s' uygunsuz uzunluğa sahip."
@@ -539,6 +819,24 @@ msgstr "Anahtar boşluk içeremez. '%s' karakter dizisine göz atın."
 #, python-format
 msgid "Keys should not contain spaces. Error in '%s'."
 msgstr "Anahtarlar boşluk içermemeli. '%s'de hata."
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Lock Reason"
+msgstr "Kilit Nedeni"
+
+msgid "Lock reason updated successfully."
+msgstr "Kilit nedeni başarıyla güncellendi."
+
+msgid "Locked Access Rules"
+msgstr "Kilitli Erişim Kuralları"
+
+msgid "Locked Shares"
+msgstr "Kilitli Paylaşımlar"
+
+msgid "Make visible to users from all projects"
+msgstr "Tüm projelerdeki kullanıcılara görünür yap"
 
 msgid "Manage"
 msgstr "Yönet"
@@ -565,6 +863,12 @@ msgstr "Paylaşım Anlık Görüntü Kurallarını Yönet"
 msgid "Manage Share Type Access"
 msgstr "Paylaşım Türü Erişimini Yönet"
 
+msgid "Message"
+msgstr "İleti"
+
+msgid "Message Level"
+msgstr "İleti Seviyesi"
+
 msgid "Metadata"
 msgstr "Metaveri"
 
@@ -573,6 +877,15 @@ msgstr "Paylaşımı Göç Ettir"
 
 msgid "Migrate a Share"
 msgstr "Bir paylaşımı göç ettir"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Mevcut bir paylaşımı başka bir Manila istemcisine göç ettirir. Paylaşımın tüm"
+" verileri bir istemciden diğerine taşınır. <br> <br> <tt>'openstack share "
+"migration start'</tt> komutuna eşdeğerdir."
 
 msgctxt "Current status of share"
 msgid "Migrating"
@@ -586,11 +899,23 @@ msgstr "Göç konumu"
 msgid "Migration of share %(name)s is at %(progress)s percent."
 msgstr "%(name)s paylaşımının göçü yüzde %(progress)s."
 
+msgid "Mount snapshot support"
+msgstr "Anlık görüntü bağlama desteği"
+
 msgid "Name"
 msgstr "İsim"
 
+msgid "Name:"
+msgstr "İsim:"
+
+msgid "Network handling enabled:"
+msgstr "Ağ yönetimi etkin:"
+
 msgid "Networks"
 msgstr "Ağlar"
+
+msgid "Neutron Network"
+msgstr "Neutron Ağı"
 
 msgid "Neutron Subnet"
 msgstr "Neutron Alt Ağı"
@@ -603,6 +928,9 @@ msgstr "Göç etmiş paylaşımda yeni paylaşım ağı ayarlanacak"
 
 msgid "New share type to be set in migrating share"
 msgstr "Göç eden paylaşımda ayarlanacak yeni paylaşım türü"
+
+msgid "New size must be different from the existing size"
+msgstr "Yeni boyut mevcut boyuttan farklı olmalıdır"
 
 msgid "No projects found."
 msgstr "Proje bulunamadı."
@@ -625,11 +953,39 @@ msgstr "Kaynak yok, boş paylaşım grubu"
 msgid "Nondisruptive"
 msgstr "Aksatmadan"
 
+msgid "None"
+msgstr "Yok"
+
+msgid "Number of Share Snapshots"
+msgstr "Paylaşım Anlık Görüntüsü Sayısı"
+
+msgid "Number of Shares"
+msgstr "Paylaşım Sayısı"
+
+msgid "Obtain Migration Progress"
+msgstr "Göç İlerlemesini Al"
+
 msgid "Obtain migration progress of a Share"
 msgstr "Bir Paylaşımın göç sürecini al"
 
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Göç etmekte olan bir paylaşımın göç ilerlemesini alır. <br> <br> "
+"<tt>'openstack share migration show'</tt> komutuna eşdeğerdir."
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "Bir satır - bir eylem. Boş dizgiler göz ardı edilir."
+
+msgid "Organizational Unit"
+msgstr "Kuruluş Birimi"
+
 msgid "Overview"
 msgstr "Genel Görünüm"
+
+msgid "Parent Share"
+msgstr "Üst Paylaşım"
 
 msgid "Password"
 msgstr "Parola"
@@ -637,14 +993,46 @@ msgstr "Parola"
 msgid "Passwords do not match."
 msgstr "Parolalar eşleşmiyor."
 
+msgid "Path"
+msgstr "Yol"
+
+msgid "Path:"
+msgstr "Yol:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr "Paylaşım grubu türü erişim yönetimi formunun açıklaması."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "Paylaşım türü erişim yönetimi formunun açıklaması."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"<b>'%(name)s'</b> paylaşım grubundan oluşturulacak yeni anlık görüntü için "
+"bir ad seçin."
+
+msgid "Preferred"
+msgstr "Tercih edilen"
+
+msgid "Preferred:"
+msgstr "Tercih edilen:"
+
 msgid "Preserve Metadata"
 msgstr "Metaveriyi Koru"
 
 msgid "Preserve Snapshots"
 msgstr "Anlık Görüntüleri Koru"
 
+msgid "Private"
+msgstr "Özel"
+
 msgid "Project"
 msgstr "Proje"
+
+msgid "Project ID"
+msgstr "Proje ID"
 
 msgid "Projects with access to share group type"
 msgstr "Paylaşım grubu türüne erişimi olan projeler"
@@ -658,6 +1046,12 @@ msgstr "İletişim Kuralı"
 msgid "Public"
 msgstr "Açık"
 
+msgid "Quota Name"
+msgstr "Kota Adı"
+
+msgid "Replica Details"
+msgstr "Kopya Ayrıntıları"
+
 #, python-format
 msgid "Replica Details: %(replica_display_name)s"
 msgstr "Kopya Ayrıntıları: %(replica_display_name)s"
@@ -665,8 +1059,14 @@ msgstr "Kopya Ayrıntıları: %(replica_display_name)s"
 msgid "Replica State"
 msgstr "Kopya Durumu"
 
+msgid "Replica state"
+msgstr "Kopya Durumu"
+
 msgid "Replicas"
 msgstr "Kopyalar"
+
+msgid "Request ID"
+msgstr "İstek ID'si"
 
 msgid "Reset Replica State"
 msgstr "Kopya Durumunu Sıfırla"
@@ -689,11 +1089,26 @@ msgstr "Kopya durumunu sıfırla"
 msgid "Reset replica status"
 msgstr "Kopya durumunu sıfırla"
 
+msgid "Reset share replica's state with ID"
+msgstr "Çoğaltma durumu sıfırlanacak paylaşım kopyasının kimliği"
+
+msgid "Reset share replica's status with ID"
+msgstr "Durumu sıfırlanacak paylaşım kopyasının kimliği"
+
 msgid "Reset state"
 msgstr "Durumu sıfırla"
 
 msgid "Reset status"
 msgstr "Durumu sıfırla"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr ""
+"<b>'%(name)s'</b> paylaşım grubu anlık görüntüsünün durumunu sıfırlayın."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "<b>'%(name)s'</b> paylaşım grubunun durumunu sıfırlayın."
 
 #, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
@@ -715,6 +1130,31 @@ msgstr ""
 "Paylaşım grubu anlık görüntüsü ('%(id)s') durumu '%(from)s' den '%(to)s' e "
 "yeniden ayarlanıyor."
 
+msgid "Resize"
+msgstr "Yeniden boyutlandır"
+
+msgid "Resize Share"
+msgstr "Paylaşımı Yeniden Boyutlandır"
+
+msgid "Resize the size of a share."
+msgstr "Bir paylaşımın boyutunu değiştirir."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "\"%s\" paylaşımı yeniden boyutlandırıldı"
+
+msgid "Resource Action"
+msgstr "Kaynak Eylemi"
+
+msgid "Resource ID"
+msgstr "Kaynak Kimliği"
+
+msgid "Resource Locks"
+msgstr "Kaynak Kilitleri"
+
+msgid "Resource Type"
+msgstr "Kaynak Türü"
+
 msgid "Resync"
 msgstr "Yeniden eşzamanla"
 
@@ -723,6 +1163,9 @@ msgstr "Kopyayı Yeniden Eşzamanla"
 
 msgid "Resync replica"
 msgstr "Kopyayı yeniden eş zamanla"
+
+msgid "Resync share replica with ID"
+msgstr "Yeniden eşzamanlanacak paylaşım kopyasının kimliği"
 
 #, python-format
 msgid "Resync'ing replica '%s'"
@@ -747,6 +1190,9 @@ msgstr "Kurallar"
 msgid "Save Changes"
 msgstr "Değişiklikleri Kaydet"
 
+msgid "Security Service Details"
+msgstr "Güvenlik Servisi Ayrıntıları"
+
 #, python-format
 msgid "Security Service Details: %(service_display_name)s"
 msgstr "Güvenlik Servisi Ayrıntıları: %(service_display_name)s"
@@ -759,6 +1205,18 @@ msgstr "Güvenlik Servisleri"
 
 msgid "Security services within share network"
 msgstr "Paylaşım ağındaki güvenlik servisleri"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Oluşturmak istediğiniz paylaşım grubunun parametrelerini seçin."
+
+msgid "Select parameters of share you want to create."
+msgstr "Oluşturmak istediğiniz paylaşımın parametrelerini seçin."
+
+msgid "Selected Networks"
+msgstr "Seçilen Ağlar"
+
+msgid "Selected Projects"
+msgstr "Seçili projeler"
 
 msgid "Selected projects"
 msgstr "Seçili projeler"
@@ -778,13 +1236,22 @@ msgstr "Etkin olarak Ayarla"
 msgid "Set maximum quotas for the project."
 msgstr "Proje için azami kotaları ayarla."
 
+msgid "Set share replica with ID"
+msgstr "Kimliği"
+
 #, python-format
 msgid "Setting replica \"%s\" as active..."
 msgstr "\"%s\" kopyası etkin olarak ayarlanıyor..."
 
+msgid "Share"
+msgstr "Paylaşım"
+
 #, python-format
 msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
 msgstr "Paylaşım \"%(s)s\" \"%(ss)s\" anlık görüntüsüne başarıyla geri alındı"
+
+msgid "Share Details"
+msgstr "Paylaşım Ayrıntıları"
 
 #, python-format
 msgid "Share Details: %(share_display_name)s"
@@ -796,6 +1263,9 @@ msgstr "Paylaşım Ayrıntıları: %(share_name)s"
 
 msgid "Share Group"
 msgstr "Paylaşım Grubu"
+
+msgid "Share Group Details"
+msgstr "Paylaşım Grubu Ayrıntıları"
 
 #, python-format
 msgid "Share Group Details: %s"
@@ -810,6 +1280,9 @@ msgstr "Paylaşım Grubu Genel Görünümü"
 msgid "Share Group Snapshot"
 msgstr "Paylaşım Grubu Anlık Görüntüsü"
 
+msgid "Share Group Snapshot Details"
+msgstr "Paylaşım Grubu Anlık Görüntüsü Ayrıntıları"
+
 #, python-format
 msgid "Share Group Snapshot Details: %(sgs_display_name)s"
 msgstr "Paylaşım Grubu Anlık Görüntü Ayrıntıları: %(sgs_display_name)s"
@@ -823,6 +1296,15 @@ msgstr "Paylaşım Grubu Anlık Görüntüleri"
 msgid "Share Group Type"
 msgstr "Paylaşım Grubu Türü"
 
+msgid "Share Group Type ID:"
+msgstr "Paylaşım Grubu Türü Kimliği:"
+
+msgid "Share Group Type Name:"
+msgstr "Paylaşım Grubu Türü Adı:"
+
+msgid "Share Group Type Specs:"
+msgstr "Paylaşım Grubu Türü Özellikleri:"
+
 msgid "Share Group Types"
 msgstr "Paylaşım Grubu Türleri"
 
@@ -831,6 +1313,9 @@ msgstr "Paylaşım Grupları"
 
 msgid "Share ID"
 msgstr "Paylaşım Kimliği"
+
+msgid "Share Instance Details"
+msgstr "Paylaşım Örneği Ayrıntıları"
 
 #, python-format
 msgid "Share Instance Details: %s"
@@ -842,21 +1327,33 @@ msgstr "Paylaşım Sunucusu Genel Görünümü"
 msgid "Share Instances"
 msgstr "Paylaşım Sunucuları"
 
+msgid "Share Limits"
+msgstr "Paylaşım Sınırları"
+
 msgid "Share Name"
 msgstr "Paylaşım İsmi"
 
 msgid "Share Network"
 msgstr "Paylaşım Ağı"
 
+msgid "Share Network Details"
+msgstr "Paylaşım Ağı Ayrıntıları"
+
 #, python-format
 msgid "Share Network Details: %(network_display_name)s"
 msgstr "Paylaşım Ağı Ayrıntıları: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "Paylaşım Ağı Kimliği"
 
 msgid "Share Network Info"
 msgstr "Paylaşım Ağı Bilgisi"
 
 msgid "Share Network Overview"
 msgstr "Paylaşım Ağı Genel Görünümü"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Paylaşım Ağı Alt Ağının metaverisi güncellendi."
 
 msgid "Share Networks"
 msgstr "Paylaşım Ağları"
@@ -867,9 +1364,27 @@ msgstr "Paylaşım Genel Görünümü"
 msgid "Share Protocol"
 msgstr "Paylaşım Protokolü"
 
+msgid "Share Quotas"
+msgstr "Paylaşım Kotaları"
+
+msgid "Share Replica ID"
+msgstr "Paylaşım Kopyası Kimliği"
+
+msgid "Share Replica ID:"
+msgstr "Paylaşım Kopyası Kimliği:"
+
+msgid "Share Replica Overview"
+msgstr "Paylaşım Kopyası Genel Görünümü"
+
+msgid "Share Replicas"
+msgstr "Paylaşım Kopyaları"
+
 #, python-format
 msgid "Share Replicas: %(share_display_name)s"
 msgstr "Paylaşım Kopyaları: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "Paylaşım Kuralları"
 
 #, python-format
 msgid "Share Rules: %(share_display_name)s"
@@ -878,15 +1393,24 @@ msgstr "Paylaşım Kuralları: %(share_display_name)s"
 msgid "Share Server"
 msgstr "Paylaşım Sunucu"
 
+msgid "Share Server Details"
+msgstr "Paylaşım Sunucusu Ayrıntıları"
+
 #, python-format
 msgid "Share Server Details: %(server_name)s"
 msgstr "Paylaşım Sunucusu Ayrıntıları: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "Paylaşım Sunucusu Kimliği"
 
 msgid "Share Server Overview"
 msgstr "Paylaşım Sunucusu Genel Görünümü"
 
 msgid "Share Servers"
 msgstr "Paylaşım Sunucuları"
+
+msgid "Share Snapshot Details"
+msgstr "Paylaşım Anlık Görüntüsü Ayrıntıları"
 
 msgid "Share Snapshot Name"
 msgstr "Paylaşım Anlık Görüntü İsmi"
@@ -897,11 +1421,19 @@ msgstr "Paylaşım Anlık Görüntüsü Genel Görünümü"
 msgid "Share Snapshot Rules"
 msgstr "Paylaşım Anlık Görüntü Kuralları"
 
+msgid "Share Snapshot gigabytes"
+msgstr "Paylaşım anlık görüntü gigabaytları"
+
 msgid "Share Snapshots"
 msgstr "Paylaşım Anlık Görüntüleri"
 
 msgid "Share Snapshots Storage"
 msgstr "Paylaşım Anlık Görüntüleri Depolama"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Paylaşım anlık görüntüleri, paylaşım değişikliklerini saklamak ve paylaşım "
+"oluşturmak için kullanılır."
 
 msgid "Share Source"
 msgstr "Paylaşım Kaynağı"
@@ -911,6 +1443,12 @@ msgstr "Paylaşım Depolama"
 
 msgid "Share Type"
 msgstr "Paylaşım Türü"
+
+msgid "Share Type Name:"
+msgstr "Paylaşım Türü Adı:"
+
+msgid "Share Type Visibility:"
+msgstr "Paylaşım Türü Görünürlüğü:"
 
 msgid "Share Types"
 msgstr "Paylaşım Türleri"
@@ -927,9 +1465,22 @@ msgstr "Paylaşım gigabayt"
 msgid "Share name to be assigned"
 msgstr "Atanacak paylaşım adı"
 
+msgid "Share network"
+msgstr "Paylaşım Ağı"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Paylaşım ağları, paylaşımların barındırılacağı servis sunucusunu oluşturmak "
+"için kullanılacak ağ verilerini içerir."
+
 #, python-format
 msgid "Share replica %s has been deleted."
 msgstr "Paylaşım kopyası %s silindi."
+
+msgid "Share server"
+msgstr "Paylaşım Sunucu"
 
 #, python-format
 msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
@@ -943,11 +1494,21 @@ msgstr "Paylaşım anlık görüntü gigabaytları"
 msgid "Share snapshots"
 msgstr "Paylaşım anlık görüntüleri"
 
+msgid "Share type"
+msgstr "Paylaşım Türü"
+
 msgid "Share types"
 msgstr "Paylaşım türleri"
 
 msgid "Shares"
 msgstr "Paylaşımlar"
+
+msgid "Shares on this server"
+msgstr "Bu sunucudaki paylaşımlar"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Küçültme Hatası"
 
 msgid "Sid"
 msgstr "Sid"
@@ -965,21 +1526,45 @@ msgstr "Anlık görüntü"
 msgid "Snapshot Details: %(snapshot_display_name)s"
 msgstr "Anlık Görüntü Ayrıntıları: %(snapshot_display_name)s"
 
+msgid "Snapshot ID"
+msgstr "Anlık Görüntü Kimliği"
+
 msgid "Snapshot Overview"
 msgstr "Anlık Görüntü Genel Görünümü"
+
+msgid "Snapshot Replica ID:"
+msgstr "Anlık Görüntü Kopyası Kimliği:"
 
 #, python-format
 msgid "Snapshot Rules: %(snapshot_display_name)s"
 msgstr "Anlık Görüntü Kuralları: %(snapshot_display_name)s"
 
+msgid "Snapshot metadata updated."
+msgstr "Anlık görüntü metaverisi güncellendi."
+
 msgid "Source"
 msgstr "Kaynak"
+
+msgid "Source Share Group"
+msgstr "Kaynak Paylaşım Grubu"
 
 msgid "Source Share Group Snapshot"
 msgstr "Paylaşım Grubu Anlık Görüntüsünü Kaynak Et"
 
 msgid "Source Type"
 msgstr "Kaynak Türü"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Bir Kullanılırlık Bölgesi veya mevcut bir alt ağ belirtin. Hiçbir ayrıntı "
+"belirtilmezse, Kullanılırlık Bölgesi olmayan varsayılan bir alt ağ otomatik "
+"olarak oluşturulur.<br><br><b>Metaveri:</b> '=' ile ayrılmış isteğe bağlı "
+"metaveri anahtarları ve değerleri, her biri yeni bir satırda. Örneğin, "
+"key1=value1"
 
 msgid ""
 "Specify the new share network for the share. Do not specify this parameter "
@@ -995,11 +1580,26 @@ msgstr ""
 "Paylaşım için yeni paylaşım türünü belirtin. Göç eden paylaşımın mevcut "
 "paylaşım türünü koruması gerekiyorsa bu parametreyi belirtmeyin."
 
+msgid "Specs"
+msgstr "Özellikler"
+
 msgid "Start migration"
 msgstr "Göçü başlat"
 
 msgid "Status"
 msgstr "Durum"
+
+msgid "Status:"
+msgstr "Durum:"
+
+msgid "Submit"
+msgstr "Gönder"
+
+msgid "Subnet"
+msgstr "Alt Ağ"
+
+msgid "Subnets"
+msgstr "Alt Ağlar"
 
 #, python-format
 msgid "Successfully created security service: %s"
@@ -1010,12 +1610,24 @@ msgid "Successfully created share group type: %s"
 msgstr "Başarıyla paylaşım grubu türü oluşturuldu: %s"
 
 #, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Şunun için paylaşım ağı alt ağı başarıyla oluşturuldu: %s"
+
+#, python-format
 msgid "Successfully created share network: %s"
 msgstr "Paylaşım ağı başarıyla oluşturuldu: %s"
 
 #, python-format
 msgid "Successfully created share type: %s"
 msgstr "Paylaşım türü başarıyla oluşturuldu: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "Paylaşım göçünü iptal etme isteği başarıyla gönderildi: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "Paylaşım göçünü tamamlama isteği başarıyla gönderildi: %s."
 
 #, python-format
 msgid "Successfully sent the request to manage share: %s"
@@ -1038,8 +1650,61 @@ msgid "Successfully updated security service \"%s\""
 msgstr "Güvenlik servisi \"%s\" başarıyla güncellendi"
 
 #, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "'%s' paylaşım türü başarıyla güncellendi."
+
+msgid "Task state"
+msgstr "Görev durumu"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr ""
+"Yeniden boyutlandırma işlemi zaman aşımına uğradı. Lütfen tekrar deneyin."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"Güvenlik servisi, paylaşımın daha güvenli kullanılması için arka uç "
+"sürücüleri tarafından istemcileri yapılandırmakta kullanılabilir."
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr ""
+"Paylaşım grubu türü, bir paylaşım grubu arka ucunun niteliklerini tanımlar."
+
+#, python-format
 msgid "The share size cannot be less than the snapshot size (%sGiB)"
 msgstr "Paylaşım boyutu anlık görüntü boyutundan az olamaz (%sGiB)"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "Paylaşım türü, bir paylaşım arka ucunun niteliklerini tanımlar."
+
+msgid "To add extra specs use:"
+msgstr "Ek özellikler eklemek için şunu kullanın:"
+
+msgid "To add extra-specs use:"
+msgstr "Ek özellikler eklemek için şunu kullanın:"
+
+msgid "To add group specs use:"
+msgstr "Grup özellikleri eklemek için şunu kullanın:"
+
+msgid "To add group-specs use:"
+msgstr "Grup özellikleri eklemek için şunu kullanın:"
+
+msgid "To add metadata use:"
+msgstr "Metaveri eklemek için şunu kullanın:"
+
+msgid "To unset extra specs use:"
+msgstr "Ek özellikleri kaldırmak için şunu kullanın:"
+
+msgid "To unset group specs use:"
+msgstr "Grup özelliklerini kaldırmak için şunu kullanın:"
+
+msgid "To unset metadata use:"
+msgstr "Metaveriyi kaldırmak için şunu kullanın:"
+
+msgid "Total Gibibytes"
+msgstr "Toplam Gibibayt"
 
 msgid "Type"
 msgstr "Tür"
@@ -1061,6 +1726,10 @@ msgstr "%s paylaşımının göçü tamamlanamadı."
 msgid "Unable to create security service."
 msgstr "Güvenlik servisi oluşturulamıyor."
 
+#, python-format
+msgid "Unable to create share %s."
+msgstr "%s paylaşımı oluşturulamadı."
+
 msgid "Unable to create share group snapshot."
 msgstr "Paylaşım grubu anlık görüntüsü oluşturulamadı."
 
@@ -1069,6 +1738,13 @@ msgstr "Paylaşım grubu türü oluşturulamadı."
 
 msgid "Unable to create share group."
 msgstr "Paylaşım grubu oluşturulamıyor."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "\"%s\" paylaşım ağı oluşturulamadı."
+
+msgid "Unable to create share network subnet."
+msgstr "Paylaşım ağı alt ağı oluşturulamadı."
 
 msgid "Unable to create share network."
 msgstr "Paylaşım ağı oluşturulamadı."
@@ -1086,12 +1762,20 @@ msgid "Unable to create share."
 msgstr "Paylaşım oluşturulamadı."
 
 #, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "\"%s\" iletisi silinemedi"
+
+#, python-format
 msgid "Unable to delete replica \"%s\"."
 msgstr "Kopya \"%s\" silinemedi."
 
 #, python-format
 msgid "Unable to delete rule \"%s\"."
 msgstr "\"%s\" kuralı silinemedi."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "\"%s\" paylaşımı silinemedi."
 
 #, python-format
 msgid ""
@@ -1119,6 +1803,9 @@ msgstr "Paylaşım türü erişimi hakkında bilgi alınamadı."
 msgid "Unable to get list of projects."
 msgstr "Proje listesi alınamadı."
 
+msgid "Unable to get manila default quota."
+msgstr "Varsayılan manila kotası alınamıyor."
+
 msgid "Unable to get the security services hosts"
 msgstr "Güvenlik servisi sunucuları alınamadı"
 
@@ -1126,6 +1813,12 @@ msgstr "Güvenlik servisi sunucuları alınamadı"
 msgid "Unable to get the specified share group '%s' for snapshot creation."
 msgstr ""
 "Anlık görüntü oluşturmak için belirtilen paylaşım grubu '%s' alınamadı."
+
+msgid "Unable to initialize neutron networks."
+msgstr "Neutron ağları ilklendirilemedi."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Neutron alt ağları ilklendirilemedi."
 
 msgid "Unable to load the specified share group snapshot."
 msgstr "Belirtilen paylaşım grubu anlık görüntüsü yüklenemedi."
@@ -1160,12 +1853,35 @@ msgstr "'%s' paylaşım grubu durumu sıfırlanamadı."
 msgid "Unable to reset status of share group snapshot '%s'."
 msgstr "'%s' paylaşım grubu anlık görüntüsü durumu sıfırlanamıyor."
 
+msgid "Unable to resize share."
+msgstr "Paylaşım yeniden boyutlandırılamadı."
+
 #, python-format
 msgid "Unable to resync replica '%s'."
 msgstr "Kopya '%s' yeniden eş zamanlanamadı."
 
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "%s kilitleri alınamıyor."
+
+msgid "Unable to retrieve default share quotas."
+msgstr "Varsayılan paylaşım kotaları alınamıyor."
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "%s kopyasının ayrıntıları alınamıyor"
+
+msgid "Unable to retrieve export locations."
+msgstr "Dışa aktarma konumları alınamıyor."
+
 msgid "Unable to retrieve list of projects."
 msgstr "Projelerin listesi alınamadı."
+
+msgid "Unable to retrieve lock details."
+msgstr "Kilit ayrıntıları alınamıyor."
+
+msgid "Unable to retrieve messages list."
+msgstr "İleti listesi alınamıyor."
 
 msgid "Unable to retrieve quotas."
 msgstr "Kotalar alınamıyor."
@@ -1178,8 +1894,18 @@ msgstr "Kopya '%s' alınamadı."
 msgid "Unable to retrieve security service '%s' details."
 msgstr "Güvenlik servisi '%s' ayrıntıları alınamıyor."
 
+msgid "Unable to retrieve security service."
+msgstr "Güvenlik servisi alınamıyor."
+
 msgid "Unable to retrieve security services"
 msgstr "Güvenlik servisleri alınamadı"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "%s paylaşımı alınamıyor."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Paylaşım erişim kuralı alınamıyor."
 
 msgid "Unable to retrieve share details."
 msgstr "Paylaşım ayrıntıları alınamadı."
@@ -1207,6 +1933,9 @@ msgstr "Paylaşım grubu anlık görüntüsü alınamıyor."
 msgid "Unable to retrieve share group snapshots."
 msgstr "Paylaşım grubu anlık görüntüleri alınamadı."
 
+msgid "Unable to retrieve share group type."
+msgstr "Paylaşım grubu türü alınamıyor."
+
 msgid "Unable to retrieve share group types."
 msgstr "Paylaşım grubu türleri alınamadı."
 
@@ -1231,11 +1960,17 @@ msgstr "Paylaşım listesi alınamadı."
 msgid "Unable to retrieve share network details."
 msgstr "Paylaşım ağı ayrıntıları alınamıyor."
 
+msgid "Unable to retrieve share network subnets."
+msgstr "Paylaşım ağı alt ağları alınamıyor."
+
 msgid "Unable to retrieve share network."
 msgstr "Paylaşım ağı alınamadı."
 
 msgid "Unable to retrieve share networks"
 msgstr "Paylaşım ağları alınamadı"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Paylaşım kotaları alınamıyor."
 
 msgid "Unable to retrieve share replicas."
 msgstr "Paylaşım kopyaları alınamadı."
@@ -1261,6 +1996,9 @@ msgstr "Paylaşım anlık görüntü listesi alınamıyor."
 msgid "Unable to retrieve share snapshots."
 msgstr "Paylaşım anlık görüntüleri alınamadı."
 
+msgid "Unable to retrieve share type."
+msgstr "Paylaşım türü alınamıyor."
+
 msgid "Unable to retrieve share types."
 msgstr "Paylaşım türleri alınamadı."
 
@@ -1272,6 +2010,15 @@ msgstr "Anlık görüntü ayrıntıları alınamıyor."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Anlık görüntü alınamıyor."
+
+msgid "Unable to retrieve the export location."
+msgstr "Dışa aktarma konumu alınamıyor."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Paylaşım ağı alt ağı alınamıyor."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Kullanıcı iletisi ayrıntısı alınamıyor."
 
 msgid "Unable to retrieve volume details."
 msgstr "Birim ayrıntıları alınamıyor."
@@ -1296,6 +2043,21 @@ msgstr "Paylaşım türü \"%s\" için erişim güncellenemiyor."
 
 msgid "Unable to update default quotas."
 msgstr "Öntanımlı kotalar güncellenemedi."
+
+msgid "Unable to update export location metadata."
+msgstr "Dışa aktarma konumu metaverisi güncellenemedi."
+
+msgid "Unable to update group specs for share group type."
+msgstr "Paylaşım grubu türünün grup özellikleri güncellenemedi."
+
+msgid "Unable to update lock reason."
+msgstr "Kilit nedeni güncellenemedi."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Ağ alt ağının metaverisi güncellenemedi."
+
+msgid "Unable to update rule metadata."
+msgstr "Kural metaverisi güncellenemedi."
 
 msgid "Unable to update security service."
 msgstr "Güvenlik servisi güncellenemedi."
@@ -1328,8 +2090,14 @@ msgstr "Paylaşım türü güncellenemiyor."
 msgid "Unable to update share."
 msgstr "Paylaşım güncellenemedi."
 
+msgid "Unable to update snapshot metadata."
+msgstr "Anlık görüntü metaverisi güncellenemedi."
+
 msgid "Unknown"
 msgstr "Bilinmiyor"
+
+msgid "Unknown Share"
+msgstr "Bilinmeyen Paylaşım"
 
 msgid "Unmanage"
 msgstr "Yönetimi Bırak"
@@ -1362,8 +2130,20 @@ msgstr "Paylaşım Anlık Görüntüsünü Güncelle"
 msgid "Update Share Type"
 msgstr "Paylaşım Türünü Güncelle"
 
+msgid "Update share network"
+msgstr "Paylaşım Ağını Güncelle"
+
+msgid "Update the reason why this resource is locked."
+msgstr "Bu kaynağın kilitlenme nedenini güncelleyin."
+
+msgid "Updated"
+msgstr "Güncellenmiş"
+
 msgid "Updated At"
 msgstr "Güncelleme Zamanı"
+
+msgid "Updated At:"
+msgstr "Güncelleme Zamanı:"
 
 #, python-format
 msgid "Updated access for share group type \"%s\"."
@@ -1380,6 +2160,9 @@ msgstr "\"%s\" paylaşım ağı güncellendi."
 #, python-format
 msgid "Updating share \"%s\""
 msgstr "\"%s\" paylaşımı güncelleniyor"
+
+msgid "Updating share access rule metadata"
+msgstr "Paylaşım erişim kuralının metaverisi güncelleniyor"
 
 #, python-format
 msgid "Updating share group \"%s\""
@@ -1410,11 +2193,45 @@ msgstr "Anlık görüntüyü kaynak olarak kullan"
 msgid "User"
 msgstr "Kullanıcı"
 
+msgid "User Message"
+msgstr "Kullanıcı İletisi"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Kullanıcı İletisi Ayrıntıları: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Kullanıcı İletileri"
+
+msgid "User Messages Detail"
+msgstr "Kullanıcı İletileri Ayrıntısı"
+
+msgid "User Messages Details"
+msgstr "Kullanıcı İletileri Ayrıntıları"
+
+msgid "User Messages Overview"
+msgstr "Kullanıcı İletileri Genel Görünümü"
+
 msgid "Visibility"
 msgstr "Görünürlük"
 
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Bir paylaşımın yönetimi bırakıldığında, paylaşım artık OpenStack içinde "
+"görünmez. Paylaşımın silinmeyeceğini unutmayın. <br> <br> <tt>'openstack "
+"share abandon'</tt> komutuna eşdeğerdir."
+
 msgid "Writable"
 msgstr "Yazılabilir"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Bu kaynak kilidinin nedenini güncelleyebilirsiniz."
+
+msgid "as Active?"
+msgstr "olan paylaşım kopyası Etkin olarak ayarlansın mı?"
 
 msgid "key=value pairs per line can be set"
 msgstr "satır başına anahtar=değer çiftleri ayarlanabilir"

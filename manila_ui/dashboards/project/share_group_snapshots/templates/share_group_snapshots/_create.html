@@ -2,7 +2,9 @@
 {% load i18n %}
 {% block modal-body-right %}
 <div>
+    {% blocktrans trimmed with name=share_group_name %}
     Please, choose a name for the new share group snapshot,
-    that will be created from <b>'{{ share_group_name }}'</b> share group.
+    that will be created from <b>'{{ name }}'</b> share group.
+    {% endblocktrans %}
 </div>
 {% endblock %}

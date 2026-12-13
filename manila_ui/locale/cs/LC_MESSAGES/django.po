@@ -1,0 +1,2250 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Převezme do správy existující sdílení z hostitele Manila. Sdílení tak bude "
+"viditelné v OpenStacku. <br> <br> Odpovídá příkazu <tt>'openstack share "
+"adopt'</tt>."
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "Využito %(used)s z %(quota)s GiB"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "Využito %(used)s z %(quota)s"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "(kvóta překročena)"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "Přístupový klíč"
+
+msgid "Access Key:"
+msgstr "Přístupový klíč:"
+
+msgid "Access Level"
+msgstr "Úroveň přístupu"
+
+msgid "Access Level:"
+msgstr "Úroveň přístupu:"
+
+msgid "Access Rules"
+msgstr "Pravidla přístupu"
+
+msgid "Access To"
+msgstr "Přístup pro"
+
+msgid "Access Type"
+msgstr "Typ přístupu"
+
+msgid "Access to"
+msgstr "Přístup pro"
+
+msgid "Access to:"
+msgstr "Přístup pro:"
+
+msgid "Action"
+msgstr "Činnost"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "Aktivní"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "Add"
+msgstr "Přidat"
+
+msgid "Add Rule"
+msgstr "Přidat pravidlo"
+
+msgid "Add Security Service"
+msgstr "Přidat bezpečnostní službu"
+
+msgid "Add Share Snapshot Rule"
+msgstr "Přidat pravidlo snapshotu sdílení"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Přidejte ke sdílení pravidlo zásad: pravidlo „ip“ představuje adresu IPv4 "
+"nebo IPv6, pravidlo „user“ uživatelské jméno nebo skupinu uživatelů a "
+"pravidlo „cephx“ ID ověření Ceph."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Přidejte ke snapshotu pravidlo zásad: pravidlo „ip“ představuje IP adresu, "
+"pravidlo „user“ uživatelské jméno nebo skupinu uživatelů, pravidlo „cephx“ ID"
+" ověření Ceph a pravidlo „cert“ certifikát."
+
+msgid "Add rule"
+msgstr "Přidat pravidlo"
+
+msgid "Add security services to share network."
+msgstr "Přidat bezpečnostní služby do sítě sdílení."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Všechny dvojice key=value ve vstupním poli budou nastaveny jako metadata."
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr "Délka všech klíčů a hodnot musí být v rozmezí od 1 do 255."
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr "Všechny dvojice v poli vlevo jsou nastaveny pro tato metadata."
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr ""
+"Všechny dvojice v poli vlevo jsou nastaveny pro tento typ skupiny sdílení."
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr "Všechny dvojice v poli vlevo jsou nastaveny pro tento typ sdílení."
+
+msgid "Allow project access to share group type."
+msgstr "Povolit projektům přístup k typu skupiny sdílení."
+
+msgid "Allow project access to share type."
+msgstr "Povolit projektům přístup k typu sdílení."
+
+msgid "At least one security service must be specified."
+msgstr "Je nutné zadat alespoň jednu bezpečnostní službu."
+
+msgid "At least one share type must be specified."
+msgstr "Je nutné zadat alespoň jeden typ sdílení."
+
+msgid "Availability Zone"
+msgstr "Zóna dostupnosti"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "Dostupné"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "Dostupné"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "Dostupné"
+
+msgid "Available networks"
+msgstr "Dostupné sítě"
+
+msgid "Available projects"
+msgstr "Dostupné projekty"
+
+msgid "Available security services"
+msgstr "Dostupné bezpečnostní služby"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Cancel Migration"
+msgstr "Zrušit migraci"
+
+msgid "Cancel migration"
+msgstr "Zrušit migraci"
+
+msgid "Cancel migration of a Share"
+msgstr "Zrušit migraci sdílení"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Zruší probíhající migraci sdílení. <br> <br> Odpovídá příkazu <tt>'openstack "
+"share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"Velikost nelze změnit na %(new)i GiB. K dispozici je pouze %(avail)i GiB."
+
+msgid "Capabilities"
+msgstr "Schopnosti"
+
+msgid "Choose a snapshot"
+msgstr "Zvolte snapshot"
+
+msgid "Complete Migration"
+msgstr "Dokončit migraci"
+
+msgid "Complete migration"
+msgstr "Dokončit migraci"
+
+msgid "Complete migration of a Share"
+msgstr "Dokončit migraci sdílení"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Dokončí probíhající migraci sdílení na jiného hostitele Manila. Tato operace "
+"pravděpodobně způsobí přerušení provozu. <br> <br> Odpovídá příkazu "
+"<tt>'openstack share migration complete'</tt>."
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "Potvrdit zrušení migrace sdílení"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "Potvrdit dokončení migrace sdílení"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr "Potvrdit získání průběhu migrace sdílení"
+
+msgid "Confirm Password"
+msgstr "Potvrdit heslo"
+
+msgid "Confirm Unmanage Share"
+msgstr "Potvrdit zrušení správy sdílení"
+
+msgid "Consistent snapshots are supported"
+msgstr "Konzistentní snapshoty jsou podporovány"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Konzistentní snapshoty jsou podporovány na úrovni úložiště <b>%(level)s</b>"
+
+msgid "Create"
+msgstr "Vytvořit"
+
+msgid "Create Group Share Type"
+msgstr "Vytvořit typ skupiny sdílení"
+
+msgid "Create Replica"
+msgstr "Vytvořit repliku"
+
+msgid "Create Security Service"
+msgstr "Vytvořit bezpečnostní službu"
+
+msgid "Create Share"
+msgstr "Vytvořit sdílení"
+
+msgid "Create Share Group"
+msgstr "Vytvořit skupinu sdílení"
+
+msgid "Create Share Group Snapshot"
+msgstr "Vytvořit snapshot skupiny sdílení"
+
+msgid "Create Share Group Type"
+msgstr "Vytvořit typ skupiny sdílení"
+
+msgid "Create Share Network"
+msgstr "Vytvořit síť sdílení"
+
+msgid "Create Share Network Subnet"
+msgstr "Vytvořit podsíť sítě sdílení"
+
+msgid "Create Share Replica"
+msgstr "Vytvořit repliku sdílení"
+
+msgid "Create Share Snapshot"
+msgstr "Vytvořit snapshot sdílení"
+
+msgid "Create Share Type"
+msgstr "Vytvořit typ sdílení"
+
+msgid "Create Subnet"
+msgstr "Vytvořit podsíť"
+
+msgid "Create a Share"
+msgstr "Vytvořit sdílení"
+
+msgid "Create share replica in specific availability zone."
+msgstr "Vytvořit repliku sdílení v konkrétní zóně dostupnosti."
+
+msgid "Created"
+msgstr "Vytvořeno"
+
+msgid "Created At"
+msgstr "Vytvořeno"
+
+msgid "Created At:"
+msgstr "Vytvořeno:"
+
+msgid "Created at"
+msgstr "Vytvořeno"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Síť sdílení „%s“ vytvořena."
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "Vytváření"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "Vytváření"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "Vytváření"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "Vytváření"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "Vytváření repliky sdílení „%s“."
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "Vytváření pravidla pro „%s“"
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "Vytváření sdílení „%s“"
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "Vytváření skupiny sdílení „%s“"
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "Vytváření snapshotu skupiny sdílení „%s“."
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "Vytváření snapshotu sdílení „%s“."
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "Vytváření pravidla snapshotu pro „%s“"
+
+msgid "Current Size (GiB)"
+msgstr "Současná velikost (GiB)"
+
+msgid "DNS IP"
+msgstr "IP adresa DNS"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Smazat zámek"
+msgstr[1] "Smazat zámky"
+msgstr[2] "Smazat zámky"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "Smazat repliku"
+msgstr[1] "Smazat repliky"
+msgstr[2] "Smazat repliky"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "Smazat pravidlo"
+msgstr[1] "Smazat pravidla"
+msgstr[2] "Smazat pravidla"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "Smazat bezpečnostní službu"
+msgstr[1] "Smazat bezpečnostní služby"
+msgstr[2] "Smazat bezpečnostní služby"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "Smazat sdílení"
+msgstr[1] "Smazat sdílení"
+msgstr[2] "Smazat sdílení"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "Smazat skupinu sdílení"
+msgstr[1] "Smazat skupiny sdílení"
+msgstr[2] "Smazat skupiny sdílení"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "Smazat snapshot skupiny sdílení"
+msgstr[1] "Smazat snapshoty skupin sdílení"
+msgstr[2] "Smazat snapshoty skupin sdílení"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "Smazat typ skupiny sdílení"
+msgstr[1] "Smazat typy skupin sdílení"
+msgstr[2] "Smazat typy skupin sdílení"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "Smazat síť sdílení"
+msgstr[1] "Smazat sítě sdílení"
+msgstr[2] "Smazat sítě sdílení"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "Smazat server sdílení"
+msgstr[1] "Smazat servery sdílení"
+msgstr[2] "Smazat servery sdílení"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "Smazat snapshot sdílení"
+msgstr[1] "Smazat snapshoty sdílení"
+msgstr[2] "Smazat snapshoty sdílení"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "Smazat pravidlo snapshotu sdílení"
+msgstr[1] "Smazat pravidla snapshotu sdílení"
+msgstr[2] "Smazat pravidla snapshotu sdílení"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "Smazat typ sdílení"
+msgstr[1] "Smazat typy sdílení"
+msgstr[2] "Smazat typy sdílení"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "Smazat snapshot"
+msgstr[1] "Smazat snapshoty"
+msgstr[2] "Smazat snapshoty"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Smazat zprávu uživatele"
+msgstr[1] "Smazat zprávy uživatele"
+msgstr[2] "Smazat zprávy uživatele"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Zámek smazán"
+msgstr[1] "Zámky smazány"
+msgstr[2] "Zámky smazány"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "Replika smazána"
+msgstr[1] "Repliky smazány"
+msgstr[2] "Repliky smazány"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "Pravidlo smazáno"
+msgstr[1] "Pravidla smazána"
+msgstr[2] "Pravidla smazána"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "Bezpečnostní služba smazána"
+msgstr[1] "Bezpečnostní služby smazány"
+msgstr[2] "Bezpečnostní služby smazány"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "Sdílení smazáno"
+msgstr[1] "Sdílení smazána"
+msgstr[2] "Sdílení smazána"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "Skupina sdílení smazána"
+msgstr[1] "Skupiny sdílení smazány"
+msgstr[2] "Skupiny sdílení smazány"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "Snapshot skupiny sdílení smazán"
+msgstr[1] "Snapshoty skupin sdílení smazány"
+msgstr[2] "Snapshoty skupin sdílení smazány"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "Typ skupiny sdílení smazán"
+msgstr[1] "Typy skupin sdílení smazány"
+msgstr[2] "Typy skupin sdílení smazány"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "Síť sdílení smazána"
+msgstr[1] "Sítě sdílení smazány"
+msgstr[2] "Sítě sdílení smazány"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "Server sdílení smazán"
+msgstr[1] "Servery sdílení smazány"
+msgstr[2] "Servery sdílení smazány"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "Snapshot sdílení smazán"
+msgstr[1] "Snapshoty sdílení smazány"
+msgstr[2] "Snapshoty sdílení smazány"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "Pravidlo snapshotu sdílení smazáno"
+msgstr[1] "Pravidla snapshotu sdílení smazána"
+msgstr[2] "Pravidla snapshotu sdílení smazána"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "Typ sdílení smazán"
+msgstr[1] "Typy sdílení smazány"
+msgstr[2] "Typy sdílení smazány"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "Snapshot smazán"
+msgstr[1] "Snapshoty smazány"
+msgstr[2] "Snapshoty smazány"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Zpráva uživatele smazána"
+msgstr[1] "Zprávy uživatele smazány"
+msgstr[2] "Zprávy uživatele smazány"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "Mazání"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "Mazání"
+
+msgid "Description"
+msgstr "Popis"
+
+msgid "Description:"
+msgstr "Popis:"
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "Cílový hostitel a fond, kam bude sdílení migrováno."
+
+msgid "Domain"
+msgstr "Doména"
+
+msgid "Driver handles share servers"
+msgstr "Servery sdílení spravuje ovladač"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr "Volby ovladače („volume_id“ pro ovladač Generic atd.)"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "Duplicitní klíče „%s“."
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Edit Export Location Metadata"
+msgstr "Upravit metadata umístění exportu"
+
+msgid "Edit Lock"
+msgstr "Upravit zámek"
+
+msgid "Edit Lock Reason"
+msgstr "Upravit důvod zámku"
+
+msgid "Edit Metadata"
+msgstr "Upravit metadata"
+
+msgid "Edit Rule Metadata"
+msgstr "Upravit metadata pravidla"
+
+msgid "Edit Security Service"
+msgstr "Upravit bezpečnostní službu"
+
+msgid "Edit Share"
+msgstr "Upravit sdílení"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Upravit metadata umístění exportu sdílení"
+
+msgid "Edit Share Metadata"
+msgstr "Upravit metadata sdílení"
+
+msgid "Edit Share Network"
+msgstr "Upravit síť sdílení"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Upravit metadata podsítě sítě sdílení"
+
+msgid "Edit Share Snapshot"
+msgstr "Upravit snapshot sdílení"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Upravit metadata snapshotu sdílení"
+
+msgid "Edit Share network"
+msgstr "Upravit síť sdílení"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr ""
+"Vynutí migraci snapshotů sdílení do cíle. Při nastavení na True nebude "
+"proveden pokus o migraci s asistencí hostitele."
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr ""
+"Vynutí migraci bez přerušení. Při nastavení na True nebude proveden pokus o "
+"migraci s asistencí hostitele."
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Vynutí, aby sdílení zůstalo během přesunu obsahu zapisovatelné. Při nastavení"
+" na True nebude proveden pokus o migraci s asistencí hostitele."
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Vynutí zachování všech metadat souborů při přesunu obsahu. Při nastavení na "
+"True nebude proveden pokus o migraci s asistencí hostitele."
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr ""
+"Vynutí migraci s asistencí hostitele, která obchází optimalizace ovladače."
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "Chyba"
+
+msgid "Expected only pairs of key=value."
+msgstr "Povoleny jsou pouze dvojice klíč=hodnota."
+
+msgid "Expires at"
+msgstr "Platnost do"
+
+msgid "Export Locations"
+msgstr "Umístění exportu"
+
+msgid "Export location"
+msgstr "Umístění exportu"
+
+msgid "Export location metadata updated."
+msgstr "Metadata umístění exportu aktualizována."
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr "Umístění exportu sdílení. Příklad pro NFS: 1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "Umístění exportu"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "Chyba rozšiřování"
+
+msgid "Extra Spec"
+msgstr "Dodatečná specifikace"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr ""
+"Dodatečná specifikace „driver_handles_share_servers“ je povinná a musí mít "
+"logickou hodnotu."
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr ""
+"Dodatečná specifikace „driver_handles_share_servers“ je povinná a musí mít "
+"logickou hodnotu."
+
+msgid "Extra specs"
+msgstr "Dodatečné specifikace"
+
+msgid "Force Host Assisted Migration"
+msgstr "Vynutit migraci s asistencí hostitele"
+
+msgid "From here you can modify name and description of a security service."
+msgstr "Zde můžete upravit název a popis bezpečnostní služby."
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr "Zde můžete upravit název a popis snapshotu skupiny sdílení."
+
+msgid "From here you can modify name and description of a share network."
+msgstr "Zde můžete upravit název a popis sítě sdílení."
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr "Zde můžete upravit název a popis snapshotu."
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr "Zde můžete upravit název, popis a viditelnost skupiny sdílení."
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr "Zde můžete upravit název, popis a viditelnost sdílení."
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Zde můžete upravit název, popis, dodatečné specifikace a viditelnost typu "
+"sdílení."
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr "Zde můžete sdílení vrátit k jeho nejnovějšímu snapshotu."
+
+msgid "From here you can update share network info. "
+msgstr "Zde můžete aktualizovat informace o síti sdílení."
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr "Zde můžete aktualizovat výchozí kvóty sdílení (maximální limity)."
+
+msgid "Get Migration Progress"
+msgstr "Získat průběh migrace"
+
+msgid "Get migration progress"
+msgstr "Získat průběh migrace"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr ""
+"Nesprávná hodnota pole „driver_options“. Povoleny jsou pouze dvojice "
+"klíč=hodnota."
+
+msgid "Group specs"
+msgstr "Specifikace skupiny"
+
+msgid "Here can be modified extra specs for share type."
+msgstr "Zde lze upravit dodatečné specifikace typu sdílení."
+
+msgid "Here can be modified group specs for share group type."
+msgstr "Zde lze upravit specifikace skupiny pro typ skupiny sdílení."
+
+msgid "Host"
+msgstr "Hostitel"
+
+msgid "Host of share"
+msgstr "Hostitel sdílení"
+
+msgid "Host to migrate share"
+msgstr "Hostitel, na kterého se má sdílení migrovat"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr ""
+"Hostitel, na kterém se sdílení nachází, například: some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr ""
+"Nesprávná hodnota povinné dodatečné specifikace "
+"„spec_driver_handles_share_servers“. Povolené hodnoty jsou %s. Velikost "
+"písmen se nerozlišuje."
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "Používá se"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "Používá se"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "Neaktivní"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Neplatný formát: každý řádek musí obsahovat dvojici „key=value“. Pokud jste "
+"chtěli klíč smazat, ujistěte se, že existuje."
+
+msgid "Is admin only"
+msgstr "Pouze pro správce"
+
+msgid "Is admin only:"
+msgstr "Pouze pro správce:"
+
+msgid "Is default"
+msgstr "Výchozí"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "Klíč „%s“ má nesprávnou délku."
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "Klíč nesmí obsahovat mezery. Viz řetězec „%s“."
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "Klíče nesmí obsahovat mezery. Chyba v „%s“."
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Lock Reason"
+msgstr "Důvod zámku"
+
+msgid "Lock reason updated successfully."
+msgstr "Důvod zámku úspěšně aktualizován."
+
+msgid "Locked Access Rules"
+msgstr "Uzamčená pravidla přístupu"
+
+msgid "Locked Shares"
+msgstr "Uzamčená sdílení"
+
+msgid "Make visible to users from all projects"
+msgstr "Zviditelnit pro uživatele ze všech projektů"
+
+msgid "Manage"
+msgstr "Spravovat"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "Chyba převzetí do správy"
+
+msgid "Manage Replicas"
+msgstr "Spravovat repliky"
+
+msgid "Manage Rules"
+msgstr "Správa pravidel"
+
+msgid "Manage Share"
+msgstr "Spravovat sdílení"
+
+msgid "Manage Share Group Type Access"
+msgstr "Spravovat přístup k typu skupiny sdílení"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "Spravovat pravidla snapshotu sdílení"
+
+msgid "Manage Share Type Access"
+msgstr "Spravovat přístup k typu sdílení"
+
+msgid "Message"
+msgstr "Zpráva"
+
+msgid "Message Level"
+msgstr "Úroveň zprávy"
+
+msgid "Metadata"
+msgstr "Metadata"
+
+msgid "Migrate Share"
+msgstr "Migrovat sdílení"
+
+msgid "Migrate a Share"
+msgstr "Migrovat sdílení"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Migruje existující sdílení na jiného hostitele Manila. Všechna data sdílení "
+"budou přesunuta z jednoho hostitele na druhého. <br> <br> Odpovídá příkazu "
+"<tt>'openstack share migration start'</tt>."
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "Migrace"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "Cíl migrace"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr "Migrace sdílení %(name)s je na %(progress)s procentech."
+
+msgid "Mount snapshot support"
+msgstr "Podpora připojení snapshotů"
+
+msgid "Name"
+msgstr "Jméno"
+
+msgid "Name:"
+msgstr "Jméno:"
+
+msgid "Network handling enabled:"
+msgstr "Povolena správa sítě:"
+
+msgid "Networks"
+msgstr "Sítě"
+
+msgid "Neutron Network"
+msgstr "Síť Neutron"
+
+msgid "Neutron Subnet"
+msgstr "Podsíť Neutron"
+
+msgid "New Size (GiB)"
+msgstr "Nová velikost (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "Nová síť sdílení pro migrované sdílení"
+
+msgid "New share type to be set in migrating share"
+msgstr "Nový typ sdílení pro migrované sdílení"
+
+msgid "New size must be different from the existing size"
+msgstr "Nová velikost se musí lišit od stávající"
+
+msgid "No projects found."
+msgstr "Nenalezeny žádné projekty."
+
+msgid "No projects selected."
+msgstr "Nejsou vybrány žádné projekty."
+
+msgid "No security services found."
+msgstr "Nebyly nalezeny žádné bezpečnostní služby."
+
+msgid "No security services selected."
+msgstr "Nejsou vybrány žádné bezpečnostní služby."
+
+msgid "No source, empty share"
+msgstr "Bez zdroje, prázdné sdílení"
+
+msgid "No source, empty share group"
+msgstr "Bez zdroje, prázdná skupina sdílení"
+
+msgid "Nondisruptive"
+msgstr "Bez přerušení"
+
+msgid "None"
+msgstr "Žádný"
+
+msgid "Number of Share Snapshots"
+msgstr "Počet snapshotů sdílení"
+
+msgid "Number of Shares"
+msgstr "Počet sdílení"
+
+msgid "Obtain Migration Progress"
+msgstr "Získat průběh migrace"
+
+msgid "Obtain migration progress of a Share"
+msgstr "Získat průběh migrace sdílení"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Získá průběh probíhající migrace sdílení. <br> <br> Odpovídá příkazu "
+"<tt>'openstack share migration show'</tt>."
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "Jeden řádek – jedna akce. Prázdné řetězce budou ignorovány."
+
+msgid "Organizational Unit"
+msgstr "Organizační jednotka"
+
+msgid "Overview"
+msgstr "Přehled"
+
+msgid "Parent Share"
+msgstr "Nadřazené sdílení"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Passwords do not match."
+msgstr "Hesla se neshodují."
+
+msgid "Path"
+msgstr "Cesta"
+
+msgid "Path:"
+msgstr "Cesta:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr "Popis formuláře pro správu přístupu k typům skupin sdílení."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr "Popis formuláře pro správu přístupu k typům sdílení."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Zvolte název nového snapshotu skupiny sdílení, který bude vytvořen ze skupiny"
+" sdílení <b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Upřednostňované"
+
+msgid "Preferred:"
+msgstr "Upřednostňované:"
+
+msgid "Preserve Metadata"
+msgstr "Zachovat metadata"
+
+msgid "Preserve Snapshots"
+msgstr "Zachovat snapshoty"
+
+msgid "Private"
+msgstr "Soukromé"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project ID"
+msgstr "ID projektu"
+
+msgid "Projects with access to share group type"
+msgstr "Projekty s přístupem k typu skupiny sdílení"
+
+msgid "Projects with access to share type"
+msgstr "Projekty s přístupem k typu sdílení"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Public"
+msgstr "Veřejné"
+
+msgid "Quota Name"
+msgstr "Název kvóty"
+
+msgid "Replica Details"
+msgstr "Podrobnosti repliky"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "Podrobnosti repliky: %(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "Stav replikace"
+
+msgid "Replica state"
+msgstr "Stav replikace"
+
+msgid "Replicas"
+msgstr "Repliky"
+
+msgid "Request ID"
+msgstr "ID požadavku"
+
+msgid "Reset Replica State"
+msgstr "Resetovat stav replikace repliky"
+
+msgid "Reset Replica Status"
+msgstr "Resetovat stav repliky"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr "Resetovat stav snapshotu skupiny sdílení"
+
+msgid "Reset Share Group Status"
+msgstr "Resetovat stav skupiny sdílení"
+
+msgid "Reset Status"
+msgstr "Resetovat stav"
+
+msgid "Reset replica state"
+msgstr "Resetovat stav replikace repliky"
+
+msgid "Reset replica status"
+msgstr "Resetovat stav repliky"
+
+msgid "Reset share replica's state with ID"
+msgstr "Resetovat stav replikace repliky sdílení s ID"
+
+msgid "Reset share replica's status with ID"
+msgstr "Resetovat stav repliky sdílení s ID"
+
+msgid "Reset state"
+msgstr "Resetovat stav replikace"
+
+msgid "Reset status"
+msgstr "Resetovat stav"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr "Resetovat stav snapshotu skupiny sdílení <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Resetovat stav skupiny sdílení <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr ""
+"Resetování stavu replikace repliky („%(id)s“) z „%(from)s“ na „%(to)s“."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "Resetování stavu repliky („%(id)s“) z „%(from)s“ na „%(to)s“."
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr "Resetování stavu skupiny sdílení („%(id)s“) z „%(from)s“ na „%(to)s“."
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Resetování stavu snapshotu skupiny sdílení („%(id)s“) z „%(from)s“ na "
+"„%(to)s“."
+
+msgid "Resize"
+msgstr "Změnit velikost"
+
+msgid "Resize Share"
+msgstr "Změnit velikost sdílení"
+
+msgid "Resize the size of a share."
+msgstr "Změnit velikost sdílení."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Velikost sdílení „%s“ změněna"
+
+msgid "Resource Action"
+msgstr "Akce prostředku"
+
+msgid "Resource ID"
+msgstr "ID prostředku"
+
+msgid "Resource Locks"
+msgstr "Zámky prostředků"
+
+msgid "Resource Type"
+msgstr "Typ prostředku"
+
+msgid "Resync"
+msgstr "Znovu synchronizovat"
+
+msgid "Resync Replica"
+msgstr "Znovu synchronizovat repliku"
+
+msgid "Resync replica"
+msgstr "Znovu synchronizovat repliku"
+
+msgid "Resync share replica with ID"
+msgstr "Znovu synchronizovat repliku sdílení s ID"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "Opětovná synchronizace repliky „%s“"
+
+msgid "Revert Share"
+msgstr "Vrátit sdílení"
+
+msgid "Revert Share to a Snapshot"
+msgstr "Vrátit sdílení ke snapshotu"
+
+msgid "Revert share to a snapshot"
+msgstr "Vrátit sdílení ke snapshotu"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "Chyba vracení"
+
+msgid "Rules"
+msgstr "Pravidla"
+
+msgid "Save Changes"
+msgstr "Uložit změny"
+
+msgid "Security Service Details"
+msgstr "Podrobnosti bezpečnostní služby"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "Podrobnosti bezpečnostní služby: %(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "Přehled bezpečnostní služby"
+
+msgid "Security Services"
+msgstr "Bezpečnostní služby"
+
+msgid "Security services within share network"
+msgstr "Bezpečnostní služby v síti sdílení"
+
+msgid "Select parameters of share group you want to create."
+msgstr "Vyberte parametry skupiny sdílení, kterou chcete vytvořit."
+
+msgid "Select parameters of share you want to create."
+msgstr "Vyberte parametry sdílení, které chcete vytvořit."
+
+msgid "Selected Networks"
+msgstr "Vybrané sítě"
+
+msgid "Selected Projects"
+msgstr "Vybrané projekty"
+
+msgid "Selected projects"
+msgstr "Vybrané projekty"
+
+msgid "Selected security services"
+msgstr "Vybrané bezpečnostní služby"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Set Replica as Active"
+msgstr "Nastavit repliku jako aktivní"
+
+msgid "Set as Active"
+msgstr "Nastavit jako aktivní"
+
+msgid "Set maximum quotas for the project."
+msgstr "Nastavit maximální kvóty pro projekt."
+
+msgid "Set share replica with ID"
+msgstr "Nastavit repliku sdílení s ID"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "Nastavování repliky „%s“ jako aktivní..."
+
+msgid "Share"
+msgstr "Sdílení"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr "Sdílení „%(s)s“ bylo úspěšně vráceno ke snapshotu „%(ss)s“"
+
+msgid "Share Details"
+msgstr "Podrobnosti sdílení"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "Podrobnosti sdílení: %(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "Podrobnosti sdílení: %(share_name)s"
+
+msgid "Share Group"
+msgstr "Skupina sdílení"
+
+msgid "Share Group Details"
+msgstr "Podrobnosti skupiny sdílení"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "Podrobnosti skupiny sdílení: %s"
+
+msgid "Share Group Name"
+msgstr "Název skupiny sdílení"
+
+msgid "Share Group Overview"
+msgstr "Přehled skupiny sdílení"
+
+msgid "Share Group Snapshot"
+msgstr "Snapshot skupiny sdílení"
+
+msgid "Share Group Snapshot Details"
+msgstr "Podrobnosti snapshotu skupiny sdílení"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr "Podrobnosti snapshotu skupiny sdílení: %(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "Přehled snapshotu skupiny sdílení"
+
+msgid "Share Group Snapshots"
+msgstr "Snapshoty skupin sdílení"
+
+msgid "Share Group Type"
+msgstr "Typ skupiny sdílení"
+
+msgid "Share Group Type ID:"
+msgstr "ID typu skupiny sdílení:"
+
+msgid "Share Group Type Name:"
+msgstr "Název typu skupiny sdílení:"
+
+msgid "Share Group Type Specs:"
+msgstr "Specifikace typu skupiny sdílení:"
+
+msgid "Share Group Types"
+msgstr "Typy skupin sdílení"
+
+msgid "Share Groups"
+msgstr "Skupiny sdílení"
+
+msgid "Share ID"
+msgstr "ID sdílení"
+
+msgid "Share Instance Details"
+msgstr "Podrobnosti instance sdílení"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "Podrobnosti instance sdílení: %s"
+
+msgid "Share Instance Overview"
+msgstr "Přehled instance sdílení"
+
+msgid "Share Instances"
+msgstr "Instance sdílení"
+
+msgid "Share Limits"
+msgstr "Limity sdílení"
+
+msgid "Share Name"
+msgstr "Název sdílení"
+
+msgid "Share Network"
+msgstr "Síť sdílení"
+
+msgid "Share Network Details"
+msgstr "Podrobnosti sítě sdílení"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "Podrobnosti sítě sdílení: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "ID sítě sdílení"
+
+msgid "Share Network Info"
+msgstr "Informace o síti sdílení"
+
+msgid "Share Network Overview"
+msgstr "Přehled sítě sdílení"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadata podsítě sítě sdílení aktualizována."
+
+msgid "Share Networks"
+msgstr "Sítě sdílení"
+
+msgid "Share Overview"
+msgstr "Přehled sdílení"
+
+msgid "Share Protocol"
+msgstr "Protokol sdílení"
+
+msgid "Share Quotas"
+msgstr "Kvóty sdílení"
+
+msgid "Share Replica ID"
+msgstr "ID repliky sdílení"
+
+msgid "Share Replica ID:"
+msgstr "ID repliky sdílení:"
+
+msgid "Share Replica Overview"
+msgstr "Přehled repliky sdílení"
+
+msgid "Share Replicas"
+msgstr "Repliky sdílení"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "Repliky sdílení: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "Pravidla sdílení"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "Pravidla sdílení: %(share_display_name)s"
+
+msgid "Share Server"
+msgstr "Server sdílení"
+
+msgid "Share Server Details"
+msgstr "Podrobnosti serveru sdílení"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "Podrobnosti serveru sdílení: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "ID serveru sdílení"
+
+msgid "Share Server Overview"
+msgstr "Přehled serveru sdílení"
+
+msgid "Share Servers"
+msgstr "Servery sdílení"
+
+msgid "Share Snapshot Details"
+msgstr "Podrobnosti snapshotu sdílení"
+
+msgid "Share Snapshot Name"
+msgstr "Název snapshotu sdílení"
+
+msgid "Share Snapshot Overview"
+msgstr "Přehled snapshotu sdílení"
+
+msgid "Share Snapshot Rules"
+msgstr "Pravidla snapshotu sdílení"
+
+msgid "Share Snapshot gigabytes"
+msgstr "Gigabajty snapshotů sdílení"
+
+msgid "Share Snapshots"
+msgstr "Snapshoty sdílení"
+
+msgid "Share Snapshots Storage"
+msgstr "Úložiště snapshotů sdílení"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Snapshoty sdílení slouží k ukládání změn sdílení a k vytváření sdílení."
+
+msgid "Share Source"
+msgstr "Zdroj sdílení"
+
+msgid "Share Storage"
+msgstr "Úložiště sdílení"
+
+msgid "Share Type"
+msgstr "Typ sdílení"
+
+msgid "Share Type Name:"
+msgstr "Název typu sdílení:"
+
+msgid "Share Type Visibility:"
+msgstr "Viditelnost typu sdílení:"
+
+msgid "Share Types"
+msgstr "Typy sdílení"
+
+msgid "Share Types (multiple available)"
+msgstr "Typy sdílení (více dostupných)"
+
+msgid "Share Types (one available)"
+msgstr "Typy sdílení (jeden dostupný)"
+
+msgid "Share gigabytes"
+msgstr "Gigabajty sdílení"
+
+msgid "Share name to be assigned"
+msgstr "Název, který bude sdílení přiřazen"
+
+msgid "Share network"
+msgstr "Síť sdílení"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Sítě sdílení obsahují síťové údaje, které se použijí k vytvoření instance "
+"služby hostující sdílení."
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "Replika sdílení %s byla smazána."
+
+msgid "Share server"
+msgstr "Server sdílení"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr ""
+"Velikost sdílení musí být stejná nebo větší než velikost snapshotu (%sGiB)"
+
+msgid "Share snapshot gigabytes"
+msgstr "Gigabajty snapshotů sdílení"
+
+msgid "Share snapshots"
+msgstr "Snapshoty sdílení"
+
+msgid "Share type"
+msgstr "Typ sdílení"
+
+msgid "Share types"
+msgstr "Typy sdílení"
+
+msgid "Shares"
+msgstr "Sdílení"
+
+msgid "Shares on this server"
+msgstr "Sdílení na tomto serveru"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Chyba zmenšování"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Size (GiB)"
+msgstr "Velikost (GiB)"
+
+msgid "Snapshot"
+msgstr "Snapshot"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "Podrobnosti snapshotu: %(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "ID snapshotu"
+
+msgid "Snapshot Overview"
+msgstr "Přehled snapshotu"
+
+msgid "Snapshot Replica ID:"
+msgstr "ID repliky snapshotu:"
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "Pravidla snapshotu: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadata snapshotu aktualizována."
+
+msgid "Source"
+msgstr "Zdroj"
+
+msgid "Source Share Group"
+msgstr "Zdrojová skupina sdílení"
+
+msgid "Source Share Group Snapshot"
+msgstr "Zdrojový snapshot skupiny sdílení"
+
+msgid "Source Type"
+msgstr "Typ zdroje"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Zadejte zónu dostupnosti nebo existující podsíť. Pokud nezadáte žádné údaje, "
+"bude automaticky vytvořena výchozí podsíť bez zóny "
+"dostupnosti.<br><br><b>Metadata:</b> volitelné klíče a hodnoty metadat "
+"oddělené znakem „=“, každá dvojice na novém řádku. Například key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr ""
+"Zadejte novou síť sdílení. Tento parametr nezadávejte, pokud má migrované "
+"sdílení zůstat ve své současné síti sdílení."
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr ""
+"Zadejte nový typ sdílení. Tento parametr nezadávejte, pokud si má migrované "
+"sdílení ponechat svůj současný typ."
+
+msgid "Specs"
+msgstr "Specifikace"
+
+msgid "Start migration"
+msgstr "Zahájit migraci"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Status:"
+msgstr "Stav:"
+
+msgid "Submit"
+msgstr "Odeslat"
+
+msgid "Subnet"
+msgstr "Podsíť"
+
+msgid "Subnets"
+msgstr "Podsítě"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "Bezpečnostní služba úspěšně vytvořena: %s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "Typ skupiny sdílení úspěšně vytvořen: %s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Podsíť úspěšně vytvořena pro síť sdílení: %s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "Síť sdílení úspěšně vytvořena: %s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "Typ sdílení úspěšně vytvořen: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr "Požadavek na zrušení migrace sdílení úspěšně odeslán: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr "Požadavek na dokončení migrace sdílení úspěšně odeslán: %s."
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr "Požadavek na převzetí sdílení do správy úspěšně odeslán: %s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr "Požadavek na migraci sdílení úspěšně odeslán: %s."
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr "Požadavek na zrušení správy sdílení úspěšně odeslán: %s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr ""
+"Specifikace skupiny pro typ skupiny sdílení „%s“ úspěšně aktualizovány."
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "Bezpečnostní služba „%s“ úspěšně aktualizována"
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Typ sdílení „%s“ úspěšně aktualizován."
+
+msgid "Task state"
+msgstr "Stav úlohy"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr "Vypršel časový limit operace změny velikosti. Zkuste to znovu."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"Bezpečnostní službu mohou ovladače backendu použít ke konfiguraci klientů pro"
+" bezpečnější používání sdílení."
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr "Typ skupiny sdílení určuje vlastnosti backendu skupin sdílení."
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr "Velikost sdílení nesmí být menší než velikost snapshotu (%sGiB)"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr "Typ sdílení určuje vlastnosti backendu sdílení."
+
+msgid "To add extra specs use:"
+msgstr "Dodatečné specifikace přidáte pomocí:"
+
+msgid "To add extra-specs use:"
+msgstr "Dodatečné specifikace přidáte pomocí:"
+
+msgid "To add group specs use:"
+msgstr "Specifikace skupiny přidáte pomocí:"
+
+msgid "To add group-specs use:"
+msgstr "Specifikace skupiny přidáte pomocí:"
+
+msgid "To add metadata use:"
+msgstr "Metadata přidáte pomocí:"
+
+msgid "To unset extra specs use:"
+msgstr "Dodatečné specifikace zrušíte pomocí:"
+
+msgid "To unset group specs use:"
+msgstr "Specifikace skupiny zrušíte pomocí:"
+
+msgid "To unset metadata use:"
+msgstr "Metadata zrušíte pomocí:"
+
+msgid "Total Gibibytes"
+msgstr "Celkem gibibajtů"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Unable to add rule."
+msgstr "Nelze přidat pravidlo."
+
+msgid "Unable to add snapshot rule."
+msgstr "Nelze přidat pravidlo snapshotu."
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr "Migraci sdílení %s nyní nelze zrušit."
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "Nelze dokončit migraci sdílení %s."
+
+msgid "Unable to create security service."
+msgstr "Nelze vytvořit bezpečnostní službu."
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Nelze vytvořit sdílení %s."
+
+msgid "Unable to create share group snapshot."
+msgstr "Nelze vytvořit snapshot skupiny sdílení."
+
+msgid "Unable to create share group type."
+msgstr "Nelze vytvořit typ skupiny sdílení."
+
+msgid "Unable to create share group."
+msgstr "Nelze vytvořit skupinu sdílení."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Nelze vytvořit síť sdílení „%s“."
+
+msgid "Unable to create share network subnet."
+msgstr "Nelze vytvořit podsíť sítě sdílení."
+
+msgid "Unable to create share network."
+msgstr "Nelze vytvořit síť sdílení."
+
+msgid "Unable to create share replica."
+msgstr "Nelze vytvořit repliku sdílení."
+
+msgid "Unable to create share snapshot."
+msgstr "Nelze vytvořit snapshot sdílení."
+
+msgid "Unable to create share type."
+msgstr "Nelze vytvořit typ sdílení."
+
+msgid "Unable to create share."
+msgstr "Nelze vytvořit sdílení."
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Nelze smazat zprávu „%s“"
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "Nelze smazat repliku „%s“."
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "Nelze smazat pravidlo „%s“."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Nelze smazat sdílení „%s“."
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr ""
+"Nelze smazat snapshot skupiny sdílení „%s“. Závisí na něm jedna nebo více "
+"skupin sdílení."
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr "Nelze smazat snapshot „%s“. Závisí na něm jedno nebo více sdílení."
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "Nelze smazat pravidlo snapshotu „%s“."
+
+msgid "Unable to get information about share group type access."
+msgstr "Nelze získat informace o přístupu k typu skupiny sdílení."
+
+msgid "Unable to get information about share type access."
+msgstr "Nelze získat informace o přístupu k typu sdílení."
+
+msgid "Unable to get list of projects."
+msgstr "Nelze získat seznam projektů."
+
+msgid "Unable to get manila default quota."
+msgstr "Nelze získat výchozí kvótu služby Manila."
+
+msgid "Unable to get the security services hosts"
+msgstr "Nelze získat hostitele bezpečnostních služeb"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr "Nelze získat zadanou skupinu sdílení „%s“ pro vytvoření snapshotu."
+
+msgid "Unable to initialize neutron networks."
+msgstr "Nelze inicializovat sítě Neutron."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Nelze inicializovat podsítě Neutron."
+
+msgid "Unable to load the specified share group snapshot."
+msgstr "Nelze načíst zadaný snapshot skupiny sdílení."
+
+msgid "Unable to load the specified snapshot."
+msgstr "Nelze načíst zadaný snapshot."
+
+msgid "Unable to manage share"
+msgstr "Sdílení nelze převzít do správy"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "Nelze migrovat sdílení %s."
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr "Průběh migrace sdílení %s nyní nelze získat."
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr "Nelze resetovat stav replikace repliky „%s“."
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "Nelze resetovat stav repliky „%s“."
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr "Nelze resetovat stav skupiny sdílení „%s“."
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr "Nelze resetovat stav snapshotu skupiny sdílení „%s“."
+
+msgid "Unable to resize share."
+msgstr "Nelze změnit velikost sdílení."
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "Nelze znovu synchronizovat repliku „%s“."
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Nelze získat zámky: %s."
+
+msgid "Unable to retrieve default share quotas."
+msgstr "Nelze získat výchozí kvóty sdílení."
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "Nelze získat podrobnosti repliky %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "Nelze získat umístění exportu."
+
+msgid "Unable to retrieve list of projects."
+msgstr "Nelze získat seznam projektů."
+
+msgid "Unable to retrieve lock details."
+msgstr "Nelze získat podrobnosti zámku."
+
+msgid "Unable to retrieve messages list."
+msgstr "Nelze získat seznam zpráv."
+
+msgid "Unable to retrieve quotas."
+msgstr "Nelze získat kvóty."
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "Nelze získat repliku „%s“."
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr "Nelze získat podrobnosti bezpečnostní služby „%s“."
+
+msgid "Unable to retrieve security service."
+msgstr "Nelze získat bezpečnostní službu."
+
+msgid "Unable to retrieve security services"
+msgstr "Nelze získat bezpečnostní služby"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Nelze získat sdílení %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Nelze získat pravidlo přístupu ke sdílení."
+
+msgid "Unable to retrieve share details."
+msgstr "Nelze získat podrobnosti sdílení."
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "Nelze získat skupinu sdílení „%s“."
+
+msgid "Unable to retrieve share group details."
+msgstr "Nelze získat podrobnosti skupiny sdílení."
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr "Nelze získat snapshot skupiny sdílení „%s“."
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr "Nelze získat podrobnosti snapshotu skupiny sdílení."
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr "Nelze získat seznam snapshotů skupin sdílení."
+
+msgid "Unable to retrieve share group snapshot."
+msgstr "Nelze získat snapshot skupiny sdílení."
+
+msgid "Unable to retrieve share group snapshots."
+msgstr "Nelze získat snapshoty skupin sdílení."
+
+msgid "Unable to retrieve share group type."
+msgstr "Nelze získat typ skupiny sdílení."
+
+msgid "Unable to retrieve share group types."
+msgstr "Nelze získat typy skupin sdílení."
+
+msgid "Unable to retrieve share group."
+msgstr "Nelze získat skupinu sdílení."
+
+msgid "Unable to retrieve share groups."
+msgstr "Nelze získat skupiny sdílení."
+
+msgid "Unable to retrieve share instance details."
+msgstr "Nelze získat podrobnosti instance sdílení."
+
+msgid "Unable to retrieve share instances."
+msgstr "Nelze získat instance sdílení."
+
+msgid "Unable to retrieve share limit information."
+msgstr "Nelze získat informace o limitech sdílení."
+
+msgid "Unable to retrieve share list."
+msgstr "Nelze získat seznam sdílení."
+
+msgid "Unable to retrieve share network details."
+msgstr "Nelze získat podrobnosti sítě sdílení."
+
+msgid "Unable to retrieve share network subnets."
+msgstr "Nelze získat podsítě sítě sdílení."
+
+msgid "Unable to retrieve share network."
+msgstr "Nelze získat síť sdílení."
+
+msgid "Unable to retrieve share networks"
+msgstr "Nelze získat sítě sdílení"
+
+msgid "Unable to retrieve share quotas."
+msgstr "Nelze získat kvóty sdílení."
+
+msgid "Unable to retrieve share replicas."
+msgstr "Nelze získat repliky sdílení."
+
+msgid "Unable to retrieve share rules."
+msgstr "Nelze získat pravidla sdílení."
+
+msgid "Unable to retrieve share server details."
+msgstr "Nelze získat podrobnosti serveru sdílení."
+
+msgid "Unable to retrieve share servers"
+msgstr "Nelze získat servery sdílení"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr "Nelze získat pravidla snapshotu sdílení."
+
+msgid "Unable to retrieve share snapshot."
+msgstr "Nelze získat snapshot sdílení."
+
+msgid "Unable to retrieve share snapshots list."
+msgstr "Nelze získat seznam snapshotů sdílení."
+
+msgid "Unable to retrieve share snapshots."
+msgstr "Nelze získat snapshoty sdílení."
+
+msgid "Unable to retrieve share type."
+msgstr "Nelze získat typ sdílení."
+
+msgid "Unable to retrieve share types."
+msgstr "Nelze získat typy sdílení."
+
+msgid "Unable to retrieve share."
+msgstr "Nelze získat sdílení."
+
+msgid "Unable to retrieve snapshot details."
+msgstr "Nelze získat podrobnosti snapshotu."
+
+msgid "Unable to retrieve snapshot."
+msgstr "Nelze získat snapshot."
+
+msgid "Unable to retrieve the export location."
+msgstr "Nelze získat umístění exportu."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Nelze získat podsíť sítě sdílení."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Nelze získat podrobnosti zprávy uživatele."
+
+msgid "Unable to retrieve volume details."
+msgstr "Nelze získat podrobnosti svazku."
+
+msgid "Unable to revert share to the snapshot."
+msgstr "Sdílení nelze vrátit ke snapshotu."
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "Repliku „%s“ nelze nastavit jako aktivní."
+
+msgid "Unable to unmanage share."
+msgstr "Nelze zrušit správu sdílení."
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr "Nelze aktualizovat přístup k typu skupiny sdílení „%s“."
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr "Nelze aktualizovat přístup k typu sdílení „%s“."
+
+msgid "Unable to update default quotas."
+msgstr "Nelze aktualizovat výchozí kvóty."
+
+msgid "Unable to update export location metadata."
+msgstr "Nelze aktualizovat metadata umístění exportu."
+
+msgid "Unable to update group specs for share group type."
+msgstr "Nelze aktualizovat specifikace skupiny pro typ skupiny sdílení."
+
+msgid "Unable to update lock reason."
+msgstr "Nelze aktualizovat důvod zámku."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Nelze aktualizovat metadata podsítě."
+
+msgid "Unable to update rule metadata."
+msgstr "Nelze aktualizovat metadata pravidla."
+
+msgid "Unable to update security service."
+msgstr "Nelze aktualizovat bezpečnostní službu."
+
+msgid "Unable to update share group snapshot."
+msgstr "Nelze aktualizovat snapshot skupiny sdílení."
+
+msgid "Unable to update share group type."
+msgstr "Nelze aktualizovat typ skupiny sdílení."
+
+msgid "Unable to update share group."
+msgstr "Nelze aktualizovat skupinu sdílení."
+
+msgid "Unable to update share metadata."
+msgstr "Nelze aktualizovat metadata sdílení."
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "Nelze aktualizovat síť sdílení „%s“."
+
+msgid "Unable to update share network."
+msgstr "Nelze aktualizovat síť sdílení."
+
+msgid "Unable to update share snapshot."
+msgstr "Nelze aktualizovat snapshot sdílení."
+
+msgid "Unable to update share type."
+msgstr "Nelze aktualizovat typ sdílení."
+
+msgid "Unable to update share."
+msgstr "Nelze aktualizovat sdílení."
+
+msgid "Unable to update snapshot metadata."
+msgstr "Nelze aktualizovat metadata snapshotu."
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "Unknown Share"
+msgstr "Neznámé sdílení"
+
+msgid "Unmanage"
+msgstr "Zrušit správu"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "Chyba zrušení správy"
+
+msgid "Unmanage Share"
+msgstr "Zrušit správu sdílení"
+
+msgid "Update"
+msgstr "Aktualizovat"
+
+msgid "Update Share Group"
+msgstr "Aktualizovat skupinu sdílení"
+
+msgid "Update Share Group Snapshot"
+msgstr "Aktualizovat snapshot skupiny sdílení"
+
+msgid "Update Share Group Type"
+msgstr "Aktualizovat typ skupiny sdílení"
+
+msgid "Update Share Network"
+msgstr "Aktualizovat síť sdílení"
+
+msgid "Update Share Snapshot"
+msgstr "Aktualizovat snapshot sdílení"
+
+msgid "Update Share Type"
+msgstr "Aktualizovat typ sdílení"
+
+msgid "Update share network"
+msgstr "Aktualizovat síť sdílení"
+
+msgid "Update the reason why this resource is locked."
+msgstr "Aktualizovat důvod uzamčení tohoto prostředku."
+
+msgid "Updated"
+msgstr "Aktualizováno"
+
+msgid "Updated At"
+msgstr "Aktualizováno"
+
+msgid "Updated At:"
+msgstr "Aktualizováno:"
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "Přístup k typu skupiny sdílení „%s“ aktualizován."
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "Přístup k typu sdílení „%s“ aktualizován."
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "Síť sdílení „%s“ aktualizována."
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "Aktualizace sdílení „%s“"
+
+msgid "Updating share access rule metadata"
+msgstr "Aktualizace metadat pravidla přístupu ke sdílení"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "Aktualizace skupiny sdílení „%s“"
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "Aktualizace snapshotu skupiny sdílení „%s“"
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "Aktualizace metadat sdílení „%s“"
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "Aktualizace sítě sdílení „%s“"
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "Aktualizace snapshotu sdílení „%s“"
+
+msgid "Use share group snapshot as a source"
+msgstr "Použít snapshot skupiny sdílení jako zdroj"
+
+msgid "Use snapshot as a source"
+msgstr "Použít snapshot jako zdroj"
+
+msgid "User"
+msgstr "Uživatel"
+
+msgid "User Message"
+msgstr "Zpráva uživatele"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Podrobnosti zprávy uživatele: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Zprávy uživatele"
+
+msgid "User Messages Detail"
+msgstr "Podrobnosti zpráv uživatele"
+
+msgid "User Messages Details"
+msgstr "Podrobnosti zpráv uživatele"
+
+msgid "User Messages Overview"
+msgstr "Přehled zpráv uživatele"
+
+msgid "Visibility"
+msgstr "Viditelnost"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Po zrušení správy již sdílení nebude v OpenStacku viditelné. Sdílení však "
+"nebude smazáno. <br> <br> Odpovídá příkazu <tt>'openstack share "
+"abandon'</tt>."
+
+msgid "Writable"
+msgstr "Zapisovatelné"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Můžete aktualizovat důvod tohoto zámku prostředku."
+
+msgid "as Active?"
+msgstr "jako aktivní?"
+
+msgid "key=value pairs per line can be set"
+msgstr "Na každém řádku lze nastavit jednu dvojici klíč=hodnota"

@@ -1,0 +1,2361 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: manila-ui VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.launchpad.net/openstack-i18n/\n"
+"POT-Creation-Date: 2026-12-13 11:59+0000\n"
+"PO-Revision-Date: 2026-12-13 11:59+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"\"Gestionar\" un recurso compartido existente de un host de Manila. El "
+"recurso compartido pasará a ser visible en OpenStack. <br> <br> Equivale a la"
+" orden <tt>'openstack share adopt'</tt>."
+
+#, python-format
+msgid "%(used)s of %(quota)s GiB Used"
+msgstr "%(used)s de %(quota)s GiB Usados"
+
+#, python-format
+msgid "%(used)s of %(quota)s Used"
+msgstr "%(used)s de %(quota)s Usada"
+
+#, python-format
+msgid "%sGiB"
+msgstr "%sGiB"
+
+msgid "(Quota exceeded)"
+msgstr "(Cuota superada)"
+
+msgid "-"
+msgstr "-"
+
+msgid "Access Key"
+msgstr "Clave de acceso"
+
+msgid "Access Key:"
+msgstr "Clave de acceso:"
+
+msgid "Access Level"
+msgstr "Nivel de acceso"
+
+msgid "Access Level:"
+msgstr "Nivel de acceso:"
+
+msgid "Access Rules"
+msgstr "Reglas de acceso"
+
+msgid "Access To"
+msgstr "Acceso para"
+
+msgid "Access Type"
+msgstr "Tipo de acceso"
+
+msgid "Access to"
+msgstr "Acceso para"
+
+msgid "Access to:"
+msgstr "Acceso para:"
+
+msgid "Action"
+msgstr "Acción"
+
+msgctxt "Current status of share network"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "Current status of share server"
+msgid "Active"
+msgstr "Activo"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Add Rule"
+msgstr "Agregar regla"
+
+msgid "Add Security Service"
+msgstr "Añadir servicio de seguridad"
+
+msgid "Add Share Snapshot Rule"
+msgstr "Añadir regla a la instantánea de recurso compartido"
+
+msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Añadir una regla de política al recurso compartido: la regla 'ip' representa "
+"una dirección IPv4 o IPv6, la regla 'user' un nombre de usuario o grupo de "
+"usuarios y la regla 'cephx' un ID de autenticación de Ceph."
+
+msgid ""
+"Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
+"represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
+"'cert' rule represents certificate."
+msgstr ""
+"Añadir una regla de política a la instantánea: la regla 'ip' representa una "
+"dirección IP, la regla 'user' un nombre de usuario o grupo de usuarios, la "
+"regla 'cephx' un ID de autenticación de Ceph y la regla 'cert' un "
+"certificado."
+
+msgid "Add rule"
+msgstr "Agregar regla"
+
+msgid "Add security services to share network."
+msgstr "Añadir servicios de seguridad a la red de recursos compartidos."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr ""
+"Todos los pares key=value del campo de entrada se establecerán como "
+"metadatos."
+
+msgid "All keys and values must be in range from 1 to 255."
+msgstr ""
+"Todas las claves y los valores deben tener una longitud de entre 1 y 255."
+
+msgid "All pairs that are in field for left are set for this metadata."
+msgstr ""
+"Todos los pares del campo de la izquierda están definidos para estos "
+"metadatos."
+
+msgid "All pairs that are in field for left are set for this share group type."
+msgstr ""
+"Todos los pares del campo de la izquierda están definidos para este tipo de "
+"grupo de recursos compartidos."
+
+msgid "All pairs that are in field for left are set for this share type."
+msgstr ""
+"Todos los pares del campo de la izquierda están definidos para este tipo de "
+"recurso compartido."
+
+msgid "Allow project access to share group type."
+msgstr ""
+"Permitir el acceso de proyectos al tipo de grupo de recursos compartidos."
+
+msgid "Allow project access to share type."
+msgstr "Permitir el acceso de proyectos al tipo de recurso compartido."
+
+msgid "At least one security service must be specified."
+msgstr "Debe especificar al menos un servicio de seguridad."
+
+msgid "At least one share type must be specified."
+msgstr "Debe especificar al menos un tipo de recurso compartido."
+
+msgid "Availability Zone"
+msgstr "Zona de Disponibilidad"
+
+msgctxt "Current status of replica"
+msgid "Available"
+msgstr "Disponible"
+
+msgctxt "Current status of share"
+msgid "Available"
+msgstr "Disponible"
+
+msgctxt "Current status of snapshot"
+msgid "Available"
+msgstr "Disponible"
+
+msgid "Available networks"
+msgstr "Redes disponibles"
+
+msgid "Available projects"
+msgstr "Proyectos disponibles"
+
+msgid "Available security services"
+msgstr "Servicios de seguridad disponibles"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cancel Migration"
+msgstr "Cancelar la migración"
+
+msgid "Cancel migration"
+msgstr "Cancelar la migración"
+
+msgid "Cancel migration of a Share"
+msgstr "Cancelar la migración de un recurso compartido"
+
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Cancelar la migración de un recurso compartido que se está migrando. <br> "
+"<br> Equivale a la orden <tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"No se puede redimensionar a %(new)i GiB. Solo hay %(avail)i GiB disponibles."
+
+msgid "Capabilities"
+msgstr "Capacidades"
+
+msgid "Choose a snapshot"
+msgstr "Seleccione una instantánea"
+
+msgid "Complete Migration"
+msgstr "Completar la migración"
+
+msgid "Complete migration"
+msgstr "Completar la migración"
+
+msgid "Complete migration of a Share"
+msgstr "Completar la migración de un recurso compartido"
+
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Completar la migración a otro host de Manila de un recurso compartido que se "
+"está migrando. Es de esperar que esta operación cause interrupciones. <br> "
+"<br> Equivale a la orden <tt>'openstack share migration complete'</tt>."
+
+msgid "Confirm Migration Cancelling of Share"
+msgstr "Confirmar la cancelación de la migración del recurso compartido"
+
+msgid "Confirm Migration Completion of Share"
+msgstr "Confirmar la finalización de la migración del recurso compartido"
+
+msgid "Confirm Obtaining migration progress of Share"
+msgstr ""
+"Confirmar la obtención del progreso de la migración del recurso compartido"
+
+msgid "Confirm Password"
+msgstr "Confirme la contraseña"
+
+msgid "Confirm Unmanage Share"
+msgstr "Confirmar que se dejará de gestionar el recurso compartido"
+
+msgid "Consistent snapshots are supported"
+msgstr "Se admiten instantáneas consistentes"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Se admiten instantáneas consistentes en el nivel de almacenamiento "
+"<b>%(level)s</b>"
+
+msgid "Create"
+msgstr "Crear"
+
+msgid "Create Group Share Type"
+msgstr "Crear tipo de grupo de recursos compartidos"
+
+msgid "Create Replica"
+msgstr "Crear réplica"
+
+msgid "Create Security Service"
+msgstr "Crear servicio de seguridad"
+
+msgid "Create Share"
+msgstr "Crear recurso compartido"
+
+msgid "Create Share Group"
+msgstr "Crear grupo de recursos compartidos"
+
+msgid "Create Share Group Snapshot"
+msgstr "Crear instantánea de grupo de recursos compartidos"
+
+msgid "Create Share Group Type"
+msgstr "Crear tipo de grupo de recursos compartidos"
+
+msgid "Create Share Network"
+msgstr "Crear red de recursos compartidos"
+
+msgid "Create Share Network Subnet"
+msgstr "Crear subred de la red de recursos compartidos"
+
+msgid "Create Share Replica"
+msgstr "Crear réplica del recurso compartido"
+
+msgid "Create Share Snapshot"
+msgstr "Crear instantánea de recurso compartido"
+
+msgid "Create Share Type"
+msgstr "Crear tipo de recurso compartido"
+
+msgid "Create Subnet"
+msgstr "Crear subred"
+
+msgid "Create a Share"
+msgstr "Crear un recurso compartido"
+
+msgid "Create share replica in specific availability zone."
+msgstr ""
+"Crear una réplica del recurso compartido en una zona de disponibilidad "
+"específica."
+
+msgid "Created"
+msgstr "Creada"
+
+msgid "Created At"
+msgstr "Creado en"
+
+msgid "Created At:"
+msgstr "Creado en:"
+
+msgid "Created at"
+msgstr "Creado en"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Red de recursos compartidos \"%s\" creada."
+
+msgctxt "Current status of replica"
+msgid "Creating"
+msgstr "Creando"
+
+msgctxt "Current status of share"
+msgid "Creating"
+msgstr "Creando"
+
+msgctxt "Current status of share server"
+msgid "Creating"
+msgstr "Creando"
+
+msgctxt "Current status of snapshot"
+msgid "Creating"
+msgstr "Creando"
+
+#, python-format
+msgid "Creating replica for share \"%s\"."
+msgstr "Creando una réplica del recurso compartido \"%s\"."
+
+#, python-format
+msgid "Creating rule for \"%s\""
+msgstr "Creando una regla para \"%s\""
+
+#, python-format
+msgid "Creating share \"%s\""
+msgstr "Creando el recurso compartido \"%s\""
+
+#, python-format
+msgid "Creating share group \"%s\""
+msgstr "Creando el grupo de recursos compartidos \"%s\""
+
+#, python-format
+msgid "Creating share group snapshot \"%s\"."
+msgstr "Creando la instantánea de grupo de recursos compartidos \"%s\"."
+
+#, python-format
+msgid "Creating share snapshot \"%s\"."
+msgstr "Creando la instantánea de recurso compartido \"%s\"."
+
+#, python-format
+msgid "Creating snapshot rule for \"%s\""
+msgstr "Creando una regla de instantánea para \"%s\""
+
+msgid "Current Size (GiB)"
+msgstr "Tamaño actual (GiB)"
+
+msgid "DNS IP"
+msgstr "IP de DNS"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Eliminar bloqueo"
+msgstr[1] "Eliminar bloqueos"
+
+msgid "Delete Replica"
+msgid_plural "Delete Replicas"
+msgstr[0] "Eliminar réplica"
+msgstr[1] "Eliminar réplicas"
+
+msgid "Delete Rule"
+msgid_plural "Delete Rules"
+msgstr[0] "Eliminar regla"
+msgstr[1] "Eliminar reglas"
+
+msgid "Delete Security Service"
+msgid_plural "Delete Security Services"
+msgstr[0] "Eliminar servicio de seguridad"
+msgstr[1] "Eliminar servicios de seguridad"
+
+msgid "Delete Share"
+msgid_plural "Delete Shares"
+msgstr[0] "Eliminar recurso compartido"
+msgstr[1] "Eliminar recursos compartidos"
+
+msgid "Delete Share Group"
+msgid_plural "Delete Share Groups"
+msgstr[0] "Eliminar grupo de recursos compartidos"
+msgstr[1] "Eliminar grupos de recursos compartidos"
+
+msgid "Delete Share Group Snapshot"
+msgid_plural "Delete Share Group Snapshots"
+msgstr[0] "Eliminar instantánea de grupo de recursos compartidos"
+msgstr[1] "Eliminar instantáneas de grupo de recursos compartidos"
+
+msgid "Delete Share Group Type"
+msgid_plural "Delete Share Group Types"
+msgstr[0] "Eliminar tipo de grupo de recursos compartidos"
+msgstr[1] "Eliminar tipos de grupo de recursos compartidos"
+
+msgid "Delete Share Network"
+msgid_plural "Delete Share Networks"
+msgstr[0] "Eliminar red de recursos compartidos"
+msgstr[1] "Eliminar redes de recursos compartidos"
+
+msgid "Delete Share Server"
+msgid_plural "Delete Share Server"
+msgstr[0] "Eliminar servidor de recursos compartidos"
+msgstr[1] "Eliminar servidores de recursos compartidos"
+
+msgid "Delete Share Snapshot"
+msgid_plural "Delete Share Snapshots"
+msgstr[0] "Eliminar instantánea de recurso compartido"
+msgstr[1] "Eliminar instantáneas de recurso compartido"
+
+msgid "Delete Share Snapshot Rule"
+msgid_plural "Delete Share Snapshot Rules"
+msgstr[0] "Eliminar regla de instantánea de recurso compartido"
+msgstr[1] "Eliminar reglas de instantánea de recurso compartido"
+
+msgid "Delete Share Type"
+msgid_plural "Delete Share Types"
+msgstr[0] "Eliminar tipo de recurso compartido"
+msgstr[1] "Eliminar tipos de recurso compartido"
+
+msgid "Delete Snapshot"
+msgid_plural "Delete Snapshots"
+msgstr[0] "Eliminar instantánea"
+msgstr[1] "Eliminar instantáneas"
+
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Eliminar mensaje de usuario"
+msgstr[1] "Eliminar mensajes de usuario"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Bloqueo eliminado"
+msgstr[1] "Bloqueos eliminados"
+
+msgid "Deleted Replica"
+msgid_plural "Deleted Replicas"
+msgstr[0] "Réplica eliminada"
+msgstr[1] "Réplicas eliminadas"
+
+msgid "Deleted Rule"
+msgid_plural "Deleted Rules"
+msgstr[0] "Regla eliminada"
+msgstr[1] "Reglas eliminadas"
+
+msgid "Deleted Security Service"
+msgid_plural "Deleted Security Services"
+msgstr[0] "Servicio de seguridad eliminado"
+msgstr[1] "Servicios de seguridad eliminados"
+
+msgid "Deleted Share"
+msgid_plural "Deleted Shares"
+msgstr[0] "Recurso compartido eliminado"
+msgstr[1] "Recursos compartidos eliminados"
+
+msgid "Deleted Share Group"
+msgid_plural "Deleted Share Groups"
+msgstr[0] "Grupo de recursos compartidos eliminado"
+msgstr[1] "Grupos de recursos compartidos eliminados"
+
+msgid "Deleted Share Group Snapshot"
+msgid_plural "Deleted Share Group Snapshots"
+msgstr[0] "Instantánea de grupo de recursos compartidos eliminada"
+msgstr[1] "Instantáneas de grupo de recursos compartidos eliminadas"
+
+msgid "Deleted Share Group Type"
+msgid_plural "Deleted Share Group Types"
+msgstr[0] "Tipo de grupo de recursos compartidos eliminado"
+msgstr[1] "Tipos de grupo de recursos compartidos eliminados"
+
+msgid "Deleted Share Network"
+msgid_plural "Deleted Share Networks"
+msgstr[0] "Red de recursos compartidos eliminada"
+msgstr[1] "Redes de recursos compartidos eliminadas"
+
+msgid "Deleted Share Server"
+msgid_plural "Deleted Share Server"
+msgstr[0] "Servidor de recursos compartidos eliminado"
+msgstr[1] "Servidores de recursos compartidos eliminados"
+
+msgid "Deleted Share Snapshot"
+msgid_plural "Deleted Share Snapshots"
+msgstr[0] "Instantánea de recurso compartido eliminada"
+msgstr[1] "Instantáneas de recurso compartido eliminadas"
+
+msgid "Deleted Share Snapshot Rule"
+msgid_plural "Deleted Share Snapshot Rules"
+msgstr[0] "Regla de instantánea de recurso compartido eliminada"
+msgstr[1] "Reglas de instantánea de recurso compartido eliminadas"
+
+msgid "Deleted Share Type"
+msgid_plural "Deleted Share Types"
+msgstr[0] "Tipo de recurso compartido eliminado"
+msgstr[1] "Tipos de recurso compartido eliminados"
+
+msgid "Deleted Snapshot"
+msgid_plural "Deleted Snapshots"
+msgstr[0] "Instantánea eliminada"
+msgstr[1] "Instantáneas eliminadas"
+
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Mensaje de usuario eliminado"
+msgstr[1] "Mensajes de usuario eliminados"
+
+msgctxt "Current status of replica"
+msgid "Deleting"
+msgstr "Eliminando"
+
+msgctxt "Current status of share"
+msgid "Deleting"
+msgstr "Eliminando"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Description:"
+msgstr "Descripción:"
+
+msgid "Destination host and pool where share will be migrated to."
+msgstr "Host y pool de destino a los que se migrará el recurso compartido."
+
+msgid "Domain"
+msgstr "Dominio"
+
+msgid "Driver handles share servers"
+msgstr "El controlador gestiona los servidores de recursos compartidos"
+
+msgid "Driver options ('volume_id' for Generic driver, etc...)"
+msgstr ""
+"Opciones del controlador ('volume_id' para el controlador Generic, etc.)"
+
+#, python-format
+msgid "Duplicated keys '%s'."
+msgstr "Claves duplicadas: '%s'."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Edit Export Location Metadata"
+msgstr "Editar los metadatos de la ubicación de exportación"
+
+msgid "Edit Lock"
+msgstr "Editar bloqueo"
+
+msgid "Edit Lock Reason"
+msgstr "Editar el motivo del bloqueo"
+
+msgid "Edit Metadata"
+msgstr "Editar metadatos"
+
+msgid "Edit Rule Metadata"
+msgstr "Editar los metadatos de la regla"
+
+msgid "Edit Security Service"
+msgstr "Editar servicio de seguridad"
+
+msgid "Edit Share"
+msgstr "Editar recurso compartido"
+
+msgid "Edit Share Export Location Metadata"
+msgstr ""
+"Editar los metadatos de la ubicación de exportación del recurso compartido"
+
+msgid "Edit Share Metadata"
+msgstr "Editar los metadatos del recurso compartido"
+
+msgid "Edit Share Network"
+msgstr "Editar red de recursos compartidos"
+
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Editar los metadatos de la subred de la red de recursos compartidos"
+
+msgid "Edit Share Snapshot"
+msgstr "Editar instantánea de recurso compartido"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Editar los metadatos de la instantánea de recurso compartido"
+
+msgid "Edit Share network"
+msgstr "Editar red de recursos compartidos"
+
+msgid ""
+"Enforces migration of the share snapshots to the destination. If set to True,"
+" host-assisted migration will not be attempted."
+msgstr ""
+"Obliga a migrar al destino las instantáneas del recurso compartido. Si se "
+"establece en True, no se intentará la migración asistida por el host."
+
+msgid ""
+"Enforces migration to be nondisruptive. If set to True, host-assisted "
+"migration will not be attempted."
+msgstr ""
+"Obliga a que la migración se realice sin interrupciones. Si se establece en "
+"True, no se intentará la migración asistida por el host."
+
+msgid ""
+"Enforces migration to keep the share writable while contents are being moved."
+" If set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Obliga a que se pueda escribir en el recurso compartido mientras se mueve su "
+"contenido. Si se establece en True, no se intentará la migración asistida por"
+" el host."
+
+msgid ""
+"Enforces migration to preserve all file metadata when moving its contents. If"
+" set to True, host-assisted migration will not be attempted."
+msgstr ""
+"Obliga a que la migración conserve todos los metadatos de los archivos al "
+"mover el contenido. Si se establece en True, no se intentará la migración "
+"asistida por el host."
+
+msgid ""
+"Enforces the use of the host-assisted migration approach, which bypasses "
+"driver optimizations."
+msgstr ""
+"Obliga a usar la migración asistida por el host, que omite las optimizaciones"
+" del controlador."
+
+msgctxt "Current status of replica"
+msgid "Error"
+msgstr "Error"
+
+msgctxt "Current status of share"
+msgid "Error"
+msgstr "Error"
+
+msgctxt "Current status of share network"
+msgid "Error"
+msgstr "Error"
+
+msgctxt "Current status of share server"
+msgid "Error"
+msgstr "Error"
+
+msgctxt "Current status of snapshot"
+msgid "Error"
+msgstr "Error"
+
+msgid "Expected only pairs of key=value."
+msgstr "Solo se admiten pares clave=valor."
+
+msgid "Expires at"
+msgstr "Caduca el"
+
+msgid "Export Locations"
+msgstr "Ubicaciones de exportación"
+
+msgid "Export location"
+msgstr "Ubicación de exportación"
+
+msgid "Export location metadata updated."
+msgstr "Metadatos de la ubicación de exportación actualizados."
+
+msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
+msgstr ""
+"Ubicación de exportación del recurso compartido. Ejemplo para NFS: "
+"1.2.3.4:/path/to/share"
+
+msgid "Export locations"
+msgstr "Ubicaciones de exportación"
+
+msgctxt "Current status of share"
+msgid "Extending Error"
+msgstr "Error al ampliar"
+
+msgid "Extra Spec"
+msgstr "Especificación adicional"
+
+msgid ""
+"Extra spec 'driver_handles_share_servers'  is required and should have "
+"boolean value."
+msgstr ""
+"La especificación adicional 'driver_handles_share_servers' es obligatoria y "
+"debe tener un valor booleano."
+
+msgid ""
+"Extra spec 'driver_handles_share_servers' is required and should have boolean"
+" value."
+msgstr ""
+"La especificación adicional 'driver_handles_share_servers' es obligatoria y "
+"debe tener un valor booleano."
+
+msgid "Extra specs"
+msgstr "Especificaciones adicionales"
+
+msgid "Force Host Assisted Migration"
+msgstr "Forzar la migración asistida por el host"
+
+msgid "From here you can modify name and description of a security service."
+msgstr ""
+"Desde aquí puede modificar el nombre y la descripción de un servicio de "
+"seguridad."
+
+msgid ""
+"From here you can modify name and description of a share group snapshot."
+msgstr ""
+"Desde aquí puede modificar el nombre y la descripción de una instantánea de "
+"grupo de recursos compartidos."
+
+msgid "From here you can modify name and description of a share network."
+msgstr ""
+"Desde aquí puede modificar el nombre y la descripción de una red de recursos "
+"compartidos."
+
+msgid "From here you can modify name and description of a snapshot."
+msgstr ""
+"Desde aquí puede modificar el nombre y la descripción de una instantánea."
+
+msgid ""
+"From here you can modify name, description and visibility of a share group."
+msgstr ""
+"Desde aquí puede modificar el nombre, la descripción y la visibilidad de un "
+"grupo de recursos compartidos."
+
+msgid "From here you can modify name, description and visibility of a share."
+msgstr ""
+"Desde aquí puede modificar el nombre, la descripción y la visibilidad de un "
+"recurso compartido."
+
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Desde aquí puede modificar el nombre, la descripción, las especificaciones "
+"adicionales y la visibilidad de un tipo de recurso compartido."
+
+msgid "From here you can revert the share to its latest snapshot."
+msgstr ""
+"Desde aquí puede revertir el recurso compartido a su instantánea más "
+"reciente."
+
+msgid "From here you can update share network info. "
+msgstr ""
+"Desde aquí puede actualizar la información de la red de recursos compartidos."
+
+msgid "From here you can update the default share quotas (max limits)."
+msgstr ""
+"Desde aquí puede actualizar las cuotas predeterminadas de recursos "
+"compartidos (límites máximos)."
+
+msgid "Get Migration Progress"
+msgstr "Obtener el progreso de la migración"
+
+msgid "Get migration progress"
+msgstr "Obtener el progreso de la migración"
+
+msgid "GiB"
+msgstr "GiB"
+
+msgid ""
+"Got improper value for field 'driver_options'. Expected only pairs of "
+"key=value."
+msgstr ""
+"Valor incorrecto en el campo 'driver_options'. Solo se admiten pares "
+"clave=valor."
+
+msgid "Group specs"
+msgstr "Especificaciones de grupo"
+
+msgid "Here can be modified extra specs for share type."
+msgstr ""
+"Aquí puede modificar las especificaciones adicionales del tipo de recurso "
+"compartido."
+
+msgid "Here can be modified group specs for share group type."
+msgstr ""
+"Aquí puede modificar las especificaciones de grupo del tipo de grupo de "
+"recursos compartidos."
+
+msgid "Host"
+msgstr "Anfitrión"
+
+msgid "Host of share"
+msgstr "Host del recurso compartido"
+
+msgid "Host to migrate share"
+msgstr "Host al que migrar el recurso compartido"
+
+msgid "Host where share is located, example: some.host@driver[#pool]"
+msgstr ""
+"Host donde se encuentra el recurso compartido, por ejemplo: "
+"some.host@driver[#pool]"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "ID:"
+msgstr "ID:"
+
+msgid "Id"
+msgstr "ID"
+
+#, python-format
+msgid ""
+"Improper value set to required extra spec "
+"'spec_driver_handles_share_servers'. Allowed values are %s. Case insensitive."
+msgstr ""
+"Valor incorrecto en la especificación adicional obligatoria "
+"'spec_driver_handles_share_servers'. Los valores permitidos son %s. No "
+"distingue entre mayúsculas y minúsculas."
+
+msgctxt "Current status of share server"
+msgid "In-use"
+msgstr "En uso"
+
+msgctxt "Current status of snapshot"
+msgid "In-use"
+msgstr "En uso"
+
+msgctxt "Current status of share network"
+msgid "Inactive"
+msgstr "Inactivo"
+
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Formato no válido: cada línea debe contener un par 'key=value'. Si quería "
+"eliminar una clave, asegúrese de que exista."
+
+msgid "Is admin only"
+msgstr "Solo para administradores"
+
+msgid "Is admin only:"
+msgstr "Solo para administradores:"
+
+msgid "Is default"
+msgstr "Es predeterminado"
+
+#, python-format
+msgid "Key '%s' has improper length."
+msgstr "La clave '%s' tiene una longitud incorrecta."
+
+#, python-format
+msgid "Key can not contain spaces. See string '%s'."
+msgstr "La clave no puede contener espacios. Consulte la cadena '%s'."
+
+#, python-format
+msgid "Keys should not contain spaces. Error in '%s'."
+msgstr "Las claves no deben contener espacios. Error en '%s'."
+
+msgid "Limit"
+msgstr "Límite"
+
+msgid "Lock Reason"
+msgstr "Motivo del bloqueo"
+
+msgid "Lock reason updated successfully."
+msgstr "Motivo del bloqueo actualizado correctamente."
+
+msgid "Locked Access Rules"
+msgstr "Reglas de acceso bloqueadas"
+
+msgid "Locked Shares"
+msgstr "Recursos compartidos bloqueados"
+
+msgid "Make visible to users from all projects"
+msgstr "Hacer visible para los usuarios de todos los proyectos"
+
+msgid "Manage"
+msgstr "Gestionar"
+
+msgctxt "Current status of share"
+msgid "Manage Error"
+msgstr "Error al gestionar"
+
+msgid "Manage Replicas"
+msgstr "Gestionar réplicas"
+
+msgid "Manage Rules"
+msgstr "Administrar reglas"
+
+msgid "Manage Share"
+msgstr "Gestionar recurso compartido"
+
+msgid "Manage Share Group Type Access"
+msgstr "Gestionar el acceso al tipo de grupo de recursos compartidos"
+
+msgid "Manage Share Snapshot Rules"
+msgstr "Gestionar las reglas de la instantánea de recurso compartido"
+
+msgid "Manage Share Type Access"
+msgstr "Gestionar el acceso al tipo de recurso compartido"
+
+msgid "Message"
+msgstr "Mensaje"
+
+msgid "Message Level"
+msgstr "Nivel de mensaje"
+
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgid "Migrate Share"
+msgstr "Migrar recurso compartido"
+
+msgid "Migrate a Share"
+msgstr "Migrar un recurso compartido"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Migrar un recurso compartido existente a otro host de Manila. Todos los datos"
+" del recurso compartido se moverán de un host a otro. <br> <br> Equivale a la"
+" orden <tt>'openstack share migration start'</tt>."
+
+msgctxt "Current status of share"
+msgid "Migrating"
+msgstr "Migrando"
+
+msgctxt "Current status of share"
+msgid "Migrating to"
+msgstr "Destino de migración"
+
+#, python-format
+msgid "Migration of share %(name)s is at %(progress)s percent."
+msgstr ""
+"La migración del recurso compartido %(name)s está al %(progress)s por ciento."
+
+msgid "Mount snapshot support"
+msgstr "Compatibilidad con el montaje de instantáneas"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Name:"
+msgstr "Nombre:"
+
+msgid "Network handling enabled:"
+msgstr "Gestión de red habilitada:"
+
+msgid "Networks"
+msgstr "Redes"
+
+msgid "Neutron Network"
+msgstr "Red de Neutron"
+
+msgid "Neutron Subnet"
+msgstr "Subred de Neutron"
+
+msgid "New Size (GiB)"
+msgstr "Nuevo tamaño (GiB)"
+
+msgid "New share network to be set in migrated share"
+msgstr "Nueva red de recursos compartidos para el recurso compartido migrado"
+
+msgid "New share type to be set in migrating share"
+msgstr "Nuevo tipo de recurso compartido para el recurso que se migra"
+
+msgid "New size must be different from the existing size"
+msgstr "El nuevo tamaño debe ser distinto del actual"
+
+msgid "No projects found."
+msgstr "No se han encontrado proyectos."
+
+msgid "No projects selected."
+msgstr "No se ha seleccionado ningún proyecto."
+
+msgid "No security services found."
+msgstr "No se han encontrado servicios de seguridad."
+
+msgid "No security services selected."
+msgstr "No se ha seleccionado ningún servicio de seguridad."
+
+msgid "No source, empty share"
+msgstr "Sin origen, recurso compartido vacío"
+
+msgid "No source, empty share group"
+msgstr "Sin origen, grupo de recursos compartidos vacío"
+
+msgid "Nondisruptive"
+msgstr "Sin interrupciones"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "Number of Share Snapshots"
+msgstr "Número de instantáneas de recursos compartidos"
+
+msgid "Number of Shares"
+msgstr "Número de recursos compartidos"
+
+msgid "Obtain Migration Progress"
+msgstr "Obtener el progreso de la migración"
+
+msgid "Obtain migration progress of a Share"
+msgstr "Obtener el progreso de la migración de un recurso compartido"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Obtiene el progreso de la migración de un recurso compartido que se está "
+"migrando. <br> <br> Equivale a la orden <tt>'openstack share migration "
+"show'</tt>."
+
+msgid "One line - one action. Empty strings will be ignored."
+msgstr "Una línea, una acción. Las cadenas vacías se ignorarán."
+
+msgid "Organizational Unit"
+msgstr "Unidad organizativa"
+
+msgid "Overview"
+msgstr "Vista general"
+
+msgid "Parent Share"
+msgstr "Recurso compartido principal"
+
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Passwords do not match."
+msgstr "Las contraseñas no coinciden."
+
+msgid "Path"
+msgstr "Ruta"
+
+msgid "Path:"
+msgstr "Ruta:"
+
+msgid "Placeholder for description of share group type access managing form."
+msgstr ""
+"Descripción del formulario de gestión del acceso a tipos de grupo de recursos"
+" compartidos."
+
+msgid "Placeholder for description of share type access managing form."
+msgstr ""
+"Descripción del formulario de gestión del acceso a tipos de recurso "
+"compartido."
+
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Elija un nombre para la nueva instantánea, que se creará a partir del grupo "
+"de recursos compartidos <b>'%(name)s'</b>."
+
+msgid "Preferred"
+msgstr "Preferida"
+
+msgid "Preferred:"
+msgstr "Preferida:"
+
+msgid "Preserve Metadata"
+msgstr "Conservar metadatos"
+
+msgid "Preserve Snapshots"
+msgstr "Conservar instantáneas"
+
+msgid "Private"
+msgstr "Privado"
+
+msgid "Project"
+msgstr "Proyecto"
+
+msgid "Project ID"
+msgstr "ID del proyecto"
+
+msgid "Projects with access to share group type"
+msgstr "Proyectos con acceso al tipo de grupo de recursos compartidos"
+
+msgid "Projects with access to share type"
+msgstr "Proyectos con acceso al tipo de recurso compartido"
+
+msgid "Protocol"
+msgstr "Protocolo"
+
+msgid "Public"
+msgstr "Público"
+
+msgid "Quota Name"
+msgstr "Nombre de la cuota"
+
+msgid "Replica Details"
+msgstr "Detalles de la réplica"
+
+#, python-format
+msgid "Replica Details: %(replica_display_name)s"
+msgstr "Detalles de la réplica: %(replica_display_name)s"
+
+msgid "Replica State"
+msgstr "Estado de la réplica"
+
+msgid "Replica state"
+msgstr "Estado de la réplica"
+
+msgid "Replicas"
+msgstr "Réplicas"
+
+msgid "Request ID"
+msgstr "ID de la petición"
+
+msgid "Reset Replica State"
+msgstr "Restablecer el estado de replicación de la réplica"
+
+msgid "Reset Replica Status"
+msgstr "Restablecer el estado operativo de la réplica"
+
+msgid "Reset Share Group Snapshot Status"
+msgstr ""
+"Restablecer el estado de la instantánea de grupo de recursos compartidos"
+
+msgid "Reset Share Group Status"
+msgstr "Restablecer el estado del grupo de recursos compartidos"
+
+msgid "Reset Status"
+msgstr "Restablecer estado"
+
+msgid "Reset replica state"
+msgstr "Restablecer el estado de replicación de la réplica"
+
+msgid "Reset replica status"
+msgstr "Restablecer el estado operativo de la réplica"
+
+msgid "Reset share replica's state with ID"
+msgstr ""
+"Restablecer el estado de replicación de la réplica del recurso compartido con"
+" ID"
+
+msgid "Reset share replica's status with ID"
+msgstr ""
+"Restablecer el estado operativo de la réplica del recurso compartido con ID"
+
+msgid "Reset state"
+msgstr "Restablecer estado de replicación"
+
+msgid "Reset status"
+msgstr "Restablecer estado"
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr ""
+"Restablecer el estado de la instantánea de grupo de recursos compartidos "
+"<b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr ""
+"Restablecer el estado del grupo de recursos compartidos <b>'%(name)s'</b>."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restableciendo el estado de replicación de la réplica ('%(id)s') de "
+"'%(from)s' a '%(to)s'."
+
+#, python-format
+msgid "Reseting replica ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restableciendo el estado operativo de la réplica ('%(id)s') de '%(from)s' a "
+"'%(to)s'."
+
+#, python-format
+msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restableciendo el estado del grupo de recursos compartidos ('%(id)s') de "
+"'%(from)s' a '%(to)s'."
+
+#, python-format
+msgid ""
+"Reseting share group snapshot ('%(id)s') status from '%(from)s' to '%(to)s'."
+msgstr ""
+"Restableciendo el estado de la instantánea de grupo de recursos compartidos "
+"('%(id)s') de '%(from)s' a '%(to)s'."
+
+msgid "Resize"
+msgstr "Redimensionar"
+
+msgid "Resize Share"
+msgstr "Redimensionar recurso compartido"
+
+msgid "Resize the size of a share."
+msgstr "Cambiar el tamaño de un recurso compartido."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Recurso compartido \"%s\" redimensionado"
+
+msgid "Resource Action"
+msgstr "Acción del recurso"
+
+msgid "Resource ID"
+msgstr "ID del recurso"
+
+msgid "Resource Locks"
+msgstr "Bloqueos de recursos"
+
+msgid "Resource Type"
+msgstr "Tipo de recurso"
+
+msgid "Resync"
+msgstr "Resincronizar"
+
+msgid "Resync Replica"
+msgstr "Resincronizar réplica"
+
+msgid "Resync replica"
+msgstr "Resincronizar réplica"
+
+msgid "Resync share replica with ID"
+msgstr "Resincronizar la réplica del recurso compartido con ID"
+
+#, python-format
+msgid "Resync'ing replica '%s'"
+msgstr "Resincronizando la réplica '%s'"
+
+msgid "Revert Share"
+msgstr "Revertir recurso compartido"
+
+msgid "Revert Share to a Snapshot"
+msgstr "Revertir el recurso compartido a una instantánea"
+
+msgid "Revert share to a snapshot"
+msgstr "Revertir el recurso compartido a una instantánea"
+
+msgctxt "Current status of share"
+msgid "Reverting Error"
+msgstr "Error al revertir"
+
+msgid "Rules"
+msgstr "Reglas"
+
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+msgid "Security Service Details"
+msgstr "Detalles del servicio de seguridad"
+
+#, python-format
+msgid "Security Service Details: %(service_display_name)s"
+msgstr "Detalles del servicio de seguridad: %(service_display_name)s"
+
+msgid "Security Service Overview"
+msgstr "Vista general del servicio de seguridad"
+
+msgid "Security Services"
+msgstr "Servicios de seguridad"
+
+msgid "Security services within share network"
+msgstr "Servicios de seguridad de la red de recursos compartidos"
+
+msgid "Select parameters of share group you want to create."
+msgstr ""
+"Seleccione los parámetros del grupo de recursos compartidos que desea crear."
+
+msgid "Select parameters of share you want to create."
+msgstr "Seleccione los parámetros del recurso compartido que desea crear."
+
+msgid "Selected Networks"
+msgstr "Redes seleccionadas"
+
+msgid "Selected Projects"
+msgstr "Proyectos seleccionados"
+
+msgid "Selected projects"
+msgstr "Proyectos seleccionados"
+
+msgid "Selected security services"
+msgstr "Servicios de seguridad seleccionados"
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Set Replica as Active"
+msgstr "Establecer la réplica como activa"
+
+msgid "Set as Active"
+msgstr "Establecer como activa"
+
+msgid "Set maximum quotas for the project."
+msgstr "Establecer las cuotas máximas para el proyecto."
+
+msgid "Set share replica with ID"
+msgstr "¿Establecer la réplica del recurso compartido con ID"
+
+#, python-format
+msgid "Setting replica \"%s\" as active..."
+msgstr "Estableciendo la réplica \"%s\" como activa..."
+
+msgid "Share"
+msgstr "Recurso compartido"
+
+#, python-format
+msgid "Share \"%(s)s\" has been reverted to \"%(ss)s\" snapshot successfully"
+msgstr ""
+"El recurso compartido \"%(s)s\" se ha revertido correctamente a la "
+"instantánea \"%(ss)s\""
+
+msgid "Share Details"
+msgstr "Detalles del recurso compartido"
+
+#, python-format
+msgid "Share Details: %(share_display_name)s"
+msgstr "Detalles del recurso compartido: %(share_display_name)s"
+
+#, python-format
+msgid "Share Details: %(share_name)s"
+msgstr "Detalles del recurso compartido: %(share_name)s"
+
+msgid "Share Group"
+msgstr "Grupo de recursos compartidos"
+
+msgid "Share Group Details"
+msgstr "Detalles del grupo de recursos compartidos"
+
+#, python-format
+msgid "Share Group Details: %s"
+msgstr "Detalles del grupo de recursos compartidos: %s"
+
+msgid "Share Group Name"
+msgstr "Nombre del grupo de recursos compartidos"
+
+msgid "Share Group Overview"
+msgstr "Vista general del grupo de recursos compartidos"
+
+msgid "Share Group Snapshot"
+msgstr "Instantánea de grupo de recursos compartidos"
+
+msgid "Share Group Snapshot Details"
+msgstr "Detalles de la instantánea de grupo de recursos compartidos"
+
+#, python-format
+msgid "Share Group Snapshot Details: %(sgs_display_name)s"
+msgstr ""
+"Detalles de la instantánea de grupo de recursos compartidos: "
+"%(sgs_display_name)s"
+
+msgid "Share Group Snapshot Overview"
+msgstr "Vista general de la instantánea de grupo de recursos compartidos"
+
+msgid "Share Group Snapshots"
+msgstr "Instantáneas de grupos de recursos compartidos"
+
+msgid "Share Group Type"
+msgstr "Tipo de grupo de recursos compartidos"
+
+msgid "Share Group Type ID:"
+msgstr "ID del tipo de grupo de recursos compartidos:"
+
+msgid "Share Group Type Name:"
+msgstr "Nombre del tipo de grupo de recursos compartidos:"
+
+msgid "Share Group Type Specs:"
+msgstr "Especificaciones del tipo de grupo de recursos compartidos:"
+
+msgid "Share Group Types"
+msgstr "Tipos de grupo de recursos compartidos"
+
+msgid "Share Groups"
+msgstr "Grupos de recursos compartidos"
+
+msgid "Share ID"
+msgstr "ID del recurso compartido"
+
+msgid "Share Instance Details"
+msgstr "Detalles de la instancia de recurso compartido"
+
+#, python-format
+msgid "Share Instance Details: %s"
+msgstr "Detalles de la instancia de recurso compartido: %s"
+
+msgid "Share Instance Overview"
+msgstr "Vista general de la instancia de recurso compartido"
+
+msgid "Share Instances"
+msgstr "Instancias de recursos compartidos"
+
+msgid "Share Limits"
+msgstr "Límites de recursos compartidos"
+
+msgid "Share Name"
+msgstr "Nombre del recurso compartido"
+
+msgid "Share Network"
+msgstr "Red de recursos compartidos"
+
+msgid "Share Network Details"
+msgstr "Detalles de la red de recursos compartidos"
+
+#, python-format
+msgid "Share Network Details: %(network_display_name)s"
+msgstr "Detalles de la red de recursos compartidos: %(network_display_name)s"
+
+msgid "Share Network ID"
+msgstr "ID de la red de recursos compartidos"
+
+msgid "Share Network Info"
+msgstr "Información de la red de recursos compartidos"
+
+msgid "Share Network Overview"
+msgstr "Vista general de la red de recursos compartidos"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadatos de la subred de la red de recursos compartidos actualizados."
+
+msgid "Share Networks"
+msgstr "Redes de recursos compartidos"
+
+msgid "Share Overview"
+msgstr "Vista general del recurso compartido"
+
+msgid "Share Protocol"
+msgstr "Protocolo del recurso compartido"
+
+msgid "Share Quotas"
+msgstr "Cuotas de recursos compartidos"
+
+msgid "Share Replica ID"
+msgstr "ID de la réplica del recurso compartido"
+
+msgid "Share Replica ID:"
+msgstr "ID de la réplica del recurso compartido:"
+
+msgid "Share Replica Overview"
+msgstr "Vista general de la réplica del recurso compartido"
+
+msgid "Share Replicas"
+msgstr "Réplicas del recurso compartido"
+
+#, python-format
+msgid "Share Replicas: %(share_display_name)s"
+msgstr "Réplicas del recurso compartido: %(share_display_name)s"
+
+msgid "Share Rules"
+msgstr "Reglas del recurso compartido"
+
+#, python-format
+msgid "Share Rules: %(share_display_name)s"
+msgstr "Reglas del recurso compartido: %(share_display_name)s"
+
+msgid "Share Server"
+msgstr "Servidor de recursos compartidos"
+
+msgid "Share Server Details"
+msgstr "Detalles del servidor de recursos compartidos"
+
+#, python-format
+msgid "Share Server Details: %(server_name)s"
+msgstr "Detalles del servidor de recursos compartidos: %(server_name)s"
+
+msgid "Share Server ID"
+msgstr "ID del servidor de recursos compartidos"
+
+msgid "Share Server Overview"
+msgstr "Vista general del servidor de recursos compartidos"
+
+msgid "Share Servers"
+msgstr "Servidores de recursos compartidos"
+
+msgid "Share Snapshot Details"
+msgstr "Detalles de la instantánea de recurso compartido"
+
+msgid "Share Snapshot Name"
+msgstr "Nombre de la instantánea de recurso compartido"
+
+msgid "Share Snapshot Overview"
+msgstr "Vista general de la instantánea de recurso compartido"
+
+msgid "Share Snapshot Rules"
+msgstr "Reglas de la instantánea de recurso compartido"
+
+msgid "Share Snapshot gigabytes"
+msgstr "Gigabytes de instantáneas de recursos compartidos"
+
+msgid "Share Snapshots"
+msgstr "Instantáneas de recursos compartidos"
+
+msgid "Share Snapshots Storage"
+msgstr "Almacenamiento de instantáneas de recursos compartidos"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Las instantáneas de recursos compartidos se utilizan para guardar los cambios"
+" de los recursos compartidos y para crear recursos compartidos."
+
+msgid "Share Source"
+msgstr "Origen del recurso compartido"
+
+msgid "Share Storage"
+msgstr "Almacenamiento de recursos compartidos"
+
+msgid "Share Type"
+msgstr "Tipo de recurso compartido"
+
+msgid "Share Type Name:"
+msgstr "Nombre del tipo de recurso compartido:"
+
+msgid "Share Type Visibility:"
+msgstr "Visibilidad del tipo de recurso compartido:"
+
+msgid "Share Types"
+msgstr "Tipos de recurso compartido"
+
+msgid "Share Types (multiple available)"
+msgstr "Tipos de recurso compartido (varios disponibles)"
+
+msgid "Share Types (one available)"
+msgstr "Tipos de recurso compartido (uno disponible)"
+
+msgid "Share gigabytes"
+msgstr "Gigabytes de recursos compartidos"
+
+msgid "Share name to be assigned"
+msgstr "Nombre que se asignará al recurso compartido"
+
+msgid "Share network"
+msgstr "Red de recursos compartidos"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Las redes de recursos compartidos contienen los datos de red que se usarán "
+"para crear la instancia de servicio donde se alojarán los recursos "
+"compartidos."
+
+#, python-format
+msgid "Share replica %s has been deleted."
+msgstr "Se ha eliminado la réplica de recurso compartido %s."
+
+msgid "Share server"
+msgstr "Servidor de recursos compartidos"
+
+#, python-format
+msgid "Share size must be equal to or greater than the snapshot size (%sGiB)"
+msgstr ""
+"El tamaño del recurso compartido debe ser igual o mayor que el de la "
+"instantánea (%sGiB)"
+
+msgid "Share snapshot gigabytes"
+msgstr "Gigabytes de instantáneas de recursos compartidos"
+
+msgid "Share snapshots"
+msgstr "Instantáneas de recursos compartidos"
+
+msgid "Share type"
+msgstr "Tipo de recurso compartido"
+
+msgid "Share types"
+msgstr "Tipos de recurso compartido"
+
+msgid "Shares"
+msgstr "Recursos compartidos"
+
+msgid "Shares on this server"
+msgstr "Recursos compartidos en este servidor"
+
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Error al reducir"
+
+msgid "Sid"
+msgstr "SID"
+
+msgid "Size"
+msgstr "Tamaño"
+
+msgid "Size (GiB)"
+msgstr "Tamaño (GiB)"
+
+msgid "Snapshot"
+msgstr "Instantánea"
+
+#, python-format
+msgid "Snapshot Details: %(snapshot_display_name)s"
+msgstr "Detalles de la instantánea: %(snapshot_display_name)s"
+
+msgid "Snapshot ID"
+msgstr "ID de la instantánea"
+
+msgid "Snapshot Overview"
+msgstr "Vista general de la instantánea"
+
+msgid "Snapshot Replica ID:"
+msgstr "ID de la réplica de la instantánea:"
+
+#, python-format
+msgid "Snapshot Rules: %(snapshot_display_name)s"
+msgstr "Reglas de la instantánea: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadatos de la instantánea actualizados."
+
+msgid "Source"
+msgstr "Origen"
+
+msgid "Source Share Group"
+msgstr "Grupo de recursos compartidos de origen"
+
+msgid "Source Share Group Snapshot"
+msgstr "Instantánea de grupo de recursos compartidos de origen"
+
+msgid "Source Type"
+msgstr "Tipo de origen"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Especifique una zona de disponibilidad o una subred existente. Si no se "
+"especifica ningún detalle, se creará automáticamente una subred "
+"predeterminada sin zona de disponibilidad.<br><br><b>Metadatos:</b> claves y "
+"valores de metadatos opcionales separados por '=', uno por línea. Por "
+"ejemplo, key1=value1"
+
+msgid ""
+"Specify the new share network for the share. Do not specify this parameter if"
+" the migrating share has to be retained within its current share network."
+msgstr ""
+"Especifique la nueva red de recursos compartidos. No especifique este "
+"parámetro si el recurso compartido que se migra debe permanecer en su red "
+"actual."
+
+msgid ""
+"Specify the new share type for the share. Do not specify this parameter if "
+"the migrating share has to be retained with its current share type."
+msgstr ""
+"Especifique el nuevo tipo de recurso compartido. No especifique este "
+"parámetro si el recurso compartido que se migra debe conservar su tipo "
+"actual."
+
+msgid "Specs"
+msgstr "Especificaciones"
+
+msgid "Start migration"
+msgstr "Iniciar migración"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Status:"
+msgstr "Estado:"
+
+msgid "Submit"
+msgstr "Enviar"
+
+msgid "Subnet"
+msgstr "Subred"
+
+msgid "Subnets"
+msgstr "Subredes"
+
+#, python-format
+msgid "Successfully created security service: %s"
+msgstr "Servicio de seguridad creado correctamente: %s"
+
+#, python-format
+msgid "Successfully created share group type: %s"
+msgstr "Tipo de grupo de recursos compartidos creado correctamente: %s"
+
+#, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Subred creada correctamente para la red de recursos compartidos: %s"
+
+#, python-format
+msgid "Successfully created share network: %s"
+msgstr "Red de recursos compartidos creada correctamente: %s"
+
+#, python-format
+msgid "Successfully created share type: %s"
+msgstr "Tipo de recurso compartido creado correctamente: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr ""
+"Solicitud para cancelar la migración del recurso compartido enviada "
+"correctamente: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr ""
+"Solicitud para completar la migración del recurso compartido enviada "
+"correctamente: %s."
+
+#, python-format
+msgid "Successfully sent the request to manage share: %s"
+msgstr ""
+"Solicitud para gestionar el recurso compartido enviada correctamente: %s"
+
+#, python-format
+msgid "Successfully sent the request to migrate share: %s."
+msgstr ""
+"Solicitud de migración del recurso compartido enviada correctamente: %s."
+
+#, python-format
+msgid "Successfully sent the request to unmanage share: %s"
+msgstr ""
+"Solicitud para dejar de gestionar el recurso compartido enviada "
+"correctamente: %s"
+
+#, python-format
+msgid "Successfully updated group specs for share group type '%s'."
+msgstr ""
+"Especificaciones de grupo actualizadas correctamente para el tipo de grupo de"
+" recursos compartidos '%s'."
+
+#, python-format
+msgid "Successfully updated security service \"%s\""
+msgstr "Servicio de seguridad \"%s\" actualizado correctamente"
+
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Tipo de recurso compartido '%s' actualizado correctamente."
+
+msgid "Task state"
+msgstr "Estado de la tarea"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr ""
+"La operación de redimensionamiento ha superado el tiempo de espera. Inténtelo"
+" de nuevo."
+
+msgid ""
+"The security service can be used by backend drivers to configure clients, for"
+" more secure using of share."
+msgstr ""
+"Los controladores de backend pueden usar el servicio de seguridad para "
+"configurar los clientes y hacer más seguro el uso del recurso compartido."
+
+msgid ""
+"The share group type defines the characteristics of a share group backend."
+msgstr ""
+"El tipo de grupo de recursos compartidos define las características de un "
+"backend de grupos de recursos compartidos."
+
+#, python-format
+msgid "The share size cannot be less than the snapshot size (%sGiB)"
+msgstr ""
+"El tamaño del recurso compartido no puede ser menor que el de la instantánea "
+"(%sGiB)"
+
+msgid "The share type defines the characteristics of a share backend."
+msgstr ""
+"El tipo de recurso compartido define las características de un backend de "
+"recursos compartidos."
+
+msgid "To add extra specs use:"
+msgstr "Para añadir especificaciones adicionales, use:"
+
+msgid "To add extra-specs use:"
+msgstr "Para añadir especificaciones adicionales, use:"
+
+msgid "To add group specs use:"
+msgstr "Para añadir especificaciones de grupo, use:"
+
+msgid "To add group-specs use:"
+msgstr "Para añadir especificaciones de grupo, use:"
+
+msgid "To add metadata use:"
+msgstr "Para añadir metadatos, use:"
+
+msgid "To unset extra specs use:"
+msgstr "Para quitar especificaciones adicionales, use:"
+
+msgid "To unset group specs use:"
+msgstr "Para quitar especificaciones de grupo, use:"
+
+msgid "To unset metadata use:"
+msgstr "Para quitar metadatos, use:"
+
+msgid "Total Gibibytes"
+msgstr "Gibibytes total"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Unable to add rule."
+msgstr "No ha sido posible añadir la regla."
+
+msgid "Unable to add snapshot rule."
+msgstr "No ha sido posible añadir la regla de instantánea."
+
+#, python-format
+msgid "Unable to cancel migration of share %s at this moment."
+msgstr ""
+"No es posible cancelar la migración del recurso compartido %s en este "
+"momento."
+
+#, python-format
+msgid "Unable to complete migration of share %s."
+msgstr "No ha sido posible completar la migración del recurso compartido %s."
+
+msgid "Unable to create security service."
+msgstr "No ha sido posible crear el servicio de seguridad."
+
+#, python-format
+msgid "Unable to create share %s."
+msgstr "No ha sido posible crear el recurso compartido %s."
+
+msgid "Unable to create share group snapshot."
+msgstr ""
+"No ha sido posible crear la instantánea de grupo de recursos compartidos."
+
+msgid "Unable to create share group type."
+msgstr "No ha sido posible crear el tipo de grupo de recursos compartidos."
+
+msgid "Unable to create share group."
+msgstr "No ha sido posible crear el grupo de recursos compartidos."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "No ha sido posible crear la red de recursos compartidos \"%s\"."
+
+msgid "Unable to create share network subnet."
+msgstr "No ha sido posible crear la subred de la red de recursos compartidos."
+
+msgid "Unable to create share network."
+msgstr "No ha sido posible crear la red de recursos compartidos."
+
+msgid "Unable to create share replica."
+msgstr "No ha sido posible crear la réplica del recurso compartido."
+
+msgid "Unable to create share snapshot."
+msgstr "No ha sido posible crear la instantánea de recurso compartido."
+
+msgid "Unable to create share type."
+msgstr "No ha sido posible crear el tipo de recurso compartido."
+
+msgid "Unable to create share."
+msgstr "No ha sido posible crear el recurso compartido."
+
+#, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "No ha sido posible eliminar el mensaje \"%s\""
+
+#, python-format
+msgid "Unable to delete replica \"%s\"."
+msgstr "No ha sido posible eliminar la réplica \"%s\"."
+
+#, python-format
+msgid "Unable to delete rule \"%s\"."
+msgstr "No ha sido posible eliminar la regla \"%s\"."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "No ha sido posible eliminar el recurso compartido \"%s\"."
+
+#, python-format
+msgid ""
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
+msgstr ""
+"No ha sido posible eliminar la instantánea de grupo de recursos compartidos "
+"\"%s\". Uno o más grupos de recursos compartidos dependen de ella."
+
+#, python-format
+msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
+msgstr ""
+"No ha sido posible eliminar la instantánea \"%s\". Uno o más recursos "
+"compartidos dependen de ella."
+
+#, python-format
+msgid "Unable to delete snapshot rule \"%s\"."
+msgstr "No ha sido posible eliminar la regla de instantánea \"%s\"."
+
+msgid "Unable to get information about share group type access."
+msgstr ""
+"No ha sido posible obtener información sobre el acceso al tipo de grupo de "
+"recursos compartidos."
+
+msgid "Unable to get information about share type access."
+msgstr ""
+"No ha sido posible obtener información sobre el acceso al tipo de recurso "
+"compartido."
+
+msgid "Unable to get list of projects."
+msgstr "No ha sido posible obtener la lista de proyectos."
+
+msgid "Unable to get manila default quota."
+msgstr "No ha sido posible obtener la cuota predeterminada de Manila."
+
+msgid "Unable to get the security services hosts"
+msgstr "No ha sido posible obtener los hosts de los servicios de seguridad"
+
+#, python-format
+msgid "Unable to get the specified share group '%s' for snapshot creation."
+msgstr ""
+"No ha sido posible obtener el grupo de recursos compartidos '%s' especificado"
+" para crear la instantánea."
+
+msgid "Unable to initialize neutron networks."
+msgstr "No ha sido posible inicializar las redes de Neutron."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "No ha sido posible inicializar las subredes de Neutron."
+
+msgid "Unable to load the specified share group snapshot."
+msgstr ""
+"No ha sido posible cargar la instantánea de grupo de recursos compartidos "
+"especificada."
+
+msgid "Unable to load the specified snapshot."
+msgstr "No ha sido posible cargar la instantánea especificada."
+
+msgid "Unable to manage share"
+msgstr "No ha sido posible gestionar el recurso compartido"
+
+#, python-format
+msgid "Unable to migrate share %s."
+msgstr "No ha sido posible migrar el recurso compartido %s."
+
+#, python-format
+msgid "Unable to obtain progress of migration of share %s at this moment."
+msgstr ""
+"No es posible obtener el progreso de la migración del recurso compartido %s "
+"en este momento."
+
+#, python-format
+msgid "Unable to reset state of replica '%s'."
+msgstr ""
+"No ha sido posible restablecer el estado de replicación de la réplica '%s'."
+
+#, python-format
+msgid "Unable to reset status of replica '%s'."
+msgstr "No ha sido posible restablecer el estado operativo de la réplica '%s'."
+
+#, python-format
+msgid "Unable to reset status of share group '%s'."
+msgstr ""
+"No ha sido posible restablecer el estado del grupo de recursos compartidos "
+"'%s'."
+
+#, python-format
+msgid "Unable to reset status of share group snapshot '%s'."
+msgstr ""
+"No ha sido posible restablecer el estado de la instantánea de grupo de "
+"recursos compartidos '%s'."
+
+msgid "Unable to resize share."
+msgstr "No ha sido posible redimensionar el recurso compartido."
+
+#, python-format
+msgid "Unable to resync replica '%s'."
+msgstr "No ha sido posible resincronizar la réplica '%s'."
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "No ha sido posible obtener los bloqueos de %s."
+
+msgid "Unable to retrieve default share quotas."
+msgstr ""
+"No ha sido posible obtener las cuotas predeterminadas de recursos "
+"compartidos."
+
+#, python-format
+msgid "Unable to retrieve details of replica %s"
+msgstr "No ha sido posible obtener los detalles de la réplica %s"
+
+msgid "Unable to retrieve export locations."
+msgstr "No ha sido posible obtener las ubicaciones de exportación."
+
+msgid "Unable to retrieve list of projects."
+msgstr "No ha sido posible obtener la lista de proyectos."
+
+msgid "Unable to retrieve lock details."
+msgstr "No ha sido posible obtener los detalles del bloqueo."
+
+msgid "Unable to retrieve messages list."
+msgstr "No ha sido posible obtener la lista de mensajes."
+
+msgid "Unable to retrieve quotas."
+msgstr "No ha sido posible obtener las cuotas."
+
+#, python-format
+msgid "Unable to retrieve replica '%s'."
+msgstr "No ha sido posible obtener la réplica '%s'."
+
+#, python-format
+msgid "Unable to retrieve security service '%s' details."
+msgstr ""
+"No ha sido posible obtener los detalles del servicio de seguridad '%s'."
+
+msgid "Unable to retrieve security service."
+msgstr "No ha sido posible obtener el servicio de seguridad."
+
+msgid "Unable to retrieve security services"
+msgstr "No ha sido posible obtener los servicios de seguridad"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "No ha sido posible obtener el recurso compartido %s."
+
+msgid "Unable to retrieve share access rule."
+msgstr "No ha sido posible obtener la regla de acceso del recurso compartido."
+
+msgid "Unable to retrieve share details."
+msgstr "No ha sido posible obtener los detalles del recurso compartido."
+
+#, python-format
+msgid "Unable to retrieve share group '%s'."
+msgstr "No ha sido posible obtener el grupo de recursos compartidos '%s'."
+
+msgid "Unable to retrieve share group details."
+msgstr ""
+"No ha sido posible obtener los detalles del grupo de recursos compartidos."
+
+#, python-format
+msgid "Unable to retrieve share group snapshot '%s'."
+msgstr ""
+"No ha sido posible obtener la instantánea de grupo de recursos compartidos "
+"'%s'."
+
+msgid "Unable to retrieve share group snapshot details."
+msgstr ""
+"No ha sido posible obtener los detalles de la instantánea de grupo de "
+"recursos compartidos."
+
+msgid "Unable to retrieve share group snapshot list."
+msgstr ""
+"No ha sido posible obtener la lista de instantáneas de grupos de recursos "
+"compartidos."
+
+msgid "Unable to retrieve share group snapshot."
+msgstr ""
+"No ha sido posible obtener la instantánea de grupo de recursos compartidos."
+
+msgid "Unable to retrieve share group snapshots."
+msgstr ""
+"No ha sido posible obtener las instantáneas de grupos de recursos "
+"compartidos."
+
+msgid "Unable to retrieve share group type."
+msgstr "No ha sido posible obtener el tipo de grupo de recursos compartidos."
+
+msgid "Unable to retrieve share group types."
+msgstr "No ha sido posible obtener los tipos de grupo de recursos compartidos."
+
+msgid "Unable to retrieve share group."
+msgstr "No ha sido posible obtener el grupo de recursos compartidos."
+
+msgid "Unable to retrieve share groups."
+msgstr "No ha sido posible obtener los grupos de recursos compartidos."
+
+msgid "Unable to retrieve share instance details."
+msgstr ""
+"No ha sido posible obtener los detalles de la instancia de recurso "
+"compartido."
+
+msgid "Unable to retrieve share instances."
+msgstr "No ha sido posible obtener las instancias de recursos compartidos."
+
+msgid "Unable to retrieve share limit information."
+msgstr ""
+"No ha sido posible obtener la información de los límites de recursos "
+"compartidos."
+
+msgid "Unable to retrieve share list."
+msgstr "No ha sido posible obtener la lista de recursos compartidos."
+
+msgid "Unable to retrieve share network details."
+msgstr ""
+"No ha sido posible obtener los detalles de la red de recursos compartidos."
+
+msgid "Unable to retrieve share network subnets."
+msgstr ""
+"No ha sido posible obtener las subredes de la red de recursos compartidos."
+
+msgid "Unable to retrieve share network."
+msgstr "No ha sido posible obtener la red de recursos compartidos."
+
+msgid "Unable to retrieve share networks"
+msgstr "No ha sido posible obtener las redes de recursos compartidos"
+
+msgid "Unable to retrieve share quotas."
+msgstr "No ha sido posible obtener las cuotas de recursos compartidos."
+
+msgid "Unable to retrieve share replicas."
+msgstr "No ha sido posible obtener las réplicas del recurso compartido."
+
+msgid "Unable to retrieve share rules."
+msgstr "No ha sido posible obtener las reglas del recurso compartido."
+
+msgid "Unable to retrieve share server details."
+msgstr ""
+"No ha sido posible obtener los detalles del servidor de recursos compartidos."
+
+msgid "Unable to retrieve share servers"
+msgstr "No ha sido posible obtener los servidores de recursos compartidos"
+
+msgid "Unable to retrieve share snapshot rules."
+msgstr ""
+"No ha sido posible obtener las reglas de la instantánea de recurso "
+"compartido."
+
+msgid "Unable to retrieve share snapshot."
+msgstr "No ha sido posible obtener la instantánea de recurso compartido."
+
+msgid "Unable to retrieve share snapshots list."
+msgstr ""
+"No ha sido posible obtener la lista de instantáneas de recursos compartidos."
+
+msgid "Unable to retrieve share snapshots."
+msgstr "No ha sido posible obtener las instantáneas de recursos compartidos."
+
+msgid "Unable to retrieve share type."
+msgstr "No ha sido posible obtener el tipo de recurso compartido."
+
+msgid "Unable to retrieve share types."
+msgstr "No ha sido posible obtener los tipos de recurso compartido."
+
+msgid "Unable to retrieve share."
+msgstr "No ha sido posible obtener el recurso compartido."
+
+msgid "Unable to retrieve snapshot details."
+msgstr "No ha sido posible obtener los detalles de la instantánea."
+
+msgid "Unable to retrieve snapshot."
+msgstr "No ha sido posible obtener la instantánea."
+
+msgid "Unable to retrieve the export location."
+msgstr "No ha sido posible obtener la ubicación de exportación."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr ""
+"No ha sido posible obtener la subred de la red de recursos compartidos."
+
+msgid "Unable to retrieve user message detail."
+msgstr "No ha sido posible obtener los detalles del mensaje de usuario."
+
+msgid "Unable to retrieve volume details."
+msgstr "No ha sido posible obtener los detalles del volumen."
+
+msgid "Unable to revert share to the snapshot."
+msgstr "No ha sido posible revertir el recurso compartido a la instantánea."
+
+#, python-format
+msgid "Unable to set replica '%s' as active."
+msgstr "No ha sido posible establecer la réplica '%s' como activa."
+
+msgid "Unable to unmanage share."
+msgstr "No ha sido posible dejar de gestionar el recurso compartido."
+
+#, python-format
+msgid "Unable to update access for share group type \"%s\"."
+msgstr ""
+"No ha sido posible actualizar el acceso al tipo de grupo de recursos "
+"compartidos \"%s\"."
+
+#, python-format
+msgid "Unable to update access for share type \"%s\"."
+msgstr ""
+"No ha sido posible actualizar el acceso al tipo de recurso compartido \"%s\"."
+
+msgid "Unable to update default quotas."
+msgstr "No ha sido posible actualizar las cuotas predeterminadas."
+
+msgid "Unable to update export location metadata."
+msgstr ""
+"No ha sido posible actualizar los metadatos de la ubicación de exportación."
+
+msgid "Unable to update group specs for share group type."
+msgstr ""
+"No ha sido posible actualizar las especificaciones de grupo del tipo de grupo"
+" de recursos compartidos."
+
+msgid "Unable to update lock reason."
+msgstr "No ha sido posible actualizar el motivo del bloqueo."
+
+msgid "Unable to update network subnet metadata."
+msgstr "No ha sido posible actualizar los metadatos de la subred."
+
+msgid "Unable to update rule metadata."
+msgstr "No ha sido posible actualizar los metadatos de la regla."
+
+msgid "Unable to update security service."
+msgstr "No ha sido posible actualizar el servicio de seguridad."
+
+msgid "Unable to update share group snapshot."
+msgstr ""
+"No ha sido posible actualizar la instantánea de grupo de recursos "
+"compartidos."
+
+msgid "Unable to update share group type."
+msgstr ""
+"No ha sido posible actualizar el tipo de grupo de recursos compartidos."
+
+msgid "Unable to update share group."
+msgstr "No ha sido posible actualizar el grupo de recursos compartidos."
+
+msgid "Unable to update share metadata."
+msgstr "No ha sido posible actualizar los metadatos del recurso compartido."
+
+#, python-format
+msgid "Unable to update share network \"%s\"."
+msgstr "No ha sido posible actualizar la red de recursos compartidos \"%s\"."
+
+msgid "Unable to update share network."
+msgstr "No ha sido posible actualizar la red de recursos compartidos."
+
+msgid "Unable to update share snapshot."
+msgstr "No ha sido posible actualizar la instantánea de recurso compartido."
+
+msgid "Unable to update share type."
+msgstr "No ha sido posible actualizar el tipo de recurso compartido."
+
+msgid "Unable to update share."
+msgstr "No ha sido posible actualizar el recurso compartido."
+
+msgid "Unable to update snapshot metadata."
+msgstr "No ha sido posible actualizar los metadatos de la instantánea."
+
+msgid "Unknown"
+msgstr "Desconocido"
+
+msgid "Unknown Share"
+msgstr "Recurso compartido desconocido"
+
+msgid "Unmanage"
+msgstr "Dejar de gestionar"
+
+msgctxt "Current status of share"
+msgid "Unmanage Error"
+msgstr "Error al dejar de gestionar"
+
+msgid "Unmanage Share"
+msgstr "Dejar de gestionar el recurso compartido"
+
+msgid "Update"
+msgstr "Actualizar"
+
+msgid "Update Share Group"
+msgstr "Actualizar grupo de recursos compartidos"
+
+msgid "Update Share Group Snapshot"
+msgstr "Actualizar instantánea de grupo de recursos compartidos"
+
+msgid "Update Share Group Type"
+msgstr "Actualizar tipo de grupo de recursos compartidos"
+
+msgid "Update Share Network"
+msgstr "Actualizar red de recursos compartidos"
+
+msgid "Update Share Snapshot"
+msgstr "Actualizar instantánea de recurso compartido"
+
+msgid "Update Share Type"
+msgstr "Actualizar tipo de recurso compartido"
+
+msgid "Update share network"
+msgstr "Actualizar red de recursos compartidos"
+
+msgid "Update the reason why this resource is locked."
+msgstr "Actualizar el motivo por el que este recurso está bloqueado."
+
+msgid "Updated"
+msgstr "Actualizada"
+
+msgid "Updated At"
+msgstr "Actualizado el"
+
+msgid "Updated At:"
+msgstr "Actualizado el:"
+
+#, python-format
+msgid "Updated access for share group type \"%s\"."
+msgstr "Acceso actualizado para el tipo de grupo de recursos compartidos \"%s\"."
+
+#, python-format
+msgid "Updated access for share type \"%s\"."
+msgstr "Acceso actualizado para el tipo de recurso compartido \"%s\"."
+
+#, python-format
+msgid "Updated share network \"%s\"."
+msgstr "Red de recursos compartidos \"%s\" actualizada."
+
+#, python-format
+msgid "Updating share \"%s\""
+msgstr "Actualizando el recurso compartido \"%s\""
+
+msgid "Updating share access rule metadata"
+msgstr ""
+"Actualizando los metadatos de la regla de acceso del recurso compartido"
+
+#, python-format
+msgid "Updating share group \"%s\""
+msgstr "Actualizando el grupo de recursos compartidos \"%s\""
+
+#, python-format
+msgid "Updating share group snapshot \"%s\""
+msgstr "Actualizando la instantánea de grupo de recursos compartidos \"%s\""
+
+#, python-format
+msgid "Updating share metadata \"%s\""
+msgstr "Actualizando los metadatos del recurso compartido \"%s\""
+
+#, python-format
+msgid "Updating share network \"%s\""
+msgstr "Actualizando la red de recursos compartidos \"%s\""
+
+#, python-format
+msgid "Updating share snapshot \"%s\""
+msgstr "Actualizando la instantánea de recurso compartido \"%s\""
+
+msgid "Use share group snapshot as a source"
+msgstr "Utilizar una instantánea de grupo de recursos compartidos como origen"
+
+msgid "Use snapshot as a source"
+msgstr "Utilizar una instantánea como origen"
+
+msgid "User"
+msgstr "Usuario"
+
+msgid "User Message"
+msgstr "Mensaje de usuario"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Detalles del mensaje de usuario: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Mensajes de usuario"
+
+msgid "User Messages Detail"
+msgstr "Detalles de los mensajes de usuario"
+
+msgid "User Messages Details"
+msgstr "Detalles de los mensajes de usuario"
+
+msgid "User Messages Overview"
+msgstr "Vista general de los mensajes de usuario"
+
+msgid "Visibility"
+msgstr "Visibilidad"
+
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Cuando un recurso compartido \"deja de gestionarse\", deja de ser visible en "
+"OpenStack. Tenga en cuenta que el recurso compartido no se eliminará. <br> "
+"<br> Equivale a la orden <tt>'openstack share abandon'</tt>."
+
+msgid "Writable"
+msgstr "Con escritura"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Puede actualizar el motivo de este bloqueo de recurso."
+
+msgid "as Active?"
+msgstr "como activa?"
+
+msgid "key=value pairs per line can be set"
+msgstr "Se puede definir un par clave=valor por línea"

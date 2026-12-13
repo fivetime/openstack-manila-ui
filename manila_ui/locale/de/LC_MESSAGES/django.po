@@ -22,6 +22,15 @@ msgstr ""
 "X-Generator: Zanata 4.3.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
 
+msgid ""
+"\"Manage\" an existing share from a Manila host. This will make the share "
+"visible within OpenStack. <br> <br> This is equivalent to the <tt>'openstack "
+"share adopt'</tt> command."
+msgstr ""
+"Eine vorhandene Freigabe eines Manila-Hosts in die Verwaltung übernehmen. Die"
+" Freigabe wird dadurch in OpenStack sichtbar. <br> <br> Dies entspricht dem "
+"Befehl <tt>'openstack share adopt'</tt>."
+
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
 msgstr "%(used)s von %(quota)s GiB verwendet"
@@ -37,8 +46,14 @@ msgstr "%sGiB"
 msgid "(Quota exceeded)"
 msgstr "(Kontingent überschritten)"
 
+msgid "-"
+msgstr "-"
+
 msgid "Access Key"
 msgstr "Zugriffsschlüssel"
+
+msgid "Access Key:"
+msgstr "Zugriffsschlüssel:"
 
 msgid "Access Level"
 msgstr "Zugriffsstufe"
@@ -61,6 +76,9 @@ msgstr "Zugriff auf"
 msgid "Access to:"
 msgstr "Zugriff auf:"
 
+msgid "Action"
+msgstr "Aktion"
+
 msgctxt "Current status of share network"
 msgid "Active"
 msgstr "Aktiv"
@@ -82,6 +100,14 @@ msgid "Add Share Snapshot Rule"
 msgstr "Freigabe Schattenkopie Regel hinzufügen"
 
 msgid ""
+"Add policy rule to share, 'ip' rule represents IPv4 or IPv6 address, 'user' "
+"rule represents username or usergroup, 'cephx' rule represents ceph auth ID."
+msgstr ""
+"Fügen Sie der Freigabe eine Richtlinienregel hinzu: Eine 'ip'-Regel steht für"
+" eine IPv4- oder IPv6-Adresse, eine 'user'-Regel für einen Benutzernamen oder"
+" eine Benutzergruppe und eine 'cephx'-Regel für eine Ceph-Auth-ID."
+
+msgid ""
 "Add policy rule to snapshot, 'ip' rule represents ip address, 'user' rule "
 "represents username or usergroup, 'cephx' rule represents ceph auth ID, and "
 "'cert' rule represents certificate."
@@ -96,6 +122,9 @@ msgstr "Regel hinzufügen"
 
 msgid "Add security services to share network."
 msgstr "Füge Sicherheitsdienst zu Freigabenetzwerk hinzu."
+
+msgid "All key=value pairs in the input field will be set as the metadata."
+msgstr "Alle key=value-Paare im Eingabefeld werden als Metadaten gesetzt."
 
 msgid "All keys and values must be in range from 1 to 255."
 msgstr "Alle Schlüssel und Werte müssen im Bereich zwischen 1 und 255 liegen."
@@ -163,6 +192,18 @@ msgstr "Migration abbrechen"
 msgid "Cancel migration of a Share"
 msgstr "Migration einer Freigabe abbrechen"
 
+msgid ""
+"Cancel migration of a migrating share. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration cancel'</tt> command."
+msgstr ""
+"Die laufende Migration einer Freigabe abbrechen. <br> <br> Dies entspricht "
+"dem Befehl <tt>'openstack share migration cancel'</tt>."
+
+#, python-format
+msgid "Cannot resize to %(new)i GiB. Only %(avail)i GiB available."
+msgstr ""
+"Größenänderung auf %(new)i GiB nicht möglich. Nur %(avail)i GiB verfügbar."
+
 msgid "Capabilities"
 msgstr "Fähigkeiten"
 
@@ -178,6 +219,16 @@ msgstr "Migration abschließen"
 msgid "Complete migration of a Share"
 msgstr "Migration einer Freigabe abschliessen"
 
+msgid ""
+"Complete migration of a migrating share to another Manila host. This "
+"operation is expected to be disruptive. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration complete'</tt> command."
+msgstr ""
+"Die laufende Migration einer Freigabe auf einen anderen Manila-Host "
+"abschließen. Bei diesem Vorgang ist mit einer Unterbrechung zu rechnen. <br> "
+"<br> Dies entspricht dem Befehl <tt>'openstack share migration "
+"complete'</tt>."
+
 msgid "Confirm Migration Cancelling of Share"
 msgstr "Bestätige Abbruch der Migration einer Freigabe"
 
@@ -192,6 +243,15 @@ msgstr "Bestätige Passwort"
 
 msgid "Confirm Unmanage Share"
 msgstr "Bestätige aufheben der Verwaltung einer Freigabe"
+
+msgid "Consistent snapshots are supported"
+msgstr "Konsistente Schattenkopien werden unterstützt"
+
+#, python-format
+msgid "Consistent snapshots are supported at storage <b>%(level)s</b> level"
+msgstr ""
+"Konsistente Schattenkopien werden auf der Speicherebene <b>%(level)s</b> "
+"unterstützt"
 
 msgid "Create"
 msgstr "Erstellen"
@@ -220,6 +280,9 @@ msgstr "Freigabengruppe Typ erstellen"
 msgid "Create Share Network"
 msgstr "Erstelle Freigabenetzwerk"
 
+msgid "Create Share Network Subnet"
+msgstr "Freigabenetzwerk-Subnetz erstellen"
+
 msgid "Create Share Replica"
 msgstr "Erstellen Share-Replikat"
 
@@ -228,6 +291,9 @@ msgstr "Erstelle Fraigaben-Schattenkopie"
 
 msgid "Create Share Type"
 msgstr "Erstelle Freigabetyp"
+
+msgid "Create Subnet"
+msgstr "Subnetz erstellen"
 
 msgid "Create a Share"
 msgstr "Erstelle eine Freigabe"
@@ -247,6 +313,10 @@ msgstr "Erstellt um:"
 
 msgid "Created at"
 msgstr "Erstellt am"
+
+#, python-format
+msgid "Created share network \"%s\"."
+msgstr "Freigabenetzwerk \"%s\" erstellt."
 
 msgctxt "Current status of replica"
 msgid "Creating"
@@ -297,6 +367,11 @@ msgstr "Aktuelle Größe (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
+
+msgid "Delete Lock"
+msgid_plural "Delete Locks"
+msgstr[0] "Sperre löschen"
+msgstr[1] "Sperren löschen"
 
 msgid "Delete Replica"
 msgid_plural "Delete Replicas"
@@ -363,6 +438,16 @@ msgid_plural "Delete Snapshots"
 msgstr[0] "Schattenkopie löschen"
 msgstr[1] "Schattenkopien löschen"
 
+msgid "Delete User Message"
+msgid_plural "Delete User Messages"
+msgstr[0] "Benutzernachricht löschen"
+msgstr[1] "Benutzernachrichten löschen"
+
+msgid "Deleted Lock"
+msgid_plural "Deleted Locks"
+msgstr[0] "Sperre gelöscht"
+msgstr[1] "Sperren gelöscht"
+
 msgid "Deleted Replica"
 msgid_plural "Deleted Replicas"
 msgstr[0] "Gelöschte Replik"
@@ -428,6 +513,11 @@ msgid_plural "Deleted Snapshots"
 msgstr[0] "Schattenkopie löschen"
 msgstr[1] "Schattenkopien löschen"
 
+msgid "Deleted User Message"
+msgid_plural "Deleted User Messages"
+msgstr[0] "Benutzernachricht gelöscht"
+msgstr[1] "Benutzernachrichten gelöscht"
+
 msgctxt "Current status of replica"
 msgid "Deleting"
 msgstr "Löschen"
@@ -461,11 +551,29 @@ msgstr "Doppelte Schlüssel '%s'."
 msgid "Edit"
 msgstr "Bearbeiten"
 
+msgid "Edit Export Location Metadata"
+msgstr "Metadaten des Exportorts bearbeiten"
+
+msgid "Edit Lock"
+msgstr "Sperre bearbeiten"
+
+msgid "Edit Lock Reason"
+msgstr "Sperrgrund bearbeiten"
+
+msgid "Edit Metadata"
+msgstr "Metadaten bearbeiten"
+
+msgid "Edit Rule Metadata"
+msgstr "Regelmetadaten bearbeiten"
+
 msgid "Edit Security Service"
 msgstr "Bearbeite Sicherheitsdienst"
 
 msgid "Edit Share"
 msgstr "Freigabe bearbeiten"
+
+msgid "Edit Share Export Location Metadata"
+msgstr "Metadaten des Freigabe-Exportorts bearbeiten"
 
 msgid "Edit Share Metadata"
 msgstr "Freigabemetadaten bearbeiten"
@@ -473,8 +581,14 @@ msgstr "Freigabemetadaten bearbeiten"
 msgid "Edit Share Network"
 msgstr "Bearbeite Freigabenetzwerk"
 
+msgid "Edit Share Network Subnet Metadata"
+msgstr "Metadaten des Freigabenetzwerk-Subnetzes bearbeiten"
+
 msgid "Edit Share Snapshot"
 msgstr "Freigabe Schattenkopie bearbeiten"
+
+msgid "Edit Share Snapshot Metadata"
+msgstr "Metadaten der Freigabe-Schattenkopie bearbeiten"
 
 msgid "Edit Share network"
 msgstr "Bearbeite Freigabenetzwerk"
@@ -539,8 +653,17 @@ msgstr "Fehler"
 msgid "Expected only pairs of key=value."
 msgstr "Erwartet nur Schlüssel=Wert Paare."
 
+msgid "Expires at"
+msgstr "Läuft ab am"
+
+msgid "Export Locations"
+msgstr "Lokationen exportieren"
+
 msgid "Export location"
 msgstr "Exportiere Lokation"
+
+msgid "Export location metadata updated."
+msgstr "Metadaten des Exportorts aktualisiert."
 
 msgid "Export location of share. Example for NFS: 1.2.3.4:/path/to/share"
 msgstr ""
@@ -552,6 +675,9 @@ msgstr "Lokationen exportieren"
 msgctxt "Current status of share"
 msgid "Extending Error"
 msgstr "Erweiterungsfehler"
+
+msgid "Extra Spec"
+msgstr "Zusätzliche Spezifikation"
 
 msgid ""
 "Extra spec 'driver_handles_share_servers'  is required and should have "
@@ -601,6 +727,13 @@ msgid "From here you can modify name, description and visibility of a share."
 msgstr ""
 "Hier können Sie Name, Beschreibung und Sichtbarkeit einer Freigabe ändern."
 
+msgid ""
+"From here you can modify name, description, extra specs and visibility of a "
+"share type."
+msgstr ""
+"Hier können Sie Name, Beschreibung, zusätzliche Spezifikationen und "
+"Sichtbarkeit eines Freigabetyps ändern."
+
 msgid "From here you can revert the share to its latest snapshot."
 msgstr ""
 "Hier können Sie die Freigabe auf die letzte Schattenkopie zurücksetzen."
@@ -631,6 +764,14 @@ msgstr ""
 
 msgid "Group specs"
 msgstr "Gruppenspezifikationen"
+
+msgid "Here can be modified extra specs for share type."
+msgstr ""
+"Hier können Sie die zusätzlichen Spezifikationen für den Freigabetyp ändern."
+
+msgid "Here can be modified group specs for share group type."
+msgstr ""
+"Hier können Sie die Gruppenspezifikationen für den Gruppenfreigabetyp ändern."
 
 msgid "Host"
 msgstr "Host"
@@ -675,6 +816,22 @@ msgctxt "Current status of share network"
 msgid "Inactive"
 msgstr "Inaktiv"
 
+msgid ""
+"Invalid format: Each line must contain a 'key=value' pair. If you intended to"
+" delete a key, ensure the key exists."
+msgstr ""
+"Ungültiges Format: Jede Zeile muss ein 'key=value'-Paar enthalten. Wenn Sie "
+"einen Schlüssel löschen wollten, stellen Sie sicher, dass er vorhanden ist."
+
+msgid "Is admin only"
+msgstr "Nur für Administratoren"
+
+msgid "Is admin only:"
+msgstr "Nur für Administratoren:"
+
+msgid "Is default"
+msgstr "Ist Standard"
+
 #, python-format
 msgid "Key '%s' has improper length."
 msgstr "Schlüssel '%s' hat die falsche Länge."
@@ -689,6 +846,21 @@ msgstr "Schlüssel dürfen keine Leerzeichen enthalten. Fehler in '%s'."
 
 msgid "Limit"
 msgstr "Limit"
+
+msgid "Lock Reason"
+msgstr "Sperrgrund"
+
+msgid "Lock reason updated successfully."
+msgstr "Sperrgrund erfolgreich aktualisiert."
+
+msgid "Locked Access Rules"
+msgstr "Gesperrte Zugriffsregeln"
+
+msgid "Locked Shares"
+msgstr "Gesperrte Freigaben"
+
+msgid "Make visible to users from all projects"
+msgstr "Für Benutzer aller Projekte sichtbar machen"
 
 msgid "Manage"
 msgstr "Verwalten"
@@ -715,6 +887,12 @@ msgstr "Verwalte Regeln Freigabeschattenkopie"
 msgid "Manage Share Type Access"
 msgstr "Verwalte Freigabetypzugriff"
 
+msgid "Message"
+msgstr "Nachricht"
+
+msgid "Message Level"
+msgstr "Benachrichtigungslevel"
+
 msgid "Metadata"
 msgstr "Metadaten"
 
@@ -723,6 +901,16 @@ msgstr "Migriere Freigabe"
 
 msgid "Migrate a Share"
 msgstr "Freigabe migrieren"
+
+msgid ""
+"Migrate an existing share to another Manila host. This will move all your "
+"share data from one host to another. <br> <br> This is equivalent to the "
+"<tt>'openstack share migration start'</tt> command."
+msgstr ""
+"Eine vorhandene Freigabe auf einen anderen Manila-Host migrieren. Dabei "
+"werden alle Daten der Freigabe von einem Host auf einen anderen verschoben. "
+"<br> <br> Dies entspricht dem Befehl <tt>'openstack share migration "
+"start'</tt>."
 
 msgctxt "Current status of share"
 msgid "Migrating"
@@ -745,8 +933,14 @@ msgstr "Name"
 msgid "Name:"
 msgstr "Name:"
 
+msgid "Network handling enabled:"
+msgstr "Netzwerkverwaltung aktiviert:"
+
 msgid "Networks"
 msgstr "Netzwerke"
+
+msgid "Neutron Network"
+msgstr "Neutron-Netzwerk"
 
 msgid "Neutron Subnet"
 msgstr "Neutron Subnetz"
@@ -759,6 +953,9 @@ msgstr "Neues Freigabenetzwerk, um es in der migrierten Freigabe zu setzen."
 
 msgid "New share type to be set in migrating share"
 msgstr "Neuer Freigabetyp, um ihn in der migrierten Freigabe zu setzen"
+
+msgid "New size must be different from the existing size"
+msgstr "Die neue Größe muss sich von der vorhandenen Größe unterscheiden"
 
 msgid "No projects found."
 msgstr "Keine Projekte gefunden."
@@ -781,26 +978,48 @@ msgstr "Keine Quelle, leere Gruppenfreigabe"
 msgid "Nondisruptive"
 msgstr "Ohne Unterbrechung"
 
+msgid "None"
+msgstr "Keine"
+
 msgid "Number of Share Snapshots"
 msgstr "Anzahl der Freigaben-Schattenkopien"
 
 msgid "Number of Shares"
 msgstr "Anzahl der Freigaben"
 
+msgid "Obtain Migration Progress"
+msgstr "Migrationsfortschritt abrufen"
+
 msgid "Obtain migration progress of a Share"
 msgstr "Erhalte Fortschritt der Migration einer Freigabe"
+
+msgid ""
+"Obtains migration progress of a migrating share. <br> <br> This is equivalent"
+" to the <tt>'openstack share migration show'</tt> command."
+msgstr ""
+"Ruft den Fortschritt der laufenden Migration einer Freigabe ab. <br> <br> "
+"Dies entspricht dem Befehl <tt>'openstack share migration show'</tt>."
 
 msgid "One line - one action. Empty strings will be ignored."
 msgstr "Eine Zeile - eine Aktion. Leere Zeichenketten werden ignoriert."
 
+msgid "Organizational Unit"
+msgstr "Organisationseinheit"
+
 msgid "Overview"
 msgstr "Übersicht"
+
+msgid "Parent Share"
+msgstr "Übergeordnete Freigabe"
 
 msgid "Password"
 msgstr "Passwort"
 
 msgid "Passwords do not match."
 msgstr "Passwörter stimmen nicht überein."
+
+msgid "Path"
+msgstr "Pfad"
 
 msgid "Path:"
 msgstr "Pfad:"
@@ -811,14 +1030,34 @@ msgstr "Platzhalter für Beschreibung der Share-Gruppentypen-Verwaltungsform."
 msgid "Placeholder for description of share type access managing form."
 msgstr "Platzhalter für Beschreibung der Share-Typen-Verwaltungsform."
 
+#, python-format
+msgid ""
+"Please, choose a name for the new share group snapshot, that will be created "
+"from <b>'%(name)s'</b> share group."
+msgstr ""
+"Bitte wählen Sie einen Namen für die neue Freigabegruppen-Schattenkopie, die "
+"aus der Freigabegruppe <b>'%(name)s'</b> erstellt wird."
+
+msgid "Preferred"
+msgstr "Bevorzugt"
+
+msgid "Preferred:"
+msgstr "Bevorzugt:"
+
 msgid "Preserve Metadata"
 msgstr "Metadaten behalten"
 
 msgid "Preserve Snapshots"
 msgstr "Schattenkopien aufbewahren"
 
+msgid "Private"
+msgstr "Privat"
+
 msgid "Project"
 msgstr "Projekt"
+
+msgid "Project ID"
+msgstr "Projekt-ID"
 
 msgid "Projects with access to share group type"
 msgstr "Projekte mit Zugriff auf Gruppenfreigabetypen"
@@ -850,6 +1089,9 @@ msgstr "Replika Zustand"
 
 msgid "Replicas"
 msgstr "Replikas"
+
+msgid "Request ID"
+msgstr "Anfrage ID"
 
 msgid "Reset Replica State"
 msgstr "Replika Zustand zurücksetzen"
@@ -885,6 +1127,15 @@ msgid "Reset status"
 msgstr "Status zurücksetzen"
 
 #, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group snapshot."
+msgstr ""
+"Status der Freigabegruppen-Schattenkopie <b>'%(name)s'</b> zurücksetzen."
+
+#, python-format
+msgid "Reset status of <b>'%(name)s'</b> share group."
+msgstr "Status der Freigabegruppe <b>'%(name)s'</b> zurücksetzen."
+
+#, python-format
 msgid "Reseting replica ('%(id)s') state from '%(from)s' to '%(to)s'."
 msgstr ""
 "Setze Status von Replika ('%(id)s') von '%(from)s' auf '%(to)s' zurück."
@@ -905,6 +1156,31 @@ msgid ""
 msgstr ""
 "Rücksetzung der Schattenkopie der Freigabegruppe ('%(id)s') Status von "
 "'%(from)s' zu '%(to)s'."
+
+msgid "Resize"
+msgstr "Größe ändern"
+
+msgid "Resize Share"
+msgstr "Freigabegröße ändern"
+
+msgid "Resize the size of a share."
+msgstr "Die Größe einer Freigabe ändern."
+
+#, python-format
+msgid "Resized share \"%s\""
+msgstr "Größe der Freigabe \"%s\" geändert"
+
+msgid "Resource Action"
+msgstr "Ressourcenaktion"
+
+msgid "Resource ID"
+msgstr "Ressourcen-ID"
+
+msgid "Resource Locks"
+msgstr "Ressourcensperren"
+
+msgid "Resource Type"
+msgstr "Ressourcentyp"
 
 msgid "Resync"
 msgstr "Resynchronisieren"
@@ -956,6 +1232,13 @@ msgstr "Sicherheitsdienste"
 
 msgid "Security services within share network"
 msgstr "Sicherheitsdienste in Freigabenetzwerk"
+
+msgid "Select parameters of share group you want to create."
+msgstr ""
+"Wählen Sie die Parameter der Freigabegruppe, die Sie erstellen möchten."
+
+msgid "Select parameters of share you want to create."
+msgstr "Wählen Sie die Parameter der Freigabe, die Sie erstellen möchten."
 
 msgid "Selected Networks"
 msgstr "Ausgewählte Netzwerke"
@@ -1041,6 +1324,15 @@ msgstr "Freigabengruppe Schattenkopien"
 msgid "Share Group Type"
 msgstr "Gruppenfreigabetyp"
 
+msgid "Share Group Type ID:"
+msgstr "ID des Gruppenfreigabetyps:"
+
+msgid "Share Group Type Name:"
+msgstr "Name des Gruppenfreigabetyps:"
+
+msgid "Share Group Type Specs:"
+msgstr "Spezifikationen des Gruppenfreigabetyps:"
+
 msgid "Share Group Types"
 msgstr "Freigabengruppe Typen"
 
@@ -1079,11 +1371,17 @@ msgstr "Freigabenetzwerk Details"
 msgid "Share Network Details: %(network_display_name)s"
 msgstr "Details Freigabenetzwerk: %(network_display_name)s"
 
+msgid "Share Network ID"
+msgstr "Freigabenetzwerk-ID"
+
 msgid "Share Network Info"
 msgstr "Freigabenetzwerk Informationen"
 
 msgid "Share Network Overview"
 msgstr "Freigabenetzwerke Übersicht"
+
+msgid "Share Network Subnet metadata updated."
+msgstr "Metadaten des Freigabenetzwerk-Subnetzes aktualisiert."
 
 msgid "Share Networks"
 msgstr "Freigabenetzwerke"
@@ -1096,6 +1394,12 @@ msgstr "Freigabenprotokoll"
 
 msgid "Share Quotas"
 msgstr "Kontingente teilen"
+
+msgid "Share Replica ID"
+msgstr "ID der Freigabereplika"
+
+msgid "Share Replica ID:"
+msgstr "ID der Freigabereplika:"
 
 msgid "Share Replica Overview"
 msgstr "Freigabe-Replikaübersicht"
@@ -1124,6 +1428,9 @@ msgstr "Freigabeserver Details"
 msgid "Share Server Details: %(server_name)s"
 msgstr "Details Freigabeserver: %(server_name)s"
 
+msgid "Share Server ID"
+msgstr "Freigabeserver-ID"
+
 msgid "Share Server Overview"
 msgstr "Freigabeserver Übersicht"
 
@@ -1142,11 +1449,19 @@ msgstr "Schattenkopieübersicht teilen"
 msgid "Share Snapshot Rules"
 msgstr "Schattenkopie-Regeln löschen"
 
+msgid "Share Snapshot gigabytes"
+msgstr "Freigabeschattenkopie gigabytes"
+
 msgid "Share Snapshots"
 msgstr "Freigabe Schattenkopien"
 
 msgid "Share Snapshots Storage"
 msgstr "Freigabe Schattenkopienspeicher"
+
+msgid "Share Snapshots are used for storing share changes and creating shares."
+msgstr ""
+"Freigabe-Schattenkopien dienen zum Speichern von Änderungen an Freigaben und "
+"zum Erstellen von Freigaben."
 
 msgid "Share Source"
 msgstr "Freigabequelle"
@@ -1156,6 +1471,12 @@ msgstr "Freigabespeicher"
 
 msgid "Share Type"
 msgstr "Freigabetyp"
+
+msgid "Share Type Name:"
+msgstr "Name des Freigabetyps:"
+
+msgid "Share Type Visibility:"
+msgstr "Sichtbarkeit des Freigabetyps:"
 
 msgid "Share Types"
 msgstr "Freigabetypen"
@@ -1174,6 +1495,13 @@ msgstr "Zuzuweisender Freigabename"
 
 msgid "Share network"
 msgstr "Freigabenetzwerk"
+
+msgid ""
+"Share networks contain network data, that will be used for creation of "
+"service instance, where will be hosted shares."
+msgstr ""
+"Freigabenetzwerke enthalten die Netzwerkdaten zum Erstellen der "
+"Dienstinstanz, auf der die Freigaben bereitgestellt werden."
 
 #, python-format
 msgid "Share replica %s has been deleted."
@@ -1206,6 +1534,10 @@ msgstr "Freigaben"
 msgid "Shares on this server"
 msgstr "Freigaben auf diesem Server"
 
+msgctxt "Current status of share"
+msgid "Shrinking Error"
+msgstr "Verkleinerungsfehler"
+
 msgid "Sid"
 msgstr "Sid"
 
@@ -1228,9 +1560,15 @@ msgstr "Schattenkopie ID"
 msgid "Snapshot Overview"
 msgstr "Übersicht Schattenkopie"
 
+msgid "Snapshot Replica ID:"
+msgstr "ID der Schattenkopie-Replika:"
+
 #, python-format
 msgid "Snapshot Rules: %(snapshot_display_name)s"
 msgstr "Schattenkopie-Regeln: %(snapshot_display_name)s"
+
+msgid "Snapshot metadata updated."
+msgstr "Metadaten der Schattenkopie aktualisiert."
 
 msgid "Source"
 msgstr "Quelle"
@@ -1243,6 +1581,17 @@ msgstr "Quelle Schattenkopie Gruppenfreigabe"
 
 msgid "Source Type"
 msgstr "Quellentyp"
+
+msgid ""
+"Specify an Availability Zone or an existing subnet. If no details are "
+"specified, then a default subnet with a null Availability Zone will be "
+"created automatically.<br><br><b>Metadata:</b> Optional metadata keys and "
+"values separated by '=', each on a new line. e.g., key1=value1"
+msgstr ""
+"Geben Sie eine Verfügbarkeitszone oder ein vorhandenes Subnetz an. Ohne "
+"weitere Angaben wird automatisch ein Standardsubnetz ohne Verfügbarkeitszone "
+"erstellt.<br><br><b>Metadaten:</b> Optionale Metadatenschlüssel und -werte, "
+"getrennt durch '=', jeweils in einer neuen Zeile, z. B. key1=value1"
 
 msgid ""
 "Specify the new share network for the share. Do not specify this parameter "
@@ -1277,6 +1626,9 @@ msgstr "Absenden"
 msgid "Subnet"
 msgstr "Subnetz"
 
+msgid "Subnets"
+msgstr "Subnetze"
+
 #, python-format
 msgid "Successfully created security service: %s"
 msgstr "Sicherheitsdienst erfolgreich erstellt: %s"
@@ -1286,12 +1638,26 @@ msgid "Successfully created share group type: %s"
 msgstr "Gruppenfreigabe Typ erfolgreich erstellt: %s"
 
 #, python-format
+msgid "Successfully created share network subnet for: %s"
+msgstr "Freigabenetzwerk-Subnetz erfolgreich erstellt für: %s"
+
+#, python-format
 msgid "Successfully created share network: %s"
 msgstr "Freigabenetzwerk erfolgreich erstellt: %s"
 
 #, python-format
 msgid "Successfully created share type: %s"
 msgstr "Freigabetyp erfolgreich erstellt: %s"
+
+#, python-format
+msgid "Successfully sent the request to cancel migration of share: %s."
+msgstr ""
+"Anfrage zum Abbrechen der Migration der Freigabe erfolgreich gesendet: %s."
+
+#, python-format
+msgid "Successfully sent the request to complete migration of share: %s."
+msgstr ""
+"Anfrage zum Abschließen der Migration der Freigabe erfolgreich gesendet: %s."
 
 #, python-format
 msgid "Successfully sent the request to manage share: %s"
@@ -1314,8 +1680,16 @@ msgstr "Spezifikationen für Gruppenfreigabe Typ '%s' erfolgreich aktualisiert."
 msgid "Successfully updated security service \"%s\""
 msgstr "Erfolgreiche Aktualisierung des Sicherheitsdienstes \"%s\""
 
+#, python-format
+msgid "Successfully updated share type '%s'."
+msgstr "Freigabetyp '%s' erfolgreich aktualisiert."
+
 msgid "Task state"
 msgstr "Auftragsstatus"
+
+msgid "The operation timed out while resizing. Please try again."
+msgstr ""
+"Zeitüberschreitung bei der Größenänderung. Bitte versuchen Sie es erneut."
 
 msgid ""
 "The security service can be used by backend drivers to configure clients, "
@@ -1338,14 +1712,26 @@ msgstr ""
 msgid "The share type defines the characteristics of a share backend."
 msgstr "Der Share-Typ definiert die Merkmale eines Share-Backends."
 
+msgid "To add extra specs use:"
+msgstr "Zum hinzufügen von extra-Spezifikationen verwenden Sie:"
+
 msgid "To add extra-specs use:"
 msgstr "Zum hinzufügen von extra-Spezifikationen verwenden Sie:"
+
+msgid "To add group specs use:"
+msgstr "Zum Hinzufügen von group-specs benutzen Sie:"
 
 msgid "To add group-specs use:"
 msgstr "Zum Hinzufügen von group-specs benutzen Sie:"
 
 msgid "To add metadata use:"
 msgstr "Zum hinzufügen von Metadaten verwenden Sie:"
+
+msgid "To unset extra specs use:"
+msgstr "Zum Entfernen zusätzlicher Spezifikationen verwenden Sie:"
+
+msgid "To unset group specs use:"
+msgstr "Zum Entfernen von Gruppenspezifikationen verwenden Sie:"
 
 msgid "To unset metadata use:"
 msgstr "Zum Zurücksetzen von Metadaten verwenden Sie:"
@@ -1373,6 +1759,10 @@ msgstr "Konnte Migration der Freigabe %s nicht fertigstellen."
 msgid "Unable to create security service."
 msgstr "Konnte Sicherheitsdienst nicht erstellen."
 
+#, python-format
+msgid "Unable to create share %s."
+msgstr "Konnte Freigabe %s nicht erstellen."
+
 msgid "Unable to create share group snapshot."
 msgstr "Konnte Schattenkopie von Gruppenfreigabe nicht erstellen."
 
@@ -1381,6 +1771,13 @@ msgstr "Gruppenfreigabe Typ kann nicht erstellt werden."
 
 msgid "Unable to create share group."
 msgstr "Konnte Gruppenfreigabe nicht erstellen."
+
+#, python-format
+msgid "Unable to create share network \"%s\"."
+msgstr "Konnte Freigabenetzwerk \"%s\" nicht erstellen."
+
+msgid "Unable to create share network subnet."
+msgstr "Konnte Freigabenetzwerk-Subnetz nicht erstellen."
 
 msgid "Unable to create share network."
 msgstr "Konnte Freigabenetzwerk nicht erstellen."
@@ -1398,12 +1795,20 @@ msgid "Unable to create share."
 msgstr "Konnte Freigabe nicht erstellen."
 
 #, python-format
+msgid "Unable to delete message \"%s\""
+msgstr "Konnte Nachricht \"%s\" nicht löschen"
+
+#, python-format
 msgid "Unable to delete replica \"%s\"."
 msgstr "Konnte Replika \"%s\" nicht löschen."
 
 #, python-format
 msgid "Unable to delete rule \"%s\"."
 msgstr "Konnte Regel \"%s\" nicht löschen."
+
+#, python-format
+msgid "Unable to delete share \"%s\"."
+msgstr "Konnte Freigabe \"%s\" nicht löschen."
 
 #, python-format
 msgid ""
@@ -1446,6 +1851,12 @@ msgstr ""
 "Konnte die Spezifikationen zur Gruppenfreigabe '%s' für "
 "Schattenkopieerstellung nicht empfangen."
 
+msgid "Unable to initialize neutron networks."
+msgstr "Konnte Neutron-Netzwerke nicht initialisieren."
+
+msgid "Unable to initialize neutron subnets."
+msgstr "Konnte Neutron-Subnetze nicht initialisieren."
+
 msgid "Unable to load the specified share group snapshot."
 msgstr "Konnte spezifizierte Schattenkopie der Gruppenfreigabe nicht laden."
 
@@ -1480,9 +1891,16 @@ msgstr "Status der Gruppenfreigabe '%s' kann nicht zurückgesetzt werden."
 msgid "Unable to reset status of share group snapshot '%s'."
 msgstr "Konnte die Schattenkopie '%s' der Freigabegruppe nicht zurücksetzen."
 
+msgid "Unable to resize share."
+msgstr "Konnte Größe der Freigabe nicht ändern."
+
 #, python-format
 msgid "Unable to resync replica '%s'."
 msgstr "Resynchronisieren von Replika '%s' nicht möglich ."
+
+#, python-format
+msgid "Unable to retrieve %s locks."
+msgstr "Konnte Sperren für %s nicht abrufen."
 
 msgid "Unable to retrieve default share quotas."
 msgstr "Standard-Freigaben-Kontingente können nicht abgerufen werden."
@@ -1491,8 +1909,17 @@ msgstr "Standard-Freigaben-Kontingente können nicht abgerufen werden."
 msgid "Unable to retrieve details of replica %s"
 msgstr "Konnte Details der Replika '%s' nicht abrufen"
 
+msgid "Unable to retrieve export locations."
+msgstr "Konnte Exportorte nicht abrufen."
+
 msgid "Unable to retrieve list of projects."
 msgstr "Konnte Projektliste nicht abrufen"
+
+msgid "Unable to retrieve lock details."
+msgstr "Konnte Sperrdetails nicht abrufen."
+
+msgid "Unable to retrieve messages list."
+msgstr "Konnte Nachrichtenliste nicht abrufen."
 
 msgid "Unable to retrieve quotas."
 msgstr "Konnte Kontingente nicht abrufen."
@@ -1505,8 +1932,18 @@ msgstr "Konnte Replika '%s' nicht abrufen."
 msgid "Unable to retrieve security service '%s' details."
 msgstr "Konnte Details zu Sicherheitsdienst '%s' nicht abrufen."
 
+msgid "Unable to retrieve security service."
+msgstr "Konnte Sicherheitsdienst nicht abrufen."
+
 msgid "Unable to retrieve security services"
 msgstr "Konnte Sicherheitsdienste nicht abrufen"
+
+#, python-format
+msgid "Unable to retrieve share %s."
+msgstr "Konnte Freigabe %s nicht abrufen."
+
+msgid "Unable to retrieve share access rule."
+msgstr "Konnte Freigabe-Zugriffsregel nicht abrufen."
 
 msgid "Unable to retrieve share details."
 msgstr "Konnte Freigabendetails nicht abrufen."
@@ -1535,6 +1972,9 @@ msgstr "Konnte Schattenkopie der Gruppenfreigabe nicht empfangen."
 msgid "Unable to retrieve share group snapshots."
 msgstr "Konnte Schattenkopien der Gruppenfreigabe nicht empfangen."
 
+msgid "Unable to retrieve share group type."
+msgstr "Konnte Gruppenfreigabetyp nicht abrufen."
+
 msgid "Unable to retrieve share group types."
 msgstr "Freigabengruppe Typen können nicht abgerufen werden."
 
@@ -1558,6 +1998,9 @@ msgstr "Konnte Liste der Freigaben nicht abrufen"
 
 msgid "Unable to retrieve share network details."
 msgstr "Konnte Details zum Freigabenetzwerk nicht abrufen."
+
+msgid "Unable to retrieve share network subnets."
+msgstr "Konnte Subnetze des Freigabenetzwerks nicht abrufen."
 
 msgid "Unable to retrieve share network."
 msgstr "Konnte Freigabenetzwerk nicht abrufen."
@@ -1592,6 +2035,9 @@ msgstr "Konnte Freigaben-Schattenkopieliste nicht abrufen."
 msgid "Unable to retrieve share snapshots."
 msgstr "Konnte freigegebene Schattenkopien nicht abrufen."
 
+msgid "Unable to retrieve share type."
+msgstr "Konnte Freigabetyp nicht abrufen."
+
 msgid "Unable to retrieve share types."
 msgstr "Freigabetypen können nicht abgerufen werden."
 
@@ -1603,6 +2049,15 @@ msgstr "Konnte Schattenkopiedetails nicht abrufen."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Konnte Schattenkopie nicht abrufen."
+
+msgid "Unable to retrieve the export location."
+msgstr "Konnte Exportort nicht abrufen."
+
+msgid "Unable to retrieve the share network subnet."
+msgstr "Konnte Freigabenetzwerk-Subnetz nicht abrufen."
+
+msgid "Unable to retrieve user message detail."
+msgstr "Konnte Details der Benutzernachricht nicht abrufen."
 
 msgid "Unable to retrieve volume details."
 msgstr "Konnte Datenträgerdetails nicht abrufen."
@@ -1628,6 +2083,22 @@ msgstr "Konnte Zugriff für Freigabetyp \"%s\" nicht aktualisieren."
 
 msgid "Unable to update default quotas."
 msgstr "Konnte Standardkontingente nicht aktualisieren."
+
+msgid "Unable to update export location metadata."
+msgstr "Konnte Metadaten des Exportorts nicht aktualisieren."
+
+msgid "Unable to update group specs for share group type."
+msgstr ""
+"Konnte Gruppenspezifikationen für den Gruppenfreigabetyp nicht aktualisieren."
+
+msgid "Unable to update lock reason."
+msgstr "Konnte Sperrgrund nicht aktualisieren."
+
+msgid "Unable to update network subnet metadata."
+msgstr "Konnte Metadaten des Netzwerk-Subnetzes nicht aktualisieren."
+
+msgid "Unable to update rule metadata."
+msgstr "Konnte Metadaten der Regel nicht aktualisieren."
 
 msgid "Unable to update security service."
 msgstr "Konnte Sicherheitsdienst nicht aktualisieren."
@@ -1660,8 +2131,14 @@ msgstr "Konnte Freigabetyp nicht aktualisieren."
 msgid "Unable to update share."
 msgstr "Konnte Freigabe nicht aktualisieren."
 
+msgid "Unable to update snapshot metadata."
+msgstr "Konnte Metadaten der Schattenkopie nicht aktualisieren."
+
 msgid "Unknown"
 msgstr "Unbekannt"
+
+msgid "Unknown Share"
+msgstr "Unbekannte Freigabe"
 
 msgid "Unmanage"
 msgstr "Verwaltung aufheben"
@@ -1697,6 +2174,9 @@ msgstr "Aktualisiere Freigabetyp"
 msgid "Update share network"
 msgstr "Aktualisiere Freigabenetzwerk"
 
+msgid "Update the reason why this resource is locked."
+msgstr "Den Grund aktualisieren, aus dem diese Ressource gesperrt ist."
+
 msgid "Updated"
 msgstr "Aktualisiert"
 
@@ -1721,6 +2201,9 @@ msgstr "Aktualisiere Freigabenetzwerk \"%s\"."
 #, python-format
 msgid "Updating share \"%s\""
 msgstr "Aktualisiere Freigabe \"%s\""
+
+msgid "Updating share access rule metadata"
+msgstr "Aktualisiere Metadaten der Freigabe-Zugriffsregel"
 
 #, python-format
 msgid "Updating share group \"%s\""
@@ -1751,11 +2234,42 @@ msgstr "Benutze Schattenkopie als Quelle"
 msgid "User"
 msgstr "Benutzer"
 
+msgid "User Message"
+msgstr "Benutzernachricht"
+
+#, python-format
+msgid "User Message Details: %(message_id)s"
+msgstr "Details der Benutzernachricht: %(message_id)s"
+
+msgid "User Messages"
+msgstr "Benutzernachrichten"
+
+msgid "User Messages Detail"
+msgstr "Details der Benutzernachrichten"
+
+msgid "User Messages Details"
+msgstr "Details der Benutzernachrichten"
+
+msgid "User Messages Overview"
+msgstr "Übersicht der Benutzernachrichten"
+
 msgid "Visibility"
 msgstr "Sichtbarkeit"
 
+msgid ""
+"When a share is \"unmanaged\", the share will no longer be visible within "
+"OpenStack. Note that the share will not be deleted. <br> <br> This is "
+"equivalent to the <tt>'openstack share abandon'</tt> command."
+msgstr ""
+"Wird die Verwaltung einer Freigabe beendet, ist sie in OpenStack nicht mehr "
+"sichtbar. Die Freigabe wird dabei nicht gelöscht. <br> <br> Dies entspricht "
+"dem Befehl <tt>'openstack share abandon'</tt>."
+
 msgid "Writable"
 msgstr "Beschreibbar"
+
+msgid "You can update the reason for this resource lock."
+msgstr "Sie können den Grund für diese Ressourcensperre aktualisieren."
 
 msgid "as Active?"
 msgstr "als aktiv?"
