@@ -41,7 +41,7 @@ msgstr "%(used)s von %(quota)s verwendet"
 
 #, python-format
 msgid "%sGiB"
-msgstr "%sGiB"
+msgstr "%s GiB"
 
 msgid "(Quota exceeded)"
 msgstr "(Kontingent überschritten)"
@@ -239,7 +239,7 @@ msgid "Confirm Obtaining migration progress of Share"
 msgstr "Bestätige Erhalt des Migrationsfortschritts einer Freigabe"
 
 msgid "Confirm Password"
-msgstr "Bestätige Passwort"
+msgstr "Passwort bestätigen"
 
 msgid "Confirm Unmanage Share"
 msgstr "Bestätige aufheben der Verwaltung einer Freigabe"
@@ -306,7 +306,7 @@ msgid "Created"
 msgstr "Erstellt"
 
 msgid "Created At"
-msgstr "Erstellt um"
+msgstr "Erstellt am"
 
 msgid "Created At:"
 msgstr "Erstellt um:"
@@ -1016,7 +1016,7 @@ msgid "Password"
 msgstr "Passwort"
 
 msgid "Passwords do not match."
-msgstr "Passwörter stimmen nicht überein."
+msgstr "Die Passwörter stimmen nicht überein."
 
 msgid "Path"
 msgstr "Pfad"
@@ -1262,7 +1262,7 @@ msgid "Set as Active"
 msgstr "Setze auf aktiv"
 
 msgid "Set maximum quotas for the project."
-msgstr "Setze maximale Kontingente für dieses Projekt."
+msgstr "Maximale Kontingente für das Projekt setzen."
 
 msgid "Set share replica with ID"
 msgstr "Setzen des Share-Replikat mit ID"
@@ -1545,7 +1545,7 @@ msgid "Size"
 msgstr "Grösse"
 
 msgid "Size (GiB)"
-msgstr "Grösse (GiB)"
+msgstr "Größe (GiB)"
 
 msgid "Snapshot"
 msgstr "Schattenkopie"
@@ -1621,7 +1621,7 @@ msgid "Status:"
 msgstr "Status:"
 
 msgid "Submit"
-msgstr "Absenden"
+msgstr "Übertragen"
 
 msgid "Subnet"
 msgstr "Subnetz"
@@ -1861,7 +1861,7 @@ msgid "Unable to load the specified share group snapshot."
 msgstr "Konnte spezifizierte Schattenkopie der Gruppenfreigabe nicht laden."
 
 msgid "Unable to load the specified snapshot."
-msgstr "Konnte angegebene Schattenkopie nicht laden."
+msgstr "Die angegebene Schattenkopie kann nicht geladen werden."
 
 msgid "Unable to manage share"
 msgstr "Konnte Freigabe nicht verwalten"
@@ -2045,7 +2045,7 @@ msgid "Unable to retrieve share."
 msgstr "Konnte Freigabe nicht abrufen."
 
 msgid "Unable to retrieve snapshot details."
-msgstr "Konnte Schattenkopiedetails nicht abrufen."
+msgstr "Details zur Schattenkopie können nicht abgerufen werden."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Konnte Schattenkopie nicht abrufen."
@@ -2060,7 +2060,7 @@ msgid "Unable to retrieve user message detail."
 msgstr "Konnte Details der Benutzernachricht nicht abrufen."
 
 msgid "Unable to retrieve volume details."
-msgstr "Konnte Datenträgerdetails nicht abrufen."
+msgstr "Datenträger Details können nicht abgerufen werden."
 
 msgid "Unable to revert share to the snapshot."
 msgstr "Freigabe kann nicht auf Schattenkopie zurückgestellt werden."
@@ -2082,7 +2082,7 @@ msgid "Unable to update access for share type \"%s\"."
 msgstr "Konnte Zugriff für Freigabetyp \"%s\" nicht aktualisieren."
 
 msgid "Unable to update default quotas."
-msgstr "Konnte Standardkontingente nicht aktualisieren."
+msgstr "Standard-Kontingente können nicht aktualisiert werden."
 
 msgid "Unable to update export location metadata."
 msgstr "Konnte Metadaten des Exportorts nicht aktualisieren."
@@ -2181,7 +2181,7 @@ msgid "Updated"
 msgstr "Aktualisiert"
 
 msgid "Updated At"
-msgstr "Aktualisiert um"
+msgstr "Aktualisiert am/um"
 
 msgid "Updated At:"
 msgstr "Aktualisiert am:"

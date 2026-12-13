@@ -152,7 +152,7 @@ msgid "At least one share type must be specified."
 msgstr "Debe especificar al menos un tipo de recurso compartido."
 
 msgid "Availability Zone"
-msgstr "Zona de Disponibilidad"
+msgstr "Zona de Disponibilidad "
 
 msgctxt "Current status of replica"
 msgid "Available"
@@ -376,8 +376,8 @@ msgstr[1] "Eliminar réplicas"
 
 msgid "Delete Rule"
 msgid_plural "Delete Rules"
-msgstr[0] "Eliminar regla"
-msgstr[1] "Eliminar reglas"
+msgstr[0] "Eliminar Regla"
+msgstr[1] "Eliminar Reglas"
 
 msgid "Delete Security Service"
 msgid_plural "Delete Security Services"
@@ -451,8 +451,8 @@ msgstr[1] "Réplicas eliminadas"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "Regla eliminada"
-msgstr[1] "Reglas eliminadas"
+msgstr[0] "Regla Eliminada"
+msgstr[1] "Reglas Eliminadas"
 
 msgid "Deleted Security Service"
 msgid_plural "Deleted Security Services"

@@ -37,11 +37,11 @@ msgstr ""
 
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
-msgstr "использовано %(used)s из %(quota)s ГиБ"
+msgstr "%(used)s из %(quota)s ГиБ использовано"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
-msgstr "использовано %(used)s из %(quota)s"
+msgstr "Использовано %(used)s из %(quota)s"
 
 #, python-format
 msgid "%sGiB"
@@ -241,7 +241,7 @@ msgid "Confirm Obtaining migration progress of Share"
 msgstr "Подтвердить получение информации о ходе переноса файлового хранилища"
 
 msgid "Confirm Password"
-msgstr "Подтвердите пароль"
+msgstr "Подтверждение пароля"
 
 msgid "Confirm Unmanage Share"
 msgstr "Подтвердить отмену управления файловым хранилищем"
@@ -306,7 +306,7 @@ msgid "Created"
 msgstr "Создан"
 
 msgid "Created At"
-msgstr "Создан в"
+msgstr "Создано в"
 
 msgid "Created At:"
 msgstr "Создан в:"
@@ -472,8 +472,8 @@ msgstr[2] "Реплики удалены"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "Правило удалено"
-msgstr[1] "Правила удалены"
+msgstr[0] "Удаленное правило"
+msgstr[1] "Удаленные правила"
 msgstr[2] "Правила удалены"
 
 msgid "Deleted Security Service"
@@ -1294,7 +1294,7 @@ msgid "Set as Active"
 msgstr "Установить активной"
 
 msgid "Set maximum quotas for the project."
-msgstr "Установить максимальные квоты для проекта."
+msgstr "Установить максимальную квоту для проекта."
 
 msgid "Set share replica with ID"
 msgstr "Установить реплику файлового хранилища с ID"
@@ -2078,7 +2078,7 @@ msgid "Unable to retrieve share."
 msgstr "Не удалось получить файловое хранилище."
 
 msgid "Unable to retrieve snapshot details."
-msgstr "Не удалось получить подробности снимка."
+msgstr "Не удалось получить детали снимка."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Не удалось получить снимок."
@@ -2093,7 +2093,7 @@ msgid "Unable to retrieve user message detail."
 msgstr "Не удалось получить подробности пользовательского сообщения."
 
 msgid "Unable to retrieve volume details."
-msgstr "Не удалось получить подробности диска."
+msgstr "Не удалось получить детали диска."
 
 msgid "Unable to revert share to the snapshot."
 msgstr "Не удалось вернуть файловое хранилище к снимку."
@@ -2173,7 +2173,7 @@ msgid "Unknown Share"
 msgstr "Неизвестное файловое хранилище"
 
 msgid "Unmanage"
-msgstr "Отменить управление"
+msgstr "Отключить управление"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"
@@ -2213,7 +2213,7 @@ msgid "Updated"
 msgstr "Обновлено"
 
 msgid "Updated At"
-msgstr "Обновлен в"
+msgstr "Обновлено в"
 
 msgid "Updated At:"
 msgstr "Обновлен в:"
@@ -2267,7 +2267,7 @@ msgid "User"
 msgstr "Пользователь"
 
 msgid "User Message"
-msgstr "Пользовательское сообщение"
+msgstr "Сообщение пользователя"
 
 #, python-format
 msgid "User Message Details: %(message_id)s"

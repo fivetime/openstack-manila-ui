@@ -12,15 +12,22 @@
 # License for the specific language governing permissions and limitations
 # under the License.
 
+from django.utils.translation import gettext_lazy as _
+
 from manila_ui import exceptions
 
 
 # The slug of the panel group to be added to HORIZON_CONFIG. Required.
 PANEL_GROUP = 'share'
 # The display name of the PANEL_GROUP. Required.
-PANEL_GROUP_NAME = 'Share'
+PANEL_GROUP_NAME = _('Share')
 # The slug of the dashboard the PANEL_GROUP associated with. Required.
 PANEL_GROUP_DASHBOARD = 'project'
+
+# Without this Django does not load the translations of the plugin. It must
+# not be repeated in another file of this directory: Django refuses an
+# application that is listed twice.
+ADD_INSTALLED_APPS = ['manila_ui']
 
 
 ADD_EXCEPTIONS = {

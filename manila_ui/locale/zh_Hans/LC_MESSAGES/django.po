@@ -23,11 +23,11 @@ msgstr ""
 
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
-msgstr "已使用 %(used)s GiB，共 %(quota)s GiB"
+msgstr "已用 %(used)s，共 %(quota)s GiB"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
-msgstr "已使用 %(used)s，共 %(quota)s"
+msgstr "%(used)s 已使用，共 %(quota)s"
 
 #, python-format
 msgid "%sGiB"
@@ -395,7 +395,7 @@ msgstr[0] "删除共享类型"
 
 msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
-msgstr[0] "删除快照"
+msgstr[0] "删除Snapshot"
 
 msgid "Delete User Message"
 msgid_plural "Delete User Messages"
@@ -411,7 +411,7 @@ msgstr[0] "已删除副本"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "已删除规则"
+msgstr[0] "已删除的规则"
 
 msgid "Deleted Security Service"
 msgid_plural "Deleted Security Services"
@@ -859,7 +859,7 @@ msgid "New size must be different from the existing size"
 msgstr "新大小必须与现有大小不同"
 
 msgid "No projects found."
-msgstr "没有找到任何项目。"
+msgstr "没有找到任何项目"
 
 msgid "No projects selected."
 msgstr "未选择项目。"
@@ -1153,7 +1153,7 @@ msgid "Set as Active"
 msgstr "设置为活动状态"
 
 msgid "Set maximum quotas for the project."
-msgstr "为项目设置最大配额。"
+msgstr "为项目设置最大配额"
 
 msgid "Set share replica with ID"
 msgstr "将 ID 为"
@@ -1605,7 +1605,7 @@ msgid "To unset metadata use:"
 msgstr "取消元数据请使用："
 
 msgid "Total Gibibytes"
-msgstr "总容量（GiB）"
+msgstr "总大小（GB）"
 
 msgid "Type"
 msgstr "类型"
@@ -1721,7 +1721,7 @@ msgid "Unable to load the specified share group snapshot."
 msgstr "无法加载指定的共享组快照。"
 
 msgid "Unable to load the specified snapshot."
-msgstr "无法读取指定快照。"
+msgstr "无法读取指定快照"
 
 msgid "Unable to manage share"
 msgstr "无法管理共享"
@@ -1903,7 +1903,7 @@ msgid "Unable to retrieve share."
 msgstr "无法获取共享。"
 
 msgid "Unable to retrieve snapshot details."
-msgstr "无法获取快照详情。"
+msgstr "无法获取快照详情"
 
 msgid "Unable to retrieve snapshot."
 msgstr "无法获取快照。"
@@ -1997,7 +1997,7 @@ msgid "Unknown Share"
 msgstr "未知共享"
 
 msgid "Unmanage"
-msgstr "取消管理"
+msgstr "不管理"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"

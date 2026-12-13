@@ -30,7 +30,7 @@ msgstr "%(used)s sur %(quota)s GiB utilisés"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
-msgstr "%(used)s sur %(quota)s utilisés"
+msgstr "%(used)s sur %(quota)s utilisés."
 
 #, python-format
 msgid "%sGiB"
@@ -447,8 +447,8 @@ msgstr[1] "Replicas supprimés"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "Règle supprimée"
-msgstr[1] "Règles supprimées"
+msgstr[0] "Règle Supprimée"
+msgstr[1] "Règles Supprimées"
 
 msgid "Deleted Security Service"
 msgid_plural "Deleted Security Services"
@@ -866,7 +866,7 @@ msgid "Manage Replicas"
 msgstr "Gérer les réplicas"
 
 msgid "Manage Rules"
-msgstr "Gérer les règles"
+msgstr "Gérer les Règles"
 
 msgid "Manage Share"
 msgstr "Gérer le partage"
@@ -1259,7 +1259,7 @@ msgid "Set as Active"
 msgstr "Mettre à actif"
 
 msgid "Set maximum quotas for the project."
-msgstr "Définir les quotas maximum pour le projet."
+msgstr "Positionner les quotas maximum pour le projet."
 
 msgid "Set share replica with ID"
 msgstr "Définir le replica de partage ayant l'ID"
@@ -2150,7 +2150,7 @@ msgid "Unknown Share"
 msgstr "Partage inconnu"
 
 msgid "Unmanage"
-msgstr "Non-géré"
+msgstr "Ne pas gérer"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"

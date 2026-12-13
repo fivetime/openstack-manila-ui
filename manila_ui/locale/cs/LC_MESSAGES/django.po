@@ -24,7 +24,7 @@ msgstr ""
 
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
-msgstr "Využito %(used)s z %(quota)s GiB"
+msgstr "použito %(used)s z %(quota)s GiB"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
@@ -433,7 +433,7 @@ msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
 msgstr[0] "Smazat snapshot"
 msgstr[1] "Smazat snapshoty"
-msgstr[2] "Smazat snapshoty"
+msgstr[2] "Smazat snapshotů"
 
 msgid "Delete User Message"
 msgid_plural "Delete User Messages"
@@ -941,7 +941,7 @@ msgid "Neutron Subnet"
 msgstr "Podsíť Neutron"
 
 msgid "New Size (GiB)"
-msgstr "Nová velikost (GiB)"
+msgstr "Nová velkost (GiB)"
 
 msgid "New share network to be set in migrated share"
 msgstr "Nová síť sdílení pro migrované sdílení"
@@ -1719,7 +1719,7 @@ msgid "To unset metadata use:"
 msgstr "Metadata zrušíte pomocí:"
 
 msgid "Total Gibibytes"
-msgstr "Celkem gibibajtů"
+msgstr "Celkem Gibibajtů"
 
 msgid "Type"
 msgstr "Typ"

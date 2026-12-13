@@ -1021,7 +1021,7 @@ msgid "Password"
 msgstr "Hasło"
 
 msgid "Passwords do not match."
-msgstr "Hasła nie pasują do siebie."
+msgstr "Hasła nie pasują"
 
 msgid "Path"
 msgstr "Ścieżka"

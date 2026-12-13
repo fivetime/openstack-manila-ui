@@ -29,18 +29,18 @@ msgstr ""
 
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
-msgstr "%(used)s of %(quota)s GiB Used"
+msgstr "%(used)s of %(quota)s GiB Digunakan"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
-msgstr "%(used)s of %(quota)s Used"
+msgstr "%(used)s of %(quota)s Digunakan"
 
 #, python-format
 msgid "%sGiB"
 msgstr "%sGiB"
 
 msgid "(Quota exceeded)"
-msgstr "(Kuota terlampaui)"
+msgstr "(Quota exceeded) (kuota melebihi batas)"
 
 msgid "-"
 msgstr "-"
@@ -58,7 +58,7 @@ msgid "Access Level:"
 msgstr "Access Level (tingkat akses):"
 
 msgid "Access Rules"
-msgstr "Access Rules"
+msgstr "Access Rules (aturan akses)"
 
 msgid "Access To"
 msgstr "Access To (akses ke)"
@@ -234,7 +234,7 @@ msgid "Confirm Obtaining migration progress of Share"
 msgstr "Konfirmasi perolehan kemajuan migrasi share"
 
 msgid "Confirm Password"
-msgstr "Confirm Password (konfirmasi sandi)"
+msgstr "Konfirmasi Password"
 
 msgid "Confirm Unmanage Share"
 msgstr "Confirm Unmanage Share (Konfirmasi share yang tidak dikelola)"
@@ -356,7 +356,7 @@ msgid "Creating snapshot rule for \"%s\""
 msgstr "Membuat aturan snapshot untuk \"%s\""
 
 msgid "Current Size (GiB)"
-msgstr "Current Size (ukuran saat ini) (GiB)"
+msgstr "Current Size (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
@@ -512,7 +512,7 @@ msgid "Duplicated keys '%s'."
 msgstr "Key duplikat '%s'."
 
 msgid "Edit"
-msgstr "Edit (perbaharui)"
+msgstr "Ubah"
 
 msgid "Edit Export Location Metadata"
 msgstr "Edit Metadata Lokasi Ekspor"
@@ -798,7 +798,7 @@ msgid "Keys should not contain spaces. Error in '%s'."
 msgstr "Key harus tidak mengandung spasi. Kesalahan dalam '%s'."
 
 msgid "Limit"
-msgstr "Limit"
+msgstr "Batas"
 
 msgid "Lock Reason"
 msgstr "Alasan Penguncian"
@@ -889,7 +889,7 @@ msgid "Network handling enabled:"
 msgstr "Penanganan jaringan diaktifkan:"
 
 msgid "Networks"
-msgstr "Networks (jaringan)"
+msgstr "Jaringan"
 
 msgid "Neutron Network"
 msgstr "Jaringan Neutron"
@@ -898,7 +898,7 @@ msgid "Neutron Subnet"
 msgstr "Neutron Subnet (subnet Neutron)"
 
 msgid "New Size (GiB)"
-msgstr "New Size (ukuran baru) (GiB)"
+msgstr "New Size (GiB)"
 
 msgid "New share network to be set in migrated share"
 msgstr "Jaringan share baru yang akan ditetapkan di share bermigrasi"
@@ -910,7 +910,7 @@ msgid "New size must be different from the existing size"
 msgstr "Ukuran baru harus berbeda dari ukuran yang ada"
 
 msgid "No projects found."
-msgstr "Tidak ada proyek yang ditemukan."
+msgstr "Tidak ada proyek-proyek ditemukan."
 
 msgid "No projects selected."
 msgstr "Tidak ada proyek yang dipilih."
@@ -968,7 +968,7 @@ msgid "Password"
 msgstr "Password (sandi)"
 
 msgid "Passwords do not match."
-msgstr "Sandi tidak cocok"
+msgstr "Password berbeda."
 
 msgid "Path"
 msgstr "Path"
@@ -1007,7 +1007,7 @@ msgid "Private"
 msgstr "Privat"
 
 msgid "Project"
-msgstr "Project (proyek)"
+msgstr "Proyek"
 
 msgid "Project ID"
 msgstr "ID Proyek"
@@ -1025,7 +1025,7 @@ msgid "Public"
 msgstr "Public (publik)"
 
 msgid "Quota Name"
-msgstr "Quota Name"
+msgstr "Nama Kuota"
 
 msgid "Replica Details"
 msgstr "Replica Details"
@@ -1193,7 +1193,7 @@ msgid "Selected Networks"
 msgstr "Selected Networks"
 
 msgid "Selected Projects"
-msgstr "Selected Projects"
+msgstr "Proyek-proyek pilihan"
 
 msgid "Selected projects"
 msgstr "Proyek yang dipilih"
@@ -1569,7 +1569,7 @@ msgid "Status:"
 msgstr "Status:"
 
 msgid "Submit"
-msgstr "Submit"
+msgstr "Submit (menyampaikan)"
 
 msgid "Subnet"
 msgstr "Subnet"
@@ -1802,7 +1802,7 @@ msgid "Unable to load the specified share group snapshot."
 msgstr "Tidak dapat memuat share group snapshot yang ditentukan."
 
 msgid "Unable to load the specified snapshot."
-msgstr "Tidak dapat memuat snapshot spesifik."
+msgstr "Tidak dapat memuat snapshot yang ditentukan."
 
 msgid "Unable to manage share"
 msgstr "Tidak mampu mengelola share"
@@ -1999,8 +1999,7 @@ msgid "Unable to retrieve user message detail."
 msgstr "Tidak dapat mengambil rincian pesan pengguna."
 
 msgid "Unable to retrieve volume details."
-msgstr ""
-"Unable to retrieve volume details. (tidak dapat mengambil rincian volume)"
+msgstr "Tidak dapat mengambil rincian volume."
 
 msgid "Unable to revert share to the snapshot."
 msgstr "Tidak dapat kembali berbagi dengan snapshot."
@@ -2079,7 +2078,7 @@ msgid "Unknown Share"
 msgstr "Share Tidak Dikenal"
 
 msgid "Unmanage"
-msgstr "Unmanage (tidak dikelola)"
+msgstr "Unmanage"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"
@@ -2119,7 +2118,7 @@ msgid "Updated"
 msgstr "Diperbarui"
 
 msgid "Updated At"
-msgstr "Updated At"
+msgstr "Diperbarui pada"
 
 msgid "Updated At:"
 msgstr "Updated At:"
@@ -2170,7 +2169,7 @@ msgid "Use snapshot as a source"
 msgstr "Gunakan snapshot sebagai sumber"
 
 msgid "User"
-msgstr "User (pengguna)"
+msgstr "User"
 
 msgid "User Message"
 msgstr "User Message"

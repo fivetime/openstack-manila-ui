@@ -37,7 +37,7 @@ msgid "%sGiB"
 msgstr "%sGiB"
 
 msgid "(Quota exceeded)"
-msgstr "(Kota aşıldı)"
+msgstr "(Kota Aşıldı)"
 
 msgid "-"
 msgstr "-"
@@ -195,7 +195,7 @@ msgid "Capabilities"
 msgstr "Yetenekler"
 
 msgid "Choose a snapshot"
-msgstr "Bir anlık görüntü seçin"
+msgstr "Anlık görüntü seçin"
 
 msgid "Complete Migration"
 msgstr "Göçü Tamamla"
@@ -347,7 +347,7 @@ msgid "Creating snapshot rule for \"%s\""
 msgstr "\"%s\" için anlık görüntü kuralı oluşturuluyor"
 
 msgid "Current Size (GiB)"
-msgstr "Mevcut Boyut (GiB)"
+msgstr "Şimdiki Boyut (GiB)"
 
 msgid "DNS IP"
 msgstr "DNS IP"
@@ -419,7 +419,7 @@ msgstr[1] "Paylaşım Türlerini Sil"
 
 msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
-msgstr[0] "Anlık Görüntü Sil"
+msgstr[0] "Anlık Görüntüyü Sil"
 msgstr[1] "Anlık Görüntüleri Sil"
 
 msgid "Delete User Message"
@@ -533,7 +533,7 @@ msgid "Duplicated keys '%s'."
 msgstr "Kopya anahtarlar '%s'."
 
 msgid "Edit"
-msgstr "Düzenle"
+msgstr "Değiştir"
 
 msgid "Edit Export Location Metadata"
 msgstr "Dışa Aktarma Konumu Metaverisini Düzenle"
@@ -933,7 +933,7 @@ msgid "New size must be different from the existing size"
 msgstr "Yeni boyut mevcut boyuttan farklı olmalıdır"
 
 msgid "No projects found."
-msgstr "Proje bulunamadı."
+msgstr "Hiç proje bulunamadı."
 
 msgid "No projects selected."
 msgstr "Hiçbir proje seçili değil."
@@ -1216,7 +1216,7 @@ msgid "Selected Networks"
 msgstr "Seçilen Ağlar"
 
 msgid "Selected Projects"
-msgstr "Seçili projeler"
+msgstr "Seçili Projeler"
 
 msgid "Selected projects"
 msgstr "Seçili projeler"
@@ -1234,7 +1234,7 @@ msgid "Set as Active"
 msgstr "Etkin olarak Ayarla"
 
 msgid "Set maximum quotas for the project."
-msgstr "Proje için azami kotaları ayarla."
+msgstr "Proje için azami kotayı ayarla."
 
 msgid "Set share replica with ID"
 msgstr "Kimliği"
@@ -1824,7 +1824,7 @@ msgid "Unable to load the specified share group snapshot."
 msgstr "Belirtilen paylaşım grubu anlık görüntüsü yüklenemedi."
 
 msgid "Unable to load the specified snapshot."
-msgstr "Belirtilen anlık görüntü yüklenemedi."
+msgstr "Belirtilen anlık görüntü yüklenemiyor."
 
 msgid "Unable to manage share"
 msgstr "Paylaşım yönetilemiyor"
@@ -2006,7 +2006,7 @@ msgid "Unable to retrieve share."
 msgstr "Paylaşım alınamıyor."
 
 msgid "Unable to retrieve snapshot details."
-msgstr "Anlık görüntü ayrıntıları alınamıyor."
+msgstr "Anlık görüntü detayları alınamadı."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Anlık görüntü alınamıyor."
@@ -2021,7 +2021,7 @@ msgid "Unable to retrieve user message detail."
 msgstr "Kullanıcı iletisi ayrıntısı alınamıyor."
 
 msgid "Unable to retrieve volume details."
-msgstr "Birim ayrıntıları alınamıyor."
+msgstr "Mantıksal sürücü detayları getirilemiyor."
 
 msgid "Unable to revert share to the snapshot."
 msgstr "Paylaşım anlık görüntüye geri alınamadı."
@@ -2042,7 +2042,7 @@ msgid "Unable to update access for share type \"%s\"."
 msgstr "Paylaşım türü \"%s\" için erişim güncellenemiyor."
 
 msgid "Unable to update default quotas."
-msgstr "Öntanımlı kotalar güncellenemedi."
+msgstr "Varsayılan kotalar güncellenemedi."
 
 msgid "Unable to update export location metadata."
 msgstr "Dışa aktarma konumu metaverisi güncellenemedi."
@@ -2100,7 +2100,7 @@ msgid "Unknown Share"
 msgstr "Bilinmeyen Paylaşım"
 
 msgid "Unmanage"
-msgstr "Yönetimi Bırak"
+msgstr "Yönetmeyi Durdur"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"
@@ -2140,7 +2140,7 @@ msgid "Updated"
 msgstr "Güncellenmiş"
 
 msgid "Updated At"
-msgstr "Güncelleme Zamanı"
+msgstr "Güncelleme saati"
 
 msgid "Updated At:"
 msgstr "Güncelleme Zamanı:"
@@ -2188,7 +2188,7 @@ msgid "Use share group snapshot as a source"
 msgstr "Paylaşım grubu anlık görüntüsünü kaynak olarak kullan"
 
 msgid "Use snapshot as a source"
-msgstr "Anlık görüntüyü kaynak olarak kullan"
+msgstr "Kaynak olarak anlık görüntü kullan"
 
 msgid "User"
 msgstr "Kullanıcı"

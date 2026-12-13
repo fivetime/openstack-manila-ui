@@ -24,11 +24,11 @@ msgstr ""
 
 #, python-format
 msgid "%(used)s of %(quota)s GiB Used"
-msgstr "%(used)s el %(quota)s GiB uzataj"
+msgstr "%(used)s de %(quota)s GiB Uzantaj"
 
 #, python-format
 msgid "%(used)s of %(quota)s Used"
-msgstr "%(used)s el %(quota)s uzataj"
+msgstr "%(used)s of %(quota)s Uzita"
 
 #, python-format
 msgid "%sGiB"
@@ -53,7 +53,7 @@ msgid "Access Level:"
 msgstr "Alira nivelo:"
 
 msgid "Access Rules"
-msgstr "Aliraj reguloj"
+msgstr "Aliro Reguloj"
 
 msgid "Access To"
 msgstr "Aliro por"
@@ -366,8 +366,8 @@ msgstr[1] "Forigi replikojn"
 
 msgid "Delete Rule"
 msgid_plural "Delete Rules"
-msgstr[0] "Forigi regulon"
-msgstr[1] "Forigi regulojn"
+msgstr[0] "Forigi Regulon"
+msgstr[1] "Forigi Regulojn"
 
 msgid "Delete Security Service"
 msgid_plural "Delete Security Services"
@@ -421,8 +421,8 @@ msgstr[1] "Forigi tipojn de kunhavaĵo"
 
 msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
-msgstr[0] "Forigi savkopion"
-msgstr[1] "Forigi savkopiojn"
+msgstr[0] "Forigu Savkopion"
+msgstr[1] "Forigu Savkopiojn"
 
 msgid "Delete User Message"
 msgid_plural "Delete User Messages"
@@ -441,8 +441,8 @@ msgstr[1] "Forigis replikojn"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "Forigis regulon"
-msgstr[1] "Forigis regulojn"
+msgstr[0] "Forigita Regulo"
+msgstr[1] "Forigitaj Reguloj"
 
 msgid "Deleted Security Service"
 msgid_plural "Deleted Security Services"
@@ -516,7 +516,7 @@ msgid "Description"
 msgstr "Priskribo"
 
 msgid "Description:"
-msgstr "Priskribo:"
+msgstr "Priskripo:"
 
 msgid "Destination host and pool where share will be migrated to."
 msgstr "Cela gastiganto kaj provizejo al kiuj la kunhavaĵo estos migrigita."
@@ -957,7 +957,7 @@ msgid "Nondisruptive"
 msgstr "Seninterrompa"
 
 msgid "None"
-msgstr "Neniu"
+msgstr "Nenion"
 
 msgid "Number of Share Snapshots"
 msgstr "Nombro de savkopioj de kunhavaĵoj"
@@ -1036,7 +1036,7 @@ msgid "Project"
 msgstr "Projekto"
 
 msgid "Project ID"
-msgstr "ID de projekto"
+msgstr "Projekto ID"
 
 msgid "Projects with access to share group type"
 msgstr "Projektoj kun aliro al la tipo de kunhavaĵa grupo"
@@ -1139,7 +1139,7 @@ msgstr ""
 "'%(from)s' al '%(to)s'."
 
 msgid "Resize"
-msgstr "Regrandigi"
+msgstr "Regrandiĝu"
 
 msgid "Resize Share"
 msgstr "Regrandigi kunhavaĵon"
@@ -1193,10 +1193,10 @@ msgid "Reverting Error"
 msgstr "Eraro de reporto"
 
 msgid "Rules"
-msgstr "Reguloj"
+msgstr "Regulojn"
 
 msgid "Save Changes"
-msgstr "Savu ŝanĝojn"
+msgstr "Savu ŝanĝojn   "
 
 msgid "Security Service Details"
 msgstr "Detaloj de sekureca servo"
@@ -1713,7 +1713,7 @@ msgid "To unset metadata use:"
 msgstr "Por malagordi metadatumojn uzu:"
 
 msgid "Total Gibibytes"
-msgstr "Entute gibibajtoj"
+msgstr "Tuta Gigibajtoj"
 
 msgid "Type"
 msgstr "Tipo"
@@ -2014,7 +2014,7 @@ msgid "Unable to retrieve share."
 msgstr "Neeblas ricevi la kunhavaĵon."
 
 msgid "Unable to retrieve snapshot details."
-msgstr "Neeblas ricevi savkopio detajlojn."
+msgstr "Neeblas ricevi savkopio detajlojn"
 
 msgid "Unable to retrieve snapshot."
 msgstr "Neeblas ricevi la savkopion."
@@ -2029,7 +2029,7 @@ msgid "Unable to retrieve user message detail."
 msgstr "Neeblas ricevi la detalojn de la uzanta mesaĝo."
 
 msgid "Unable to retrieve volume details."
-msgstr "Neeblas ricevi volumo detajlojn."
+msgstr "Neeblas ricevi volumo detajlojn"
 
 msgid "Unable to revert share to the snapshot."
 msgstr "Neeblas reporti la kunhavaĵon al la savkopio."
@@ -2202,7 +2202,7 @@ msgid "User"
 msgstr "Uzanto"
 
 msgid "User Message"
-msgstr "Uzanta mesaĝo"
+msgstr "Uzanto Mesaĝo"
 
 #, python-format
 msgid "User Message Details: %(message_id)s"

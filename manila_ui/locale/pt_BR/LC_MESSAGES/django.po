@@ -204,7 +204,7 @@ msgid "Capabilities"
 msgstr "Capacidades"
 
 msgid "Choose a snapshot"
-msgstr "Escolher um snapshot"
+msgstr "Escolha um snapshot"
 
 msgid "Complete Migration"
 msgstr "Completar Migração"
@@ -430,8 +430,8 @@ msgstr[1] "Excluir Tipos de Compartilhamento"
 
 msgid "Delete Snapshot"
 msgid_plural "Delete Snapshots"
-msgstr[0] "Excluir Snapshot"
-msgstr[1] "Excluir Snapshots"
+msgstr[0] "Deletar Snapshot"
+msgstr[1] "Deletar Snapshots"
 
 msgid "Delete User Message"
 msgid_plural "Delete User Messages"
@@ -450,7 +450,7 @@ msgstr[1] "Réplicas Excluídas"
 
 msgid "Deleted Rule"
 msgid_plural "Deleted Rules"
-msgstr[0] "Regra Excluída"
+msgstr[0] "Regras Excluída"
 msgstr[1] "Regras Excluídas"
 
 msgid "Deleted Security Service"
@@ -870,7 +870,7 @@ msgid "Manage Replicas"
 msgstr "Gerenciar Réplicas"
 
 msgid "Manage Rules"
-msgstr "Gerenciar regras"
+msgstr "Administrar regras"
 
 msgid "Manage Share"
 msgstr "Gerenciar Compartilhamento"
@@ -1015,7 +1015,7 @@ msgid "Password"
 msgstr "Senha"
 
 msgid "Passwords do not match."
-msgstr "As senhas não correspondem."
+msgstr "As senhas não conferem."
 
 msgid "Path"
 msgstr "Caminho"
@@ -1075,7 +1075,7 @@ msgid "Public"
 msgstr "Público"
 
 msgid "Quota Name"
-msgstr "Nome da Quota"
+msgstr "Nome de Cota"
 
 msgid "Replica Details"
 msgstr "Detalhes da Réplica"
@@ -1246,7 +1246,7 @@ msgid "Selected Networks"
 msgstr "Redes Selecionadas"
 
 msgid "Selected Projects"
-msgstr "Projetos Selecionados."
+msgstr "Selecionar Projetos"
 
 msgid "Selected projects"
 msgstr "Projetos selecionados"
@@ -1877,7 +1877,7 @@ msgstr ""
 "Não é possível carregar o snapshot de grupo de compartilhamento especificado."
 
 msgid "Unable to load the specified snapshot."
-msgstr "Não é possível carregar o snapshot especificado."
+msgstr "Não foi possível carregar o snapshot especificado."
 
 msgid "Unable to manage share"
 msgstr "Não foi possível gerenciar o compartilhamento"
@@ -2064,7 +2064,7 @@ msgid "Unable to retrieve share."
 msgstr "Não foi possível recuperar compartilhamento."
 
 msgid "Unable to retrieve snapshot details."
-msgstr "Não é possível recuperar detalhes do snapshot."
+msgstr "Não foi possível obter detalhes do snapshot."
 
 msgid "Unable to retrieve snapshot."
 msgstr "Não foi possível recuperar o snapshot."
@@ -2163,7 +2163,7 @@ msgid "Unknown Share"
 msgstr "Compartilhamento Desconhecido"
 
 msgid "Unmanage"
-msgstr "Remoção de Gerenciamento"
+msgstr "Liberar"
 
 msgctxt "Current status of share"
 msgid "Unmanage Error"
@@ -2251,7 +2251,7 @@ msgid "Use share group snapshot as a source"
 msgstr "Usar snapshot de grupo de compartilhamento como origem"
 
 msgid "Use snapshot as a source"
-msgstr "Utilizar snapshot como origem."
+msgstr "Utilize um snapshot como fonte"
 
 msgid "User"
 msgstr "Usuário"

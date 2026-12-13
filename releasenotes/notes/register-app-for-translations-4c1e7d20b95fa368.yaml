@@ -1,0 +1,7 @@
+---
+fixes:
+  - |
+    The plugin is now registered as a Django application. Horizon did not
+    load its translations before, so that all its pages were in English
+    whatever language was selected. The name of the ``Share`` panel group
+    is translated as well.

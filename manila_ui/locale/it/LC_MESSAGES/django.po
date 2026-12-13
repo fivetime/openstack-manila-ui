@@ -79,7 +79,7 @@ msgid "Active"
 msgstr "Attivo"
 
 msgid "Add"
-msgstr "Aggiungi"
+msgstr "Aggiungere"
 
 msgid "Add Rule"
 msgstr "Aggiungi regola"
@@ -287,7 +287,7 @@ msgid "Create Share Type"
 msgstr "Crea tipo di condivisione"
 
 msgid "Create Subnet"
-msgstr "Crea sottorete"
+msgstr "Creare una Sottorete"
 
 msgid "Create a Share"
 msgstr "Crea una condivisione"
@@ -977,7 +977,7 @@ msgid "Nondisruptive"
 msgstr "Senza interruzioni"
 
 msgid "None"
-msgstr "Nessuno"
+msgstr "None"
 
 msgid "Number of Share Snapshots"
 msgstr "Numero di istantanee delle condivisioni"
@@ -1221,7 +1221,7 @@ msgid "Rules"
 msgstr "Regole"
 
 msgid "Save Changes"
-msgstr "Salva modifiche"
+msgstr "Salvare le Modifiche"
 
 msgid "Security Service Details"
 msgstr "Dettagli del servizio di sicurezza"
@@ -1754,7 +1754,7 @@ msgid "To unset metadata use:"
 msgstr "Per rimuovere metadati, usare:"
 
 msgid "Total Gibibytes"
-msgstr "Gibibyte totali"
+msgstr "GB totali"
 
 msgid "Type"
 msgstr "Tipo"
@@ -2207,7 +2207,7 @@ msgid "Updated"
 msgstr "Aggiornato"
 
 msgid "Updated At"
-msgstr "Aggiornato il"
+msgstr "Aggiornato a"
 
 msgid "Updated At:"
 msgstr "Aggiornato il:"
