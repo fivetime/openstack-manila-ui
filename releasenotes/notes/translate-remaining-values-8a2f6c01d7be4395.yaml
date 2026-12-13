@@ -1,0 +1,6 @@
+---
+fixes:
+  - |
+    Visibility, the default flag, filter fields, some help texts, the names
+    of the newer default quotas, and the states of share instances and share
+    groups are now translated. They were always shown in English.

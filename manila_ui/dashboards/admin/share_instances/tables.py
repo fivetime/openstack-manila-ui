@@ -12,6 +12,7 @@
 
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import pgettext_lazy
 from horizon import tables
 
 
@@ -24,11 +25,15 @@ class ShareInstancesTable(tables.DataTable):
         ("error_deleting", False),
     )
     STATUS_DISPLAY_CHOICES = (
-        ("available", "Available"),
-        ("creating", "Creating"),
-        ("deleting", "Deleting"),
-        ("error", "Error"),
-        ("error_deleting", "Error deleting"),
+        ("available", pgettext_lazy("Current status of share instance",
+                                    "Available")),
+        ("creating", pgettext_lazy("Current status of share instance",
+                                   "Creating")),
+        ("deleting", pgettext_lazy("Current status of share instance",
+                                   "Deleting")),
+        ("error", pgettext_lazy("Current status of share instance", "Error")),
+        ("error_deleting", pgettext_lazy("Current status of share instance",
+                                         "Error deleting")),
     )
     uuid = tables.Column(
         "id", verbose_name=_("ID"),

@@ -86,11 +86,11 @@ class ShareGroupTypesTable(tables.DataTable):
     share_types = tables.Column("share_types", verbose_name=_("Share types"))
     visibility = tables.Column(
         "is_public", verbose_name=_("Visibility"),
-        filters=(lambda d: 'public' if d is True else 'private', ),
+        filters=(lambda d: _('Public') if d is True else _('Private'), ),
     )
     is_default = tables.Column(
         "is_default", verbose_name=_("Is default"),
-        filters=(lambda d: 'Yes' if d is True else '-', ),
+        filters=(lambda d: _('Yes') if d is True else '-', ),
     )
 
     def get_object_display(self, share_group_type):

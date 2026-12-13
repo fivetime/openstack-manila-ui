@@ -1754,7 +1754,7 @@ msgid "To unset metadata use:"
 msgstr "Per rimuovere metadati, usare:"
 
 msgid "Total Gibibytes"
-msgstr "GB totali"
+msgstr "GiB totali"
 
 msgid "Type"
 msgstr "Tipo"
@@ -2302,3 +2302,89 @@ msgstr "come attiva?"
 
 msgid "key=value pairs per line can be set"
 msgstr "È possibile impostare una coppia chiave=valore per riga"
+
+msgid "Replica gigabytes"
+msgstr "Gigabyte delle repliche"
+
+msgid "Gigabytes per share"
+msgstr "Gigabyte per condivisione"
+
+msgid "Share Backups"
+msgstr "Backup delle condivisioni"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabyte dei backup delle condivisioni"
+
+msgid "Yes"
+msgstr "Si"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Definisce se questo tipo di condivisione è disponibile per tutti. L'elenco "
+"dei progetti consentiti deve essere impostato separatamente."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Definisce se questo tipo di gruppo di condivisione è disponibile per tutti. "
+"L'elenco dei progetti consentiti deve essere impostato separatamente."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Nuova visibilità del tipo di condivisione. Se impostata su True, il tipo di "
+"condivisione sarà disponibile per tutti i progetti del cloud."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Definisce se questa condivisione è disponibile per tutti."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Indica se questa condivisione è visibile a tutti i progetti (pubblica) o solo"
+" al suo proprietario (privata)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Disponibile"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Creazione in corso"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Eliminazione in corso"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Errore"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Errore durante l'eliminazione"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Disponibile"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Creazione in corso"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Eliminazione in corso"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Errore"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Errore durante l'eliminazione"

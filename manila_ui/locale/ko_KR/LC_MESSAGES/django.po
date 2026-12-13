@@ -2169,3 +2169,81 @@ msgstr "활성화로?"
 
 msgid "key=value pairs per line can be set"
 msgstr "한 행 당 key=value 쌍을 설정 가능합니다"
+
+msgid "Replica gigabytes"
+msgstr "복제본 기가바이트"
+
+msgid "Gigabytes per share"
+msgstr "공유별 기가바이트"
+
+msgid "Share Backups"
+msgstr "공유 백업"
+
+msgid "Share Backup gigabytes"
+msgstr "공유 백업 기가바이트"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr "이 공유 유형을 모든 프로젝트에서 사용할 수 있는지 여부를 정의합니다. 허용할 프로젝트 목록은 별도로 설정해야 합니다."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr "이 공유 그룹 유형을 모든 프로젝트에서 사용할 수 있는지 여부를 정의합니다. 허용할 프로젝트 목록은 별도로 설정해야 합니다."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr "공유 유형의 새 공개 여부입니다. True로 설정하면 클라우드의 모든 프로젝트에서 이 공유 유형을 사용할 수 있습니다."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "이 공유를 모든 프로젝트에서 사용할 수 있는지 여부를 정의합니다."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr "이 공유가 모든 프로젝트에 표시되는지(공용) 또는 소유자에게만 표시되는지(비공개) 나타냅니다."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "사용 가능"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "생성 중"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "삭제 중"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "에러"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "삭제 중 에러"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "사용 가능"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "생성 중"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "삭제 중"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "에러"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "삭제 중 에러"

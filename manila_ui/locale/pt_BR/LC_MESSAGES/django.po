@@ -2298,3 +2298,89 @@ msgstr "como Ativo?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Pares de chave=valor por linha pode ser configurado"
+
+msgid "Replica gigabytes"
+msgstr "Gigabytes de réplica"
+
+msgid "Gigabytes per share"
+msgstr "Gigabytes por compartilhamento"
+
+msgid "Share Backups"
+msgstr "Backups de Compartilhamento"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabytes de backup de compartilhamento"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Define se este tipo de compartilhamento está disponível para todos. A lista "
+"de projetos permitidos deve ser definida separadamente."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Define se este tipo de grupo de compartilhamento está disponível para todos. "
+"A lista de projetos permitidos deve ser definida separadamente."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Nova visibilidade do tipo de compartilhamento. Se definida como True, o tipo "
+"de compartilhamento estará disponível para todos os projetos na nuvem."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Define se este compartilhamento está disponível para todos."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Indica se este compartilhamento é visível para todos os projetos (público) ou"
+" apenas para seu proprietário (privado)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Disponível"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Criando"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Excluindo"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Erro"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Erro ao excluir"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Disponível"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Criando"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Excluindo"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Erro"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Erro ao excluir"

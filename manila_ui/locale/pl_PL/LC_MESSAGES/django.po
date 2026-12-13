@@ -2261,3 +2261,89 @@ msgstr "jako aktywną?"
 
 msgid "key=value pairs per line can be set"
 msgstr "W każdym wierszu można ustawić jedną parę klucz=wartość"
+
+msgid "Replica gigabytes"
+msgstr "Gigabajty replik"
+
+msgid "Gigabytes per share"
+msgstr "Gigabajty na udział"
+
+msgid "Share Backups"
+msgstr "Kopie zapasowe udziałów"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabajty kopii zapasowych udziałów"
+
+msgid "Yes"
+msgstr "Tak"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Określa, czy ten typ udziału jest dostępny dla wszystkich. Listę dozwolonych "
+"projektów należy ustawić osobno."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Określa, czy ten typ grupy udziałów jest dostępny dla wszystkich. Listę "
+"dozwolonych projektów należy ustawić osobno."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Nowa widoczność typu udziału. Jeśli ustawiono True, typ udziału będzie "
+"dostępny dla wszystkich projektów w chmurze."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Określa, czy ten udział jest dostępny dla wszystkich."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Czy ten udział jest widoczny dla wszystkich projektów (publiczny), czy tylko "
+"dla właściciela (prywatny)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Dostępna"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Tworzenie"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Usuwanie"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Błąd usuwania"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Dostępne"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Tworzenie"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Usuwanie"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Błąd usuwania"

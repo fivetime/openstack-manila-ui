@@ -2243,3 +2243,89 @@ msgstr "kiel aktivan?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Eblas agordi unu paron ŝlosilo=valoro en ĉiu linio"
+
+msgid "Replica gigabytes"
+msgstr "Gigabajtoj de kopioj"
+
+msgid "Gigabytes per share"
+msgstr "Gigabajtoj po kunhavaĵo"
+
+msgid "Share Backups"
+msgstr "Savkopioj de kunhavaĵoj"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabajtoj de savkopioj de kunhavaĵoj"
+
+msgid "Yes"
+msgstr "Jes"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Difinas, ĉu ĉi tiu tipo de kunhavaĵo disponeblas por ĉiuj. La listo de "
+"permesitaj projektoj estu agordita aparte."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Difinas, ĉu ĉi tiu tipo de grupo de kunhavaĵoj disponeblas por ĉiuj. La listo"
+" de permesitaj projektoj estu agordita aparte."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Nova videbleco de la tipo de kunhavaĵo. Se agordita al True, la tipo "
+"disponeblos por ĉiuj projektoj en la nubo."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Difinas, ĉu ĉi tiu kunhavaĵo disponeblas por ĉiuj."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Ĉu ĉi tiu kunhavaĵo estas videbla por ĉiuj projektoj (publika) aŭ nur por ĝia"
+" posedanto (privata)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Disponebla"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Kreata"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Forigata"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Eraro dum forigo"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Disponebla"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Kreata"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Forigata"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Eraro"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Eraro dum forigo"

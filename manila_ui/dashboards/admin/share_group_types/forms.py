@@ -47,9 +47,9 @@ class CreateShareGroupTypeForm(forms.SelfHandlingForm):
         })
     is_public = forms.BooleanField(
         label=_("Public"), required=False, initial=True,
-        help_text=("Defines whether this share group type is available for "
-                   "all or not. List of allowed tenants should be set "
-                   "separately."))
+        help_text=_("Defines whether this share group type is available for "
+                    "all or not. List of allowed projects should be set "
+                    "separately."))
 
     def __init__(self, request, *args, **kwargs):
         super(self.__class__, self).__init__(request, *args, **kwargs)

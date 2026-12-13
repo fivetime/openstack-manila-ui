@@ -84,8 +84,8 @@ class UpdateShareType(tables.LinkAction):
 class ShareTypesFilterAction(tables.FilterAction):
     filter_type = "server"
     filter_choices = (
-        ('name', _("Name") + " ", True),
-        ('extra_specs', _("Extra Spec") + " ", True),
+        ('name', _("Name"), True),
+        ('extra_specs', _("Extra Spec"), True),
     )
 
 
@@ -96,11 +96,11 @@ class ShareTypesTable(tables.DataTable):
     extra_specs = tables.Column("extra_specs", verbose_name=_("Extra specs"), )
     is_default = tables.Column(
         "is_default", verbose_name=_("Is default"),
-        filters=(lambda d: 'Yes' if d is True else '-', ),
+        filters=(lambda d: _('Yes') if d is True else '-', ),
     )
     visibility = tables.Column(
         "is_public", verbose_name=_("Visibility"),
-        filters=(lambda d: 'public' if d is True else 'private', ),
+        filters=(lambda d: _('Public') if d is True else _('Private'), ),
     )
 
     def get_object_display(self, share_type):

@@ -136,16 +136,16 @@ msgstr ""
 
 msgid "All pairs that are in field for left are set for this share group type."
 msgstr ""
-"Alle Paare, die sich im Feld für links befinden, werden für diesen "
+"Alle Paare, die sich im linken Feld befinden, werden für diesen "
 "Freigabegruppentyp festgelegt."
 
 msgid "All pairs that are in field for left are set for this share type."
 msgstr ""
-"Alle Paare, die sich im Feld für links befinden, werden für diesen "
-"Freigabegruppentyp festgelegt."
+"Alle Paare, die sich im linken Feld befinden, werden für diesen Freigabetyp "
+"festgelegt."
 
 msgid "Allow project access to share group type."
-msgstr "Erlaube Projektzugriff zum Gruppenfreigabentyp"
+msgstr "Erlaube Projektzugriff auf den Freigabegruppentyp"
 
 msgid "Allow project access to share type."
 msgstr "Erlaube Projekt Zugriff auf Freigabetyp."
@@ -257,7 +257,7 @@ msgid "Create"
 msgstr "Erstellen"
 
 msgid "Create Group Share Type"
-msgstr "Gruppenfreigabe-Typ erstellen"
+msgstr "Freigabegruppentyp erstellen"
 
 msgid "Create Replica"
 msgstr "Erstelle Replika"
@@ -272,10 +272,10 @@ msgid "Create Share Group"
 msgstr "Freigabegruppe erstellen"
 
 msgid "Create Share Group Snapshot"
-msgstr "Freigabegruppe Schattenkopie erstellen"
+msgstr "Freigabegruppen-Schattenkopie erstellen"
 
 msgid "Create Share Group Type"
-msgstr "Freigabengruppe Typ erstellen"
+msgstr "Freigabegruppentyp erstellen"
 
 msgid "Create Share Network"
 msgstr "Erstelle Freigabenetzwerk"
@@ -287,7 +287,7 @@ msgid "Create Share Replica"
 msgstr "Erstellen Share-Replikat"
 
 msgid "Create Share Snapshot"
-msgstr "Erstelle Fraigaben-Schattenkopie"
+msgstr "Freigaben-Schattenkopie erstellen"
 
 msgid "Create Share Type"
 msgstr "Erstelle Freigabetyp"
@@ -352,7 +352,7 @@ msgstr "Erstelle Freigabegruppe \"%s\""
 
 #, python-format
 msgid "Creating share group snapshot \"%s\"."
-msgstr "Gruppenfreigabe Schattenkopie \"%s\" erstellen."
+msgstr "Freigabegruppen-Schattenkopie \"%s\" wird erstellt."
 
 #, python-format
 msgid "Creating share snapshot \"%s\"."
@@ -395,18 +395,18 @@ msgstr[1] "Lösche Freigaben"
 
 msgid "Delete Share Group"
 msgid_plural "Delete Share Groups"
-msgstr[0] "Gruppenfreigabe löschen"
-msgstr[1] "Gruppenfreigaben löschen"
+msgstr[0] "Freigabegruppe löschen"
+msgstr[1] "Freigabegruppen löschen"
 
 msgid "Delete Share Group Snapshot"
 msgid_plural "Delete Share Group Snapshots"
-msgstr[0] "Freigabengruppe Schattenkopie löschen"
-msgstr[1] "Freigabengruppe Schattenkopien löschen"
+msgstr[0] "Freigabegruppen-Schattenkopie löschen"
+msgstr[1] "Freigabegruppen-Schattenkopien löschen"
 
 msgid "Delete Share Group Type"
 msgid_plural "Delete Share Group Types"
-msgstr[0] "Freigabengruppe Typ löschen"
-msgstr[1] "Freigabengruppen Typen löschen"
+msgstr[0] "Freigabegruppentyp löschen"
+msgstr[1] "Freigabegruppentypen löschen"
 
 msgid "Delete Share Network"
 msgid_plural "Delete Share Networks"
@@ -470,18 +470,18 @@ msgstr[1] "Gelöschte Freigaben"
 
 msgid "Deleted Share Group"
 msgid_plural "Deleted Share Groups"
-msgstr[0] "Gelöschte Gruppenfreigabe"
-msgstr[1] "Gelöschte Gruppenfreigaben"
+msgstr[0] "Gelöschte Freigabegruppe"
+msgstr[1] "Gelöschte Freigabegruppen"
 
 msgid "Deleted Share Group Snapshot"
 msgid_plural "Deleted Share Group Snapshots"
-msgstr[0] "Gelöschte Freigabengruppe Schattenkopie"
-msgstr[1] "Gelöschte Freigabengruppe Schattenkopien"
+msgstr[0] "Gelöschte Freigabegruppen-Schattenkopie"
+msgstr[1] "Gelöschte Freigabegruppen-Schattenkopien"
 
 msgid "Deleted Share Group Type"
 msgid_plural "Deleted Share Group Types"
-msgstr[0] "Gelöschter Freigabengruppe Typ"
-msgstr[1] "Gelöschte Freigabengruppen Typen"
+msgstr[0] "Gelöschter Freigabegruppentyp"
+msgstr[1] "Gelöschte Freigabegruppentypen"
 
 msgid "Deleted Share Network"
 msgid_plural "Deleted Share Networks"
@@ -707,8 +707,8 @@ msgstr ""
 msgid ""
 "From here you can modify name and description of a share group snapshot."
 msgstr ""
-"Von hier aus können Sie den Namen und die Beschreibung eines "
-"Freigabengruppen-Schattenkopie ändern."
+"Von hier aus können Sie den Namen und die Beschreibung einer Freigabegruppen-"
+"Schattenkopie ändern."
 
 msgid "From here you can modify name and description of a share network."
 msgstr ""
@@ -720,8 +720,8 @@ msgstr "Hier können Sie Name und Beschreibung einer Schattenkopie ändern."
 msgid ""
 "From here you can modify name, description and visibility of a share group."
 msgstr ""
-"Von hier aus können Sie den Namen, Beschreibung  und Sichtbarkeit eier "
-"Freigabegruppe ändern."
+"Von hier aus können Sie den Namen, die Beschreibung und die Sichtbarkeit "
+"einer Freigabegruppe ändern."
 
 msgid "From here you can modify name, description and visibility of a share."
 msgstr ""
@@ -771,7 +771,7 @@ msgstr ""
 
 msgid "Here can be modified group specs for share group type."
 msgstr ""
-"Hier können Sie die Gruppenspezifikationen für den Gruppenfreigabetyp ändern."
+"Hier können Sie die Gruppenspezifikationen für den Freigabegruppentyp ändern."
 
 msgid "Host"
 msgstr "Host"
@@ -879,7 +879,7 @@ msgid "Manage Share"
 msgstr "Verwalte Freigabe"
 
 msgid "Manage Share Group Type Access"
-msgstr "Freigabengruppe Typzugriff verwalten"
+msgstr "Zugriff auf Freigabegruppentyp verwalten"
 
 msgid "Manage Share Snapshot Rules"
 msgstr "Verwalte Regeln Freigabeschattenkopie"
@@ -973,7 +973,7 @@ msgid "No source, empty share"
 msgstr "Keine Quelle, leere Freigabe"
 
 msgid "No source, empty share group"
-msgstr "Keine Quelle, leere Gruppenfreigabe"
+msgstr "Keine Quelle, leere Freigabegruppe"
 
 msgid "Nondisruptive"
 msgstr "Ohne Unterbrechung"
@@ -1060,7 +1060,7 @@ msgid "Project ID"
 msgstr "Projekt-ID"
 
 msgid "Projects with access to share group type"
-msgstr "Projekte mit Zugriff auf Gruppenfreigabetypen"
+msgstr "Projekte mit Zugriff auf Freigabegruppentypen"
 
 msgid "Projects with access to share type"
 msgstr "Projekte mit Zugriff auf Freigabetypen"
@@ -1100,10 +1100,10 @@ msgid "Reset Replica Status"
 msgstr "Replika Status zurücksetzen"
 
 msgid "Reset Share Group Snapshot Status"
-msgstr "Rücksetzung des Status der Schattenkopie der Gruppenfreigabe"
+msgstr "Rücksetzung des Status der Schattenkopie der Freigabegruppe"
 
 msgid "Reset Share Group Status"
-msgstr "Gruppenfreigaben Status zurücksetzen"
+msgstr "Status der Freigabegruppe zurücksetzen"
 
 msgid "Reset Status"
 msgstr "Status zurücksetzen"
@@ -1148,7 +1148,7 @@ msgstr ""
 #, python-format
 msgid "Reseting share group ('%(id)s') status from '%(from)s' to '%(to)s'."
 msgstr ""
-"Gruppenfreigabe ('%(id)s') Status zurücksetzen von '%(from)s' zu '%(to)s'."
+"Status der Freigabegruppe ('%(id)s') zurücksetzen von '%(from)s' zu '%(to)s'."
 
 #, python-format
 msgid ""
@@ -1293,51 +1293,51 @@ msgid "Share Group"
 msgstr "Freigabegruppe"
 
 msgid "Share Group Details"
-msgstr "Freigabegruppe Details"
+msgstr "Freigabegruppendetails"
 
 #, python-format
 msgid "Share Group Details: %s"
-msgstr "Gruppenfreigaben Details: %s"
+msgstr "Freigabegruppendetails: %s"
 
 msgid "Share Group Name"
-msgstr "Freigabegruppe Name"
+msgstr "Name der Freigabegruppe"
 
 msgid "Share Group Overview"
-msgstr "Gruppenfreigabe Übersicht"
+msgstr "Freigabegruppenübersicht"
 
 msgid "Share Group Snapshot"
-msgstr "Freigabegruppe Schattenkopie"
+msgstr "Freigabegruppen-Schattenkopie"
 
 msgid "Share Group Snapshot Details"
 msgstr "Share Gruppe Schattenkopiedetails"
 
 #, python-format
 msgid "Share Group Snapshot Details: %(sgs_display_name)s"
-msgstr "Details der Schattenkopie der Gruppenfreigabe: %(sgs_display_name)s"
+msgstr "Details der Schattenkopie der Freigabegruppe: %(sgs_display_name)s"
 
 msgid "Share Group Snapshot Overview"
 msgstr "Übersicht der Schattenkopien der Freigabegruppen"
 
 msgid "Share Group Snapshots"
-msgstr "Freigabengruppe Schattenkopien"
+msgstr "Freigabegruppen-Schattenkopien"
 
 msgid "Share Group Type"
-msgstr "Gruppenfreigabetyp"
+msgstr "Freigabegruppentyp"
 
 msgid "Share Group Type ID:"
-msgstr "ID des Gruppenfreigabetyps:"
+msgstr "ID des Freigabegruppentyps:"
 
 msgid "Share Group Type Name:"
-msgstr "Name des Gruppenfreigabetyps:"
+msgstr "Name des Freigabegruppentyps:"
 
 msgid "Share Group Type Specs:"
-msgstr "Spezifikationen des Gruppenfreigabetyps:"
+msgstr "Spezifikationen des Freigabegruppentyps:"
 
 msgid "Share Group Types"
-msgstr "Freigabengruppe Typen"
+msgstr "Freigabegruppentypen"
 
 msgid "Share Groups"
-msgstr "Gruppenfreigaben"
+msgstr "Freigabegruppen"
 
 msgid "Share ID"
 msgstr "Freigabe-ID"
@@ -1577,7 +1577,7 @@ msgid "Source Share Group"
 msgstr "Quellen Share Gruppe"
 
 msgid "Source Share Group Snapshot"
-msgstr "Quelle Schattenkopie Gruppenfreigabe"
+msgstr "Quell-Schattenkopie der Freigabegruppe"
 
 msgid "Source Type"
 msgstr "Quellentyp"
@@ -1635,7 +1635,7 @@ msgstr "Sicherheitsdienst erfolgreich erstellt: %s"
 
 #, python-format
 msgid "Successfully created share group type: %s"
-msgstr "Gruppenfreigabe Typ erfolgreich erstellt: %s"
+msgstr "Freigabegruppentyp erfolgreich erstellt: %s"
 
 #, python-format
 msgid "Successfully created share network subnet for: %s"
@@ -1674,7 +1674,8 @@ msgstr ""
 
 #, python-format
 msgid "Successfully updated group specs for share group type '%s'."
-msgstr "Spezifikationen für Gruppenfreigabe Typ '%s' erfolgreich aktualisiert."
+msgstr ""
+"Gruppenspezifikationen für Freigabegruppentyp '%s' erfolgreich aktualisiert."
 
 #, python-format
 msgid "Successfully updated security service \"%s\""
@@ -1713,10 +1714,10 @@ msgid "The share type defines the characteristics of a share backend."
 msgstr "Der Share-Typ definiert die Merkmale eines Share-Backends."
 
 msgid "To add extra specs use:"
-msgstr "Zum hinzufügen von extra-Spezifikationen verwenden Sie:"
+msgstr "Zum Hinzufügen von Extra-Spezifikationen verwenden Sie:"
 
 msgid "To add extra-specs use:"
-msgstr "Zum hinzufügen von extra-Spezifikationen verwenden Sie:"
+msgstr "Zum Hinzufügen von Extra-Spezifikationen verwenden Sie:"
 
 msgid "To add group specs use:"
 msgstr "Zum Hinzufügen von group-specs benutzen Sie:"
@@ -1725,7 +1726,7 @@ msgid "To add group-specs use:"
 msgstr "Zum Hinzufügen von group-specs benutzen Sie:"
 
 msgid "To add metadata use:"
-msgstr "Zum hinzufügen von Metadaten verwenden Sie:"
+msgstr "Zum Hinzufügen von Metadaten verwenden Sie:"
 
 msgid "To unset extra specs use:"
 msgstr "Zum Entfernen zusätzlicher Spezifikationen verwenden Sie:"
@@ -1764,13 +1765,13 @@ msgid "Unable to create share %s."
 msgstr "Konnte Freigabe %s nicht erstellen."
 
 msgid "Unable to create share group snapshot."
-msgstr "Konnte Schattenkopie von Gruppenfreigabe nicht erstellen."
+msgstr "Freigabegruppen-Schattenkopie konnte nicht erstellt werden."
 
 msgid "Unable to create share group type."
-msgstr "Gruppenfreigabe Typ kann nicht erstellt werden."
+msgstr "Freigabegruppentyp kann nicht erstellt werden."
 
 msgid "Unable to create share group."
-msgstr "Konnte Gruppenfreigabe nicht erstellen."
+msgstr "Konnte Freigabegruppe nicht erstellen."
 
 #, python-format
 msgid "Unable to create share network \"%s\"."
@@ -1812,11 +1813,11 @@ msgstr "Konnte Freigabe \"%s\" nicht löschen."
 
 #, python-format
 msgid ""
-"Unable to delete share group snapshot \"%s\". One or more share groups "
-"depend on it."
+"Unable to delete share group snapshot \"%s\". One or more share groups depend"
+" on it."
 msgstr ""
 "Konnte die Schattenkopie \"%s\" der Freigabegruppe nicht löschen. Eine oder "
-"mehre Freigabegruppen hängen davon ab."
+"mehrere Freigabegruppen hängen davon ab."
 
 #, python-format
 msgid "Unable to delete snapshot \"%s\". One or more shares depend on it."
@@ -1830,8 +1831,8 @@ msgstr "Schattenkopie-Regel \"%s\" kann nicht gelöscht werden."
 
 msgid "Unable to get information about share group type access."
 msgstr ""
-"Informationen über den Zugriff auf Gruppenfreigaben können nicht abgerufen "
-"werden."
+"Informationen über den Zugriff auf den Freigabegruppentyp können nicht "
+"abgerufen werden."
 
 msgid "Unable to get information about share type access."
 msgstr "Konnte Informationen über Freigabetypenzugriff nicht abrufen."
@@ -1848,8 +1849,8 @@ msgstr "Konnte die Sicherheitsdienst-Hosts nicht abrufen"
 #, python-format
 msgid "Unable to get the specified share group '%s' for snapshot creation."
 msgstr ""
-"Konnte die Spezifikationen zur Gruppenfreigabe '%s' für "
-"Schattenkopieerstellung nicht empfangen."
+"Die angegebene Freigabegruppe '%s' für die Schattenkopie konnte nicht "
+"abgerufen werden."
 
 msgid "Unable to initialize neutron networks."
 msgstr "Konnte Neutron-Netzwerke nicht initialisieren."
@@ -1858,7 +1859,7 @@ msgid "Unable to initialize neutron subnets."
 msgstr "Konnte Neutron-Subnetze nicht initialisieren."
 
 msgid "Unable to load the specified share group snapshot."
-msgstr "Konnte spezifizierte Schattenkopie der Gruppenfreigabe nicht laden."
+msgstr "Konnte spezifizierte Schattenkopie der Freigabegruppe nicht laden."
 
 msgid "Unable to load the specified snapshot."
 msgstr "Die angegebene Schattenkopie kann nicht geladen werden."
@@ -1885,7 +1886,7 @@ msgstr "Konnte Status des Replika %s nicht zurücksetzen."
 
 #, python-format
 msgid "Unable to reset status of share group '%s'."
-msgstr "Status der Gruppenfreigabe '%s' kann nicht zurückgesetzt werden."
+msgstr "Status der Freigabegruppe '%s' kann nicht zurückgesetzt werden."
 
 #, python-format
 msgid "Unable to reset status of share group snapshot '%s'."
@@ -1950,39 +1951,38 @@ msgstr "Konnte Freigabendetails nicht abrufen."
 
 #, python-format
 msgid "Unable to retrieve share group '%s'."
-msgstr "Gruppenfreigabe '%s' kann nicht abgerufen werden."
+msgstr "Freigabegruppe '%s' kann nicht abgerufen werden."
 
 msgid "Unable to retrieve share group details."
-msgstr "Gruppenfreigaben Details können nicht abgerufen werden."
+msgstr "Freigabegruppendetails können nicht abgerufen werden."
 
 #, python-format
 msgid "Unable to retrieve share group snapshot '%s'."
-msgstr "Freigabengruppe Schattenkopie '%s' kann nicht abgerufen werden."
+msgstr "Freigabegruppen-Schattenkopie '%s' kann nicht abgerufen werden."
 
 msgid "Unable to retrieve share group snapshot details."
-msgstr ""
-"Konnte die Details der Schattenkopie der Gruppenfreigabe nicht abrufen."
+msgstr "Konnte die Details der Schattenkopie der Freigabegruppe nicht abrufen."
 
 msgid "Unable to retrieve share group snapshot list."
 msgstr "Konnte die Liste der Schattenkopien der Freigabegruppen nicht abrufen."
 
 msgid "Unable to retrieve share group snapshot."
-msgstr "Konnte Schattenkopie der Gruppenfreigabe nicht empfangen."
+msgstr "Konnte Schattenkopie der Freigabegruppe nicht empfangen."
 
 msgid "Unable to retrieve share group snapshots."
-msgstr "Konnte Schattenkopien der Gruppenfreigabe nicht empfangen."
+msgstr "Konnte Schattenkopien der Freigabegruppe nicht empfangen."
 
 msgid "Unable to retrieve share group type."
-msgstr "Konnte Gruppenfreigabetyp nicht abrufen."
+msgstr "Konnte Freigabegruppentyp nicht abrufen."
 
 msgid "Unable to retrieve share group types."
-msgstr "Freigabengruppe Typen können nicht abgerufen werden."
+msgstr "Freigabegruppentypen können nicht abgerufen werden."
 
 msgid "Unable to retrieve share group."
-msgstr "Konnte Gruppenfreigabe nicht abrufen"
+msgstr "Konnte Freigabegruppe nicht abrufen"
 
 msgid "Unable to retrieve share groups."
-msgstr "Gruppenfreigaben können nicht abgerufen werden."
+msgstr "Freigabegruppen können nicht abgerufen werden."
 
 msgid "Unable to retrieve share instance details."
 msgstr "Konnte Freigabeinstanzdetails nicht abrufen."
@@ -2074,8 +2074,7 @@ msgstr "Konnte Verwaltung der Freigabe nicht aufheben"
 
 #, python-format
 msgid "Unable to update access for share group type \"%s\"."
-msgstr ""
-"Zugriff zum Gruppenfreigabetyp \"%s\" konnte nicht aktualisiert werden."
+msgstr "Zugriff auf den Freigabegruppentyp \"%s\" konnte nicht aktualisiert werden."
 
 #, python-format
 msgid "Unable to update access for share type \"%s\"."
@@ -2089,7 +2088,7 @@ msgstr "Konnte Metadaten des Exportorts nicht aktualisieren."
 
 msgid "Unable to update group specs for share group type."
 msgstr ""
-"Konnte Gruppenspezifikationen für den Gruppenfreigabetyp nicht aktualisieren."
+"Konnte Gruppenspezifikationen für den Freigabegruppentyp nicht aktualisieren."
 
 msgid "Unable to update lock reason."
 msgstr "Konnte Sperrgrund nicht aktualisieren."
@@ -2104,13 +2103,13 @@ msgid "Unable to update security service."
 msgstr "Konnte Sicherheitsdienst nicht aktualisieren."
 
 msgid "Unable to update share group snapshot."
-msgstr "Freigabegruppe Schattenkopie kann nicht aktualisiert werden."
+msgstr "Freigabegruppen-Schattenkopie kann nicht aktualisiert werden."
 
 msgid "Unable to update share group type."
-msgstr "Gruppenfreigabetyp konnte nicht aktualisiert werden."
+msgstr "Freigabegruppentyp konnte nicht aktualisiert werden."
 
 msgid "Unable to update share group."
-msgstr "Konnte Gruppenfreigabe nicht aktualisieren."
+msgstr "Konnte Freigabegruppe nicht aktualisieren."
 
 msgid "Unable to update share metadata."
 msgstr "Konnte Freigabe Metadaten nicht aktualisieren."
@@ -2123,7 +2122,7 @@ msgid "Unable to update share network."
 msgstr "Konnte Freigabenetzwerk nicht aktualisieren."
 
 msgid "Unable to update share snapshot."
-msgstr "Konnte Schattenkopie Gruppenfreigabe nicht aktualisieren."
+msgstr "Freigaben-Schattenkopie konnte nicht aktualisiert werden."
 
 msgid "Unable to update share type."
 msgstr "Konnte Freigabetyp nicht aktualisieren."
@@ -2157,10 +2156,10 @@ msgid "Update Share Group"
 msgstr "Freigabegruppe aktualisieren"
 
 msgid "Update Share Group Snapshot"
-msgstr "Freigabegruppe Schattenkopie aktualisieren"
+msgstr "Freigabegruppen-Schattenkopie aktualisieren"
 
 msgid "Update Share Group Type"
-msgstr "Freigabengruppe Typ aktualisieren"
+msgstr "Freigabegruppentyp aktualisieren"
 
 msgid "Update Share Network"
 msgstr "Aktualisiere Freigabenetzwerk"
@@ -2188,7 +2187,7 @@ msgstr "Aktualisiert am:"
 
 #, python-format
 msgid "Updated access for share group type \"%s\"."
-msgstr "Zugriff zum Gruppenfreigabetyp aktualisiert \"%s\"."
+msgstr "Zugriff auf den Freigabegruppentyp \"%s\" aktualisiert."
 
 #, python-format
 msgid "Updated access for share type \"%s\"."
@@ -2207,11 +2206,11 @@ msgstr "Aktualisiere Metadaten der Freigabe-Zugriffsregel"
 
 #, python-format
 msgid "Updating share group \"%s\""
-msgstr "Aktualisiere Gruppenfreigabe \"%s\""
+msgstr "Aktualisiere Freigabegruppe \"%s\""
 
 #, python-format
 msgid "Updating share group snapshot \"%s\""
-msgstr "Gruppenfreigabe Schattenkopie \"%s\" wird aktualisiert."
+msgstr "Freigabegruppen-Schattenkopie \"%s\" wird aktualisiert."
 
 #, python-format
 msgid "Updating share metadata \"%s\""
@@ -2223,10 +2222,10 @@ msgstr "Aktualisiere Freigabenetzwerk \"%s\""
 
 #, python-format
 msgid "Updating share snapshot \"%s\""
-msgstr "Aktualisiere Schattenkopie Gruppenfreigabe \"%s\""
+msgstr "Aktualisiere Freigaben-Schattenkopie \"%s\""
 
 msgid "Use share group snapshot as a source"
-msgstr "Benutze Gruppenfreigabe Schattenkopie als Quelle"
+msgstr "Freigabegruppen-Schattenkopie als Quelle verwenden"
 
 msgid "Use snapshot as a source"
 msgstr "Benutze Schattenkopie als Quelle"
@@ -2276,3 +2275,89 @@ msgstr "als aktiv?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Schlüssel=Wert Paare pro Zeile können gesetzt werden"
+
+msgid "Replica gigabytes"
+msgstr "Replikat-Gigabytes"
+
+msgid "Gigabytes per share"
+msgstr "Gigabytes pro Freigabe"
+
+msgid "Share Backups"
+msgstr "Freigabe-Sicherungen"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabytes der Freigabe-Sicherungen"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Legt fest, ob dieser Freigabetyp für alle verfügbar ist. Die Liste der "
+"zugelassenen Projekte muss separat festgelegt werden."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Legt fest, ob dieser Freigabegruppentyp für alle verfügbar ist. Die Liste der"
+" zugelassenen Projekte muss separat festgelegt werden."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Neue Sichtbarkeit des Freigabetyps. Wenn True gesetzt ist, steht der "
+"Freigabetyp allen Projekten in der Cloud zur Verfügung."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Legt fest, ob diese Freigabe für alle verfügbar ist."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Ob diese Freigabe für alle Projekte (öffentlich) oder nur für ihren "
+"Eigentümer (privat) sichtbar ist."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Verfügbar"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Erstellen"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Löschen"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Fehler"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Fehler beim Löschen"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Verfügbar"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Erstellen"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Löschen"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Fehler"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Fehler beim Löschen"

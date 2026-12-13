@@ -414,9 +414,9 @@ class SharesTable(SharesTableBase):
         link="horizon:project:shares:detail")
     visibility = tables.Column(
         "is_public", verbose_name=_("Visibility"),
-        help_text=("Whether this share visible to all tenants (public) or "
-                   "only for owner (private)."),
-        filters=(lambda d: 'public' if d is True else 'private', ),
+        help_text=_("Whether this share is visible to all projects (public) "
+                    "or only to its owner (private)."),
+        filters=(lambda d: _('Public') if d is True else _('Private'), ),
     )
     proto = tables.Column("share_proto", verbose_name=_("Protocol"))
     share_network = tables.Column("share_network",

@@ -2137,3 +2137,81 @@ msgstr ") をアクティブに設定しますか？"
 
 msgid "key=value pairs per line can be set"
 msgstr "1 行につき 1 つの key=value ペアを設定できます"
+
+msgid "Replica gigabytes"
+msgstr "レプリカのギガバイト数"
+
+msgid "Gigabytes per share"
+msgstr "共有あたりのギガバイト数"
+
+msgid "Share Backups"
+msgstr "共有バックアップ"
+
+msgid "Share Backup gigabytes"
+msgstr "共有バックアップのギガバイト数"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr "この共有種別をすべてのプロジェクトで利用できるかどうかを定義します。許可するプロジェクトの一覧は別途設定してください。"
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr "この共有グループ種別をすべてのプロジェクトで利用できるかどうかを定義します。許可するプロジェクトの一覧は別途設定してください。"
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr "共有種別の新しい公開範囲。True に設定すると、クラウド内のすべてのプロジェクトがこの共有種別を利用できます。"
+
+msgid "Defines whether this share is available for all or not."
+msgstr "この共有をすべてのプロジェクトで利用できるかどうかを定義します。"
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr "この共有がすべてのプロジェクトに見えるか (パブリック)、所有者だけに見えるか (プライベート)。"
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "利用可能"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "作成中"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "削除中"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "削除エラー"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "利用可能"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "作成中"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "削除中"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "エラー"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "削除エラー"

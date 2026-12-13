@@ -218,7 +218,7 @@ class ManageShare(forms.SelfHandlingForm):
             attrs={'class': 'modal-body-fixed-width', 'rows': 2}))
     is_public = forms.BooleanField(
         label=_("Public"), required=False, initial=False,
-        help_text=("Defines whether this share is available for all or not."))
+        help_text=_("Defines whether this share is available for all or not."))
 
     def __init__(self, request, *args, **kwargs):
         super(ManageShare, self).__init__(request, *args, **kwargs)

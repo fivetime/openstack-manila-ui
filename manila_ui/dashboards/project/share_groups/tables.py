@@ -16,6 +16,7 @@
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
 from django.utils.translation import ngettext_lazy
+from django.utils.translation import pgettext_lazy
 from horizon import tables
 
 from manila_ui.api import manila
@@ -109,11 +110,15 @@ class ShareGroupsTable(tables.DataTable):
         ("error_deleting", False),
     )
     STATUS_DISPLAY_CHOICES = (
-        ("available", "Available"),
-        ("creating", "Creating"),
-        ("deleting", "Deleting"),
-        ("error", "Error"),
-        ("error_deleting", "Error deleting"),
+        ("available", pgettext_lazy("Current status of share group",
+                                    "Available")),
+        ("creating", pgettext_lazy("Current status of share group",
+                                   "Creating")),
+        ("deleting", pgettext_lazy("Current status of share group",
+                                   "Deleting")),
+        ("error", pgettext_lazy("Current status of share group", "Error")),
+        ("error_deleting", pgettext_lazy("Current status of share group",
+                                         "Error deleting")),
     )
     name = tables.Column(
         "name",

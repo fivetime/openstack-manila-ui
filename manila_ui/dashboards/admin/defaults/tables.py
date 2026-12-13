@@ -25,6 +25,11 @@ MANILA_QUOTA_NAMES = {
     'share_networks': _('Share Networks'),
     "share_groups": _('Share Groups'),
     "share_group_snapshots": _('Share Group Snapshots'),
+    "share_replicas": _('Share Replicas'),
+    "replica_gigabytes": _('Replica gigabytes'),
+    "per_share_gigabytes": _('Gigabytes per share'),
+    "backups": _('Share Backups'),
+    "backup_gigabytes": _('Share Backup gigabytes'),
 }
 
 

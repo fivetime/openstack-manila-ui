@@ -2235,3 +2235,90 @@ msgstr "olan paylaşım kopyası Etkin olarak ayarlansın mı?"
 
 msgid "key=value pairs per line can be set"
 msgstr "satır başına anahtar=değer çiftleri ayarlanabilir"
+
+msgid "Replica gigabytes"
+msgstr "Kopya gigabayt'ı"
+
+msgid "Gigabytes per share"
+msgstr "Paylaşım başına gigabayt"
+
+msgid "Share Backups"
+msgstr "Paylaşım Yedekleri"
+
+msgid "Share Backup gigabytes"
+msgstr "Paylaşım yedeği gigabayt'ı"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Bu paylaşım türünün herkes tarafından kullanılabilir olup olmadığını "
+"belirler. İzin verilen projelerin listesi ayrıca ayarlanmalıdır."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Bu paylaşım grubu türünün herkes tarafından kullanılabilir olup olmadığını "
+"belirler. İzin verilen projelerin listesi ayrıca ayarlanmalıdır."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Paylaşım türünün yeni görünürlüğü. True olarak ayarlanırsa paylaşım türü "
+"buluttaki tüm projeler tarafından kullanılabilir."
+
+msgid "Defines whether this share is available for all or not."
+msgstr ""
+"Bu paylaşımın herkes tarafından kullanılabilir olup olmadığını belirler."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Bu paylaşımın tüm projelere mi (açık) yoksa yalnızca sahibine mi (özel) "
+"görünür olduğu."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Kullanılabilir"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Oluşturuluyor"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Siliniyor"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Hata"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Silme hatası"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Kullanılabilir"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Oluşturuluyor"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Siliniyor"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Hata"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Silme hatası"

@@ -2248,3 +2248,89 @@ msgstr "jako aktivní?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Na každém řádku lze nastavit jednu dvojici klíč=hodnota"
+
+msgid "Replica gigabytes"
+msgstr "Gigabajty replik"
+
+msgid "Gigabytes per share"
+msgstr "Gigabajty na sdílení"
+
+msgid "Share Backups"
+msgstr "Zálohy sdílení"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabajty záloh sdílení"
+
+msgid "Yes"
+msgstr "Ano"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Určuje, zda je tento typ sdílení dostupný všem. Seznam povolených projektů je"
+" třeba nastavit zvlášť."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Určuje, zda je tento typ skupiny sdílení dostupný všem. Seznam povolených "
+"projektů je třeba nastavit zvlášť."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Nová viditelnost typu sdílení. Je-li nastaveno na True, bude typ sdílení "
+"dostupný všem projektům v cloudu."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Určuje, zda je toto sdílení dostupné všem."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Zda je toto sdílení viditelné pro všechny projekty (veřejné), nebo jen pro "
+"vlastníka (soukromé)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Dostupná"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Vytváření"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Mazání"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Chyba při mazání"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Dostupné"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Vytváření"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Mazání"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Chyba při mazání"

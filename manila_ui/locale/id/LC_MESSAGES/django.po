@@ -2213,3 +2213,89 @@ msgstr "as Active?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Pasasngan key=value per baris dapat diatur"
+
+msgid "Replica gigabytes"
+msgstr "Gigabyte replika"
+
+msgid "Gigabytes per share"
+msgstr "Gigabyte per share"
+
+msgid "Share Backups"
+msgstr "Cadangan Share"
+
+msgid "Share Backup gigabytes"
+msgstr "Gigabyte cadangan share"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Menentukan apakah tipe share ini tersedia untuk semua. Daftar proyek yang "
+"diizinkan harus diatur secara terpisah."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Menentukan apakah tipe grup share ini tersedia untuk semua. Daftar proyek "
+"yang diizinkan harus diatur secara terpisah."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Visibilitas baru tipe share. Jika diatur ke True, tipe share akan tersedia "
+"untuk semua proyek di cloud."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Menentukan apakah share ini tersedia untuk semua."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Apakah share ini terlihat oleh semua proyek (publik) atau hanya oleh "
+"pemiliknya (privat)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Available (tersedia)"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Creating (pembuatan)"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Deleting (penghapusan)"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Error (kesalahan)"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Kesalahan saat menghapus"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Available (tersedia)"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Creating (pembuatan)"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Deleting (penghapusan)"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Error (kesalahan)"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Kesalahan saat menghapus"

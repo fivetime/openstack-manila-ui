@@ -1605,7 +1605,7 @@ msgid "To unset metadata use:"
 msgstr "取消元数据请使用："
 
 msgid "Total Gibibytes"
-msgstr "总大小（GB）"
+msgstr "总大小（GiB）"
 
 msgid "Type"
 msgstr "类型"
@@ -2131,3 +2131,81 @@ msgstr "的共享副本设置为活动状态？"
 
 msgid "key=value pairs per line can be set"
 msgstr "每行可设置一个“键=值”对"
+
+msgid "Replica gigabytes"
+msgstr "副本容量（GB）"
+
+msgid "Gigabytes per share"
+msgstr "单个共享的容量（GB）"
+
+msgid "Share Backups"
+msgstr "共享备份"
+
+msgid "Share Backup gigabytes"
+msgstr "共享备份容量（GB）"
+
+msgid "Yes"
+msgstr "是"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr "定义此共享类型是否对所有项目可用。允许使用的项目需另行设置。"
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr "定义此共享组类型是否对所有项目可用。允许使用的项目需另行设置。"
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr "共享类型的新可见性。设为 True 时，云中所有项目都可以使用此共享类型。"
+
+msgid "Defines whether this share is available for all or not."
+msgstr "定义此共享是否对所有项目可用。"
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr "此共享对所有项目可见（公有），还是仅对其所有者可见（私有）。"
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "可用"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "创建中"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "删除中"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "删除出错"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "可用"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "创建中"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "删除中"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "删除出错"

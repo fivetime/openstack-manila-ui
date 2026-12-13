@@ -43,9 +43,9 @@ class CreateShareType(forms.SelfHandlingForm):
         widget=forms.widgets.Textarea(attrs=ST_EXTRA_SPECS_FORM_ATTRS))
     is_public = forms.BooleanField(
         label=_("Public"), required=False, initial=True,
-        help_text=("Defines whether this share type is available for all "
-                   "or not. List of allowed tenants should be set "
-                   "separately."))
+        help_text=_("Defines whether this share type is available for all "
+                    "or not. List of allowed projects should be set "
+                    "separately."))
 
     def __init__(self, *args, **kwargs):
         super(CreateShareType, self).__init__(*args, **kwargs)
@@ -98,8 +98,8 @@ class UpdateShareType(forms.SelfHandlingForm):
                                   required=False)
     is_public = forms.BooleanField(
         label=_("Public"), required=False,
-        help_text=("New visibility of the share type. If set to True, share "
-                   "type will be available to all projects in the cloud."))
+        help_text=_("New visibility of the share type. If set to True, share "
+                    "type will be available to all projects in the cloud."))
     extra_specs = forms.CharField(
         required=False, label=_("Extra specs"),
         widget=forms.widgets.Textarea(attrs=ST_EXTRA_SPECS_FORM_ATTRS))

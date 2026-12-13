@@ -2309,3 +2309,89 @@ msgstr "активным?"
 
 msgid "key=value pairs per line can be set"
 msgstr "Можно задать пары ключ=значение для каждой строки"
+
+msgid "Replica gigabytes"
+msgstr "Гигабайты реплик"
+
+msgid "Gigabytes per share"
+msgstr "Гигабайт на файловое хранилище"
+
+msgid "Share Backups"
+msgstr "Резервные копии файловых хранилищ"
+
+msgid "Share Backup gigabytes"
+msgstr "Гигабайты резервных копий файловых хранилищ"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid ""
+"Defines whether this share type is available for all or not. List of allowed "
+"projects should be set separately."
+msgstr ""
+"Определяет, доступен ли этот тип файлового хранилища всем. Список разрешённых"
+" проектов задаётся отдельно."
+
+msgid ""
+"Defines whether this share group type is available for all or not. List of "
+"allowed projects should be set separately."
+msgstr ""
+"Определяет, доступен ли этот тип группы файловых хранилищ всем. Список "
+"разрешённых проектов задаётся отдельно."
+
+msgid ""
+"New visibility of the share type. If set to True, share type will be "
+"available to all projects in the cloud."
+msgstr ""
+"Новая видимость типа файлового хранилища. Если задано True, тип будет "
+"доступен всем проектам облака."
+
+msgid "Defines whether this share is available for all or not."
+msgstr "Определяет, доступно ли это файловое хранилище всем."
+
+msgid ""
+"Whether this share is visible to all projects (public) or only to its owner "
+"(private)."
+msgstr ""
+"Видно ли это файловое хранилище всем проектам (публичное) или только "
+"владельцу (приватное)."
+
+msgctxt "Current status of share group"
+msgid "Available"
+msgstr "Доступна"
+
+msgctxt "Current status of share group"
+msgid "Creating"
+msgstr "Создание"
+
+msgctxt "Current status of share group"
+msgid "Deleting"
+msgstr "Удаление"
+
+msgctxt "Current status of share group"
+msgid "Error"
+msgstr "Ошибка"
+
+msgctxt "Current status of share group"
+msgid "Error deleting"
+msgstr "Ошибка удаления"
+
+msgctxt "Current status of share instance"
+msgid "Available"
+msgstr "Доступно"
+
+msgctxt "Current status of share instance"
+msgid "Creating"
+msgstr "Создание"
+
+msgctxt "Current status of share instance"
+msgid "Deleting"
+msgstr "Удаление"
+
+msgctxt "Current status of share instance"
+msgid "Error"
+msgstr "Ошибка"
+
+msgctxt "Current status of share instance"
+msgid "Error deleting"
+msgstr "Ошибка удаления"
